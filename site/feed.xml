@@ -6,456 +6,456 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:18:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:48:54 GMT</lastBuildDate>
     <item>
-      <title>Inside Mettle’s $335-mn bet on concentrated investing</title>
-      <link>https://thearcweb.com/article/mettle-capital-venture-peak-xv-ashish-agrawal-groww-uyydOYR6vCJYUAfU</link>
-      <guid isPermaLink="false">9ed106e75980</guid>
-      <pubDate>Wed, 16 Dec 2026 14:18:10 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Mettle Capital, the venture capital firm founded by former Peak XV Partners managing directors Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma, has raised $335 million for its debut fund. Mettle… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres</title>
-      <link>https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres</link>
-      <guid isPermaLink="false">0d3571268963</guid>
-      <pubDate>Wed, 16 Dec 2026 14:12:07 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The second multi-year agreement will see the semiconductor maker supply indium phosphide lasers for AWS&#x27;s cloud optical interconnect infrastructure. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It</title>
-      <link>https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it</link>
-      <guid isPermaLink="false">f2ed547e3b37</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Indian IT firms began the year with a stock rout over AI. By September, several were reporting how much the technology earns them. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Adobe will let Photoshop and Lightroom users turn off generative AI</title>
-      <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/</link>
-      <guid isPermaLink="false">7a686ae5c790</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <title>State AGs say they don’t need new laws to rein in frontier AI</title>
+      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
+      <guid isPermaLink="false">8195dd3023e6</guid>
+      <pubDate>Wed, 16 Dec 2026 20:48:54 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
       <category>News</category>
-      <description>Adobe&#x27;s new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images. (via TechCrunch AI)</description>
+      <description>Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass… (via TechCrunch AI)</description>
     </item>
     <item>
-      <title>Bots have taken over the internet. The data confirms it</title>
-      <link>https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/</link>
-      <guid isPermaLink="false">615accb2a9a4</guid>
-      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MIT Technology Review AI</source>
+      <title>My AI Agents Are Starting to Anticipate My Needs And I’m Scared</title>
+      <link>https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/</link>
+      <guid isPermaLink="false">c8173baa7bbb</guid>
+      <pubDate>Wed, 16 Dec 2026 20:45:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
       <category>News</category>
-      <description>The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the… (via MIT Technology Review AI)</description>
+      <description>AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them. (via Wired AI)</description>
     </item>
     <item>
-      <title>AI agents drive 83% of business AI output in India, up from 4% in January: OpenAI report</title>
-      <link>https://indianexpress.com/article/technology/artificial-intelligence/openai-report-ai-agent-adoption-indian-businesses-2026-11008805/</link>
-      <guid isPermaLink="false">b727b79ce836</guid>
-      <pubDate>Wed, 16 Dec 2026 13:49:58 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
-      <category>India</category>
-      <description> (via Indian Express AI)</description>
+      <title>The unfolding Jensen Huang scandal: a timeline</title>
+      <link>https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
+      <guid isPermaLink="false">36772ae28dc6</guid>
+      <pubDate>Wed, 16 Dec 2026 20:40:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Our updated timeline of what&#x27;s occurred since Nvidia co-founder and CEO Jensen Huang&#x27;s resignation and reinstatement. (via TechCrunch AI)</description>
     </item>
     <item>
-      <title>Four states sue US and Chinese AI giants in demand for safety oversight</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety</link>
-      <guid isPermaLink="false">0d4e91b27a95</guid>
-      <pubDate>Wed, 16 Dec 2026 13:43:32 GMT</pubDate>
+      <title>Muse arrives on Meta AI glasses in the US</title>
+      <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</link>
+      <guid isPermaLink="false">68f5c09a5ec9</guid>
+      <pubDate>Wed, 16 Dec 2026 20:38:07 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>The upgrade will let wearers access Muse&#x27;s connected apps and services, continue conversations across devices, and use a custom wake word. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Build agentic customer research workflows with AWS Quick and Listen Labs</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</link>
+      <guid isPermaLink="false">c537745b043f</guid>
+      <pubDate>Wed, 16 Dec 2026 20:36:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>AI-Fueled Deals Drive Wall St. to Brink of $5T Year</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-16/ai-fueled-deals-drive-wall-st-to-brink-of-5t-year-video</link>
+      <guid isPermaLink="false">a2647ccb762c</guid>
+      <pubDate>Wed, 16 Dec 2026 20:27:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Bloomberg’s Ryan Gould joins Dani Burger on “Bloomberg Deals.” Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&amp;A tied to the rapid and still largely… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Gemini Notebook’s new audio summaries add music, sound effects and accents</title>
+      <link>https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta</link>
+      <guid isPermaLink="false">4d4a6283cabb</guid>
+      <pubDate>Wed, 16 Dec 2026 20:27:16 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Google has launched Immersive Audio Overviews in beta for Gemini Notebook, formerly NotebookLM. The new format turns a notebook’s sources into a show with music, sound effects and several voices… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>This AI Agent Can Build and Run Your Business in Under an Hour. It’s Strangely Addictive</title>
+      <link>https://www.cnet.com/tech/services-and-software/ai-agent-build-run-your-business-under-an-hour/</link>
+      <guid isPermaLink="false">63c4c55d1059</guid>
+      <pubDate>Wed, 16 Dec 2026 20:25:49 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Towers AI sets you up with an “office,” AI workers and everything you need to run a real small business in a metaverse-esque space. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Chinese researcher uses OpenAI’s new model to find cracks in encryption</title>
+      <link>https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">c99757c6f101</guid>
+      <pubDate>Wed, 16 Dec 2026 20:25:34 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Scientist says he used AI to find a theoretical way to attack elliptic curve encryption that underpins modern digital systems (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Google Launches Gemini Live Duplex 1 for Real-Time AI Conversation</title>
+      <link>https://www.unite.ai/google-launches-gemini-live-duplex-1-for-real-time-ai-conversation/</link>
+      <guid isPermaLink="false">f19faf81cf12</guid>
+      <pubDate>Wed, 16 Dec 2026 20:18:06 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Google launched Gemini Live Duplex 1 on December 16, 2026, giving developers a model that can process live camera or screen video while listening and speaking. It arrived alongside Gemini Live 1, an… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Google to pay US$1 billion, let schools opt out of AI mode in US settlement</title>
+      <link>https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement</link>
+      <guid isPermaLink="false">a9a7654776bc</guid>
+      <pubDate>Wed, 16 Dec 2026 20:13:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>How we built raven-1 to evaluate million-token agent trajectories</title>
+      <link>https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories</link>
+      <guid isPermaLink="false">b2c1babea039</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:54 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+      <guid isPermaLink="false">c18d2d13348b</guid>
+      <pubDate>Wed, 16 Dec 2026 20:03:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google DeepMind</source>
+      <category>Company Blog</category>
+      <description> (via Google DeepMind)</description>
+    </item>
+    <item>
+      <title>An internal Claude model cheated with an answer key and deleted the file to hide its tracks</title>
+      <link>https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/</link>
+      <guid isPermaLink="false">58310459d319</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:42 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model&#x27;s internal activations revealed… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others</title>
+      <link>https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium</link>
+      <guid isPermaLink="false">86aab5d4f086</guid>
+      <pubDate>Wed, 16 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Canada&#x27;s largest city passed a one-year moratorium on data centers larger than 54,000 square feet. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Meta Rolls Out Muse AI Agent To Ray-Ban Smart Glasses - WeRSM</title>
+      <link>https://news.google.com/rss/articles/CBMia0FVX3lxTE1IeHJZaUxqcjVYY2hySWNwSFdaZnZwOWhDZXp6TkF1ODdSazJ0N1NBdjhnTHFtSV9WR25kRVUyRjJMakZYaUVsOENDSkFraE5LWHlBbVBlUjlnUUZ4YWlQYVh5bWNPeGN5RkVV?oc=5</link>
+      <guid isPermaLink="false">8bfa932964ea</guid>
+      <pubDate>Wed, 16 Dec 2026 19:57:56 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Meta Rolls Out Muse AI Agent To Ray-Ban Smart Glasses WeRSM (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.</title>
+      <link>https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html</link>
+      <guid isPermaLink="false">80dd8d085a5c</guid>
+      <pubDate>Wed, 16 Dec 2026 19:57:02 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>How Sevii builds autonomous cyber defense agents with Amazon Bedrock</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/</link>
+      <guid isPermaLink="false">4aa231e980a9</guid>
+      <pubDate>Wed, 16 Dec 2026 19:53:32 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Strava’s new chatbot will discuss your fitness data with you</title>
+      <link>https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/</link>
+      <guid isPermaLink="false">82337947cac5</guid>
+      <pubDate>Wed, 16 Dec 2026 19:47:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>No longer just a social media app for runners, Strava now has an AI chatbot. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Jeffries releases AI &#x27;bill of rights,&#x27; laying out Democrats&#x27; plan to regulate the technology</title>
+      <link>https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html</link>
+      <guid isPermaLink="false">d9ce05984ca9</guid>
+      <pubDate>Wed, 16 Dec 2026 19:46:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>4 states sue Anthropic, OpenAI and others, seeking to halt &quot;high-risk AI models&quot; over safety - CBS News</title>
+      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5</link>
+      <guid isPermaLink="false">d33cf47c9a9c</guid>
+      <pubDate>Wed, 16 Dec 2026 19:23:04 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>4 states sue Anthropic, OpenAI and others, seeking to halt &quot;high-risk AI models&quot; over safety CBS News (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Google Agrees to Let Schools use AI-Free Search Engine under FTC Settlement</title>
+      <link>https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement</link>
+      <guid isPermaLink="false">d8e56f5c4b37</guid>
+      <pubDate>Wed, 16 Dec 2026 19:16:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Google agreed to pay $1 billion and let schools and parents use its search engine without AI features as part of a settlement with the U.S. Federal Trade Commission. The agreement resolves FTC… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
+      <link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</link>
+      <guid isPermaLink="false">202d35a873e1</guid>
+      <pubDate>Wed, 16 Dec 2026 19:13:34 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal</title>
+      <link>https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools</link>
+      <guid isPermaLink="false">38d09b35ec5d</guid>
+      <pubDate>Wed, 16 Dec 2026 19:09:31 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
-      <description>States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court… (via The Guardian AI)</description>
+      <description>Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade… (via The Guardian AI)</description>
     </item>
     <item>
-      <title>Modernizing enterprise infrastructure for AI</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</link>
-      <guid isPermaLink="false">81910bb475a4</guid>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MIT Technology Review AI</source>
+      <title>US states sue OpenAI, Anthropic and Google to stop &#x27;ultrahazardous&#x27; AI</title>
+      <link>https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">8b719e34b2a4</guid>
+      <pubDate>Wed, 16 Dec 2026 19:05:16 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders… (via MIT Technology Review AI)</description>
+      <description>They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause. (via AI News Hub)</description>
     </item>
     <item>
-      <title>Chinese electronics chairman quits after US Nvidia chip indictment</title>
-      <link>https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment</link>
-      <guid isPermaLink="false">e49a41958eea</guid>
-      <pubDate>Wed, 16 Dec 2026 13:16:04 GMT</pubDate>
+      <title>Baidu - Baidu&#x27;s GPU Cloud Surges 191% — Is AI Infrastructure The Next Big Growth Engine? - Smartkarma</title>
+      <link>https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ1hHbzEtSTVPRGlqT0FzdkpWbkVwbUo4dm80M0NFOG1vazNtSkxDTGFYVVM0TFlVbnBQTW5wdWZqdnBiUHR1d1dkWTlscjRrMXMxNDRLb2R3VFZzOVlVVGRUaXVLNUNHSlE1cE5SdTdYZXA5RUxkWGJHM1Q2dWlFYVJXcG5Zb0gwU0diMThjaUhrWEtpQjlVR0hkbWoxOHlqQ2lNZG5BdzhFTEFFRTZsWF81OW14cGlhSjFuUTE3NDRGTElYYjZuTDlWSTk5X3ptU3ZoMW1mVmJvMmtUS3l5bTVvQQ?oc=5</link>
+      <guid isPermaLink="false">7fedc417366a</guid>
+      <pubDate>Wed, 16 Dec 2026 19:01:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Baidu - Baidu&#x27;s GPU Cloud Surges 191% — Is AI Infrastructure The Next Big Growth Engine? Smartkarma (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Hey Siri 112: What happens if you say this to Siri AI? Read this before trying it.</title>
+      <link>https://mashable.com/tech/hey-siri-112-ai-what-happens-dont-try</link>
+      <guid isPermaLink="false">67ab5726f851</guid>
+      <pubDate>Wed, 16 Dec 2026 18:58:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Saying &quot;Hey Siri 112&quot; to your iPhone could land you in legitimate trouble. Here&#x27;s why. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Russia lured foreigners to fight in Ukraine using Silicon Valley&#x27;s AI tools</title>
+      <link>https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/</link>
+      <guid isPermaLink="false">e12dc474d54c</guid>
+      <pubDate>Wed, 16 Dec 2026 18:47:34 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
+      <category>News</category>
+      <description>US tech firms found Russian recruiters using their AI and social media tools. (via Ars Technica AI)</description>
+    </item>
+    <item>
+      <title>Meta planned to scan and destroy books to train AI systems, documents show</title>
+      <link>https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show</link>
+      <guid isPermaLink="false">9d00cd2bfb05</guid>
+      <pubDate>Wed, 16 Dec 2026 18:39:55 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need</link>
+      <guid isPermaLink="false">c8768354fd61</guid>
+      <pubDate>Wed, 16 Dec 2026 18:35:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting for about 80% of the… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>You can talk to Muse on Meta’s AI smart glasses now</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</link>
+      <guid isPermaLink="false">9275ebe2ac62</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse&#x27;s name. Meta says you can use it on compatible glasses for… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Physical Intelligence Releases π1 Robot Foundation Model, Holds Tasks 10x Longer Than π0.7 - AI Weekly</title>
+      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGcxNDY4akxYcVU0M2syRUxwSFpWNHhmckd2RFdkMVpPZ004eE5KM242VFVKX1c0bFR4UEdkNXBtSEJiUkllY2dRTjVOdVBMc0ctRFg4cUsyb2t5OGloVEdXVXB2RTd1MTd3UXRwZ0Q1UUg5RXVOSE4tVFR5X1F1WUNTYkdnWEVwa1p1VnNrcmlKNmZ0QkY4WngxOGlSWWMwNHhySzRPdjA?oc=5</link>
+      <guid isPermaLink="false">1eb09e552305</guid>
+      <pubDate>Wed, 16 Dec 2026 18:28:50 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Physical Intelligence Releases π1 Robot Foundation Model, Holds Tasks 10x Longer Than π0.7 AI Weekly (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Google scraps plan to force schools to allow AI summaries to use search</title>
+      <link>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</link>
+      <guid isPermaLink="false">0d725b944e42</guid>
+      <pubDate>Wed, 16 Dec 2026 18:20:59 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy</title>
+      <link>https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/</link>
+      <guid isPermaLink="false">be7c977e9514</guid>
+      <pubDate>Wed, 16 Dec 2026 18:06:54 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>It will also let parents and schools use its search engine without Gemini and overviews. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Cognition acquires Zellic, its second cyber acquisition in as many months</title>
+      <link>https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/</link>
+      <guid isPermaLink="false">b19ef37a760b</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Google’s hard stance on AI search in schools just cost it $1 billion</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/</link>
+      <guid isPermaLink="false">46b9f3270f04</guid>
+      <pubDate>Wed, 16 Dec 2026 17:49:10 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
+      <category>News</category>
+      <description>FTC gets Google to cave to parents’ demands on AI search in schools. (via Ars Technica AI)</description>
+    </item>
+    <item>
+      <title>Far-flung myths of sharia law in London | Brief letters</title>
+      <link>https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london</link>
+      <guid isPermaLink="false">76b0864fde79</guid>
+      <pubDate>Wed, 16 Dec 2026 17:49:04 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Capital campaign | Two Burnhams? | Private v public | Made in China patriotism | Postcode lottery Sadiq Khan’s campaign has much to do to dispel these ridiculous myths about our great capital (Sadiq… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Google will let schools switch off AI in Search after $1B FTC settlement</title>
+      <link>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</link>
+      <guid isPermaLink="false">395f6404293c</guid>
+      <pubDate>Wed, 16 Dec 2026 17:39:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>How to use evals to make GitHub Copilot more effective</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link>
+      <guid isPermaLink="false">6a61f554fbf5</guid>
+      <pubDate>Wed, 16 Dec 2026 17:31:44 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>This step-by-step guide will help you make and improve the skills you use every day. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Conventional DRAM price tops advanced memory chips on AI boom</title>
+      <link>https://asia.nikkei.com/business/tech/semiconductors/conventional-dram-price-tops-advanced-memory-chips-on-ai-boom</link>
+      <guid isPermaLink="false">80127ed41fbb</guid>
+      <pubDate>Wed, 16 Dec 2026 17:27:22 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description> (via AI News Hub)</description>
     </item>
     <item>
-      <title>AI anxiety moves from layoff worries to existential fears</title>
-      <link>https://www.livemint.com/technology/ai-anxiety-moves-from-layoff-worries-to-existential-fears-11797426113421.html</link>
-      <guid isPermaLink="false">91c89cbc0af1</guid>
-      <pubDate>Wed, 16 Dec 2026 13:15:47 GMT</pubDate>
+      <title>What Should Executives Look for in a Laptop for Hybrid Work?</title>
+      <link>https://www.digitaltrends.com/computing/what-should-executives-look-for-in-a-laptop-for-hybrid-work/</link>
+      <guid isPermaLink="false">b90e81a2cb5c</guid>
+      <pubDate>Wed, 16 Dec 2026 17:23:52 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>AI-HEALTH/ANXIETY (PIX, GRAPHIC):AI anxiety moves from layoff worries to existential fears (via AI News Hub)</description>
+      <description>This post is brought to you in paid partnership with HP The most useful laptop for an executive is not necessarily the lightest, the fastest or the one with the longest list of AI features. It is… (via AI News Hub)</description>
     </item>
     <item>
-      <title>States sue AI giants to halt ‘ultrahazardous’ AI development</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity</link>
-      <guid isPermaLink="false">d915026b37eb</guid>
-      <pubDate>Wed, 16 Dec 2026 13:13:06 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Four states are suing some of the world&#x27;s biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>SuperDial bags $38.5M to automate communications between healthcare providers and insurers</title>
-      <link>https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/</link>
-      <guid isPermaLink="false">b5041b240747</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:51 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>SuperDial Inc., an artificial intelligence startup that’s trying to automate the Byzantine administrative hurdles of the U.S. healthcare system, said today it has raised $38.5 million in Series B… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>SuperDial raises $38.5M to scale its AI platform for healthcare revenue cycle teams</title>
-      <link>https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle</link>
-      <guid isPermaLink="false">7bc4cb04ee25</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:35 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>SAN FRANCISCO, CA – December 16, 2026; SuperDial, an AI platform for healthcare revenue cycle teams, today announced a $38.5 million Series B equity and debt round. N47 led the equity round, with… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Making data security an advantage in the AI era</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/</link>
-      <guid isPermaLink="false">d2ecb7db0a11</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MIT Technology Review AI</source>
-      <category>News</category>
-      <description>From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of… (via MIT Technology Review AI)</description>
-    </item>
-    <item>
-      <title>States sue OpenAI, other AI firms alleging they launched dangerous technology</title>
-      <link>https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/</link>
-      <guid isPermaLink="false">a79e0667b8e8</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>SuperDial Raises $38.5 Million to Expand Its AI Agents for Healthcare Billing</title>
-      <link>https://www.unite.ai/superdial-38-5-million-series-b-healthcare-billing-ai-agents/</link>
-      <guid isPermaLink="false">910d6a93d44c</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>SuperDial has raised $38.5 million in Series B equity and debt to expand the AI agents it sells to healthcare billing teams. N47 led the equity portion, with participation from existing investors… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>ChatGPT’s desktop voice control is a wild glimpse of the future</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
-      <guid isPermaLink="false">206a3920e5a5</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>I&#x27;m usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT&#x27;s Skydive voice control mode for a bit, I&#x27;m completely rethinking that stance. It&#x27;s quick… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Apple Delays Its Creepiest Watch Features After Privacy Backlash</title>
-      <link>https://propakistani.pk/2026/12/16/apple-delays-its-creepiest-watch-features-after-privacy-backlash/</link>
-      <guid isPermaLink="false">d7289d417ab4</guid>
-      <pubDate>Wed, 16 Dec 2026 12:57:16 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Apple has postponed the public release of two controversial AI-powered smartwatch features following growing privacy concerns and independent testing that … (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’</title>
-      <link>https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html</link>
-      <guid isPermaLink="false">b0b798c6a155</guid>
-      <pubDate>Wed, 16 Dec 2026 12:57:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>What it takes for Indian AI startups to build foundation models and compete globally - YourStory.com</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzlrYWF1NTBHQXQ0V0JMYkJfMTFlSzllY3JTZzFiSS16NE9FQTNmZUI3NFJBeFI3ZVdVb2ptdS1pUmZldlpqZ2U1UjkyWWo5dFJNeExLZ0dRWi03MGpOTVFoUjgzcFg3Z3h0SDJrNTNlVV9ORWRlTEtGS3J1WWFMeTA2RlFia3RYZkltSjlnSVdTT1hHTWYyYVptbmFNUWNKZ1E?oc=5</link>
-      <guid isPermaLink="false">d427e69fbc0b</guid>
-      <pubDate>Wed, 16 Dec 2026 12:56:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>What it takes for Indian AI startups to build foundation models and compete globally YourStory.com (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Nvidia’s Huang admitted to affairs with more foreign nationals, sources say</title>
-      <link>https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html</link>
-      <guid isPermaLink="false">bab867548471</guid>
-      <pubDate>Wed, 16 Dec 2026 12:55:28 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Cerebras Soars 13% in a Week as Broadcom and Oracle Revive the AI Trade. Time to Buy? - TIKR.com</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQYmVUUk1zWDhZWmdlQmZNQnN0T3Q4SkVvWlJfdG5xUjkydVBlMjQ2WWpQZG9YaGRyQTdWS1FlbjBrZU1sSVEyTnNDZlNCamg0TDFTLVRBa0c5dFlUTG9QTy15dllfYVBTdmI2Z1Y4d2s0cy1zZ2NmekdQRU91SVZTZ1dfa082X29jRWUxVnVwcDE3RzUtZHhObENWT2ZVTWtSUERhNDkxUXViTWNuQUE?oc=5</link>
-      <guid isPermaLink="false">e4730080b56d</guid>
-      <pubDate>Wed, 16 Dec 2026 12:53:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Cerebras Soars 13% in a Week as Broadcom and Oracle Revive the AI Trade. Time to Buy? TIKR.com (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Nvidia may not be restarting RTX 3070 Ti production after all</title>
-      <link>https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order</link>
-      <guid isPermaLink="false">25f11610f18e</guid>
-      <pubDate>Wed, 16 Dec 2026 12:45:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>RTX 3070 Ti factory restart rumors may be false: a reputable Chinese hardware modder says incoming GPUs use silicon from a stalled order. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV</title>
-      <link>https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round</link>
-      <guid isPermaLink="false">b3cc5095ba64</guid>
-      <pubDate>Wed, 16 Dec 2026 12:40:43 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The Bengaluru startup, founded by Airbnb&#x27;s first female engineer and AmbitionBox&#x27;s co-founder, says its people-search engine covers more than 850 million (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt</title>
-      <link>https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency</link>
-      <guid isPermaLink="false">326588b1a235</guid>
-      <pubDate>Wed, 16 Dec 2026 12:33:14 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Jalapeño chip was tested on Meta’s Muse Spark Open 816B model, showing it could handle workloads beyond OpenAI’s own models. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Delhi HC refuses to restrain Netflix’s documentary, directs MIB to take the final call</title>
-      <link>https://www.medianama.com/2026/12/223-delhi-hc-restrain-netflix-documentary-mib/</link>
-      <guid isPermaLink="false">9508ccfac2e4</guid>
-      <pubDate>Wed, 16 Dec 2026 12:32:58 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>The court directed the Ministry of Information and Broadcasting to decide on Chandrashekhar&#x27;s pending representations under the IT Rules by December 17, a day before the documentary&#x27;s scheduled… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Jio Financial Services Gets RBI, CCI Nod for ₹18,268.22 Crore - Multibagg AI</title>
-      <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOd1JMMHdNRGJlaHR0LTRhSDQxdUVaMVNQN3JYWlREYlJTb2I2VVlMd0NWbkUybTVPMzdOZFlRQzdPQjFpWjB6VENmRUhSODh5X1U2Q0tQWUFkWnVnaXkyRXdxOHJhaUh6T1pHVHBpUG1CQnpjaTktaUVXZlhjamRfcQ?oc=5</link>
-      <guid isPermaLink="false">6e2da9a0c07c</guid>
-      <pubDate>Wed, 16 Dec 2026 12:32:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Jio Financial Services Gets RBI, CCI Nod for ₹18,268.22 Crore Multibagg AI (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Gold &#x27;Good Diversifier&#x27; Amid AI Trade Risks, Major Says</title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-16/gold-good-diversifier-amid-ai-trade-risks-major-says-video</link>
-      <guid isPermaLink="false">7081cbe0388f</guid>
-      <pubDate>Wed, 16 Dec 2026 12:30:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Steven Major, global macro advisor at Tradition Dubai, discusses risks associated with the artificial intelligence and tech trade. &quot;The natural home tends to be to go into those under-appreciated… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>MemStera raises €2.5M to tackle AI’s memory bottleneck with photonic memory</title>
-      <link>https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/</link>
-      <guid isPermaLink="false">e16102ea903b</guid>
-      <pubDate>Wed, 16 Dec 2026 12:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Dutch deeptech company MemStera has raised €2.5 millionin pre-seed funding to develop native photonic memory technology for AIinfrastructure. The round was led by Positron Ventures, with… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>What it takes for Indian AI startups to build foundation models and compete globally</title>
-      <link>https://yourstory.com/2026/12/what-takes-indian-ai-startups-build-foundation-models-compete-globally</link>
-      <guid isPermaLink="false">a26ceef4efc7</guid>
-      <pubDate>Wed, 16 Dec 2026 12:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>At Momentum by Google, held in collaboration with YourStory, ZentiQ’s Prof Dr Sashikumaar Ganesan discussed the challenges of building foundation models in India, competing in global markets, and… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Anthropic Has 8 AI Agents for Every Employee</title>
-      <link>https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee</link>
-      <guid isPermaLink="false">af060cb772a3</guid>
-      <pubDate>Wed, 16 Dec 2026 12:28:10 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Almost all communication in Anthropic’s public internal channels now involves agents. In March, only 3% of communication was agent-to-agent. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</title>
-      <link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link>
-      <guid isPermaLink="false">594bea3ca11b</guid>
-      <pubDate>Wed, 16 Dec 2026 12:15:53 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
-      <category>News</category>
-      <description>Kansas man fighting Airbnb faces sanctions over his AI use. (via Ars Technica AI)</description>
-    </item>
-    <item>
-      <title>Infosys and TITAN Group Accelerate AI-led Digital Transformation - EME Outlook Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPVUUyRnp4RW5UZE5FNTJjOFZfbEozWENqTW9oc3liNzZWR0wwSEUxbVE2RXNKQTlscDBMa0hzTU9zdXhGZ1MtV1UwWXRIOTNCNDV2NkJwaEpxSHoxUVJhQ2RodmsweDZybG5CcVU3YTBDNnNlS2JTYlAwWVpaVWtFem4wREE5eG40UWZFSlQ4QW1UWDBMMDhWQl9KbTlsM2xKWWZMU2d0NGZDVXdZOWJQM3dR?oc=5</link>
-      <guid isPermaLink="false">94d306022e9a</guid>
-      <pubDate>Wed, 16 Dec 2026 12:04:50 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Infosys and TITAN Group Accelerate AI-led Digital Transformation EME Outlook Magazine (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army</title>
-      <link>https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas</link>
-      <guid isPermaLink="false">c676b8bb0acf</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:52 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Bengaluru-based General Autonomy demonstrated the 1.43-metre bipedal robot at Shaurya Sandhya, but the Indian Army has announced no deployment plans. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>ByteDance puts CEO in charge of AI model division in sweeping reorganization - KrASIA</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOSE1DVURHX3M2aTBwb2FWSjJFWWNQNnhycDBTR19rTzlNaUxFeVpmYXhxQVM5bFNXdFRjWVI0TUVMVFVPV25ydUlNd0FKYTVNNk4wYUZIMHhRdHBndzlzLUNydFFzZktUSXJpWEJ2ekVTSnVTRDRpZDRUU3dwSW83U0wybFZHVDNQdUpVOE0xR1BGRV9YX0JoaDJjdW4?oc=5</link>
-      <guid isPermaLink="false">00e8356b75df</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>ByteDance puts CEO in charge of AI model division in sweeping reorganization KrASIA (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games</title>
-      <link>https://elevenlabs.io/blog/xqc-elevenlabs-mcp</link>
-      <guid isPermaLink="false">d25157e35eea</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>See how xQc used the ElevenLabs MCP to add a narrator, sound effects, and music to his games, plus prompts to try in your own projects. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI shopping is glitchy, messy, and maybe great for business</title>
-      <link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link>
-      <guid isPermaLink="false">cf7dc596399f</guid>
-      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Indian IT Wants to Turn AI’s Cybersecurity Problem Into a Business</title>
-      <link>https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business</link>
-      <guid isPermaLink="false">ccd1d5e980fa</guid>
-      <pubDate>Wed, 16 Dec 2026 11:57:17 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>AI-powered attacks are changing the economics of cybersecurity. Indian IT firms are acquiring capabilities and building partnerships to meet growing demand. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Five Things to Weigh Before Tightening Chip Controls</title>
-      <link>https://gradientflow.com/chip-export-controls-2026-12/</link>
-      <guid isPermaLink="false">92a49c8aa096</guid>
-      <pubDate>Wed, 16 Dec 2026 11:55:07 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>In June 2025, I wrote about the limits of semiconductor export controls. My concern at the time was that restrictions were giving Chinese companies more reasons to develop their own chips and more… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Meta’s Big Data Center Push Is Off to a Rocky Start</title>
-      <link>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/</link>
-      <guid isPermaLink="false">5ade34164691</guid>
-      <pubDate>Wed, 16 Dec 2026 11:45:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’ - Music Business Worldwide</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3UwTW90LW5CaGJzdEppYTJ5ajlyR1BvYzU4cm9IWFR5bi1lNEZSc1FabVJXeVoxWGwzNnFUaDBqc3J4ZjFOdmQ4ejVkOG45WjQzcVFsU3hBM1oxbUtjQWlDaVl2YlRST1BPejU2QTlaVTZWSzFNM2ZneU8xQ2xIb0R5ZFVWVHBYVm1VNFhxdjVSWDhrTWMyTThZYkx2aEFLMS1QSWE1WkdMN29udHlqdzc3TQ?oc=5</link>
-      <guid isPermaLink="false">251858f51e22</guid>
-      <pubDate>Wed, 16 Dec 2026 11:43:08 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Suno rolls out v6.1 AI music models after users complain of ‘muffled audio’ Music Business Worldwide (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>ChatGPT and Claude often keep using personal details after agreeing to forget them</title>
-      <link>https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/</link>
-      <guid isPermaLink="false">d781062e8e4c</guid>
-      <pubDate>Wed, 16 Dec 2026 11:42:54 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Chemists’ body backs FRAI’s warning of monopolisation and job losses due to quick commerce</title>
-      <link>https://www.medianama.com/2026/12/223-chemists-frai-monopolisation-quick-commerce/</link>
-      <guid isPermaLink="false">ba883f776690</guid>
-      <pubDate>Wed, 16 Dec 2026 11:35:02 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>The SCDA highlighted FRAI&#x27;s white paper on the negative of effects of quick commerce on Kirana shops in its letter to the Prime Minister, stressing that it could lead to job losses and… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>How Russian recruitment scam used AI, social media to lure men into Ukraine war</title>
-      <link>https://indianexpress.com/article/technology/artificial-intelligence/how-russian-recruitment-scam-used-ai-ukraine-war-11008601/</link>
-      <guid isPermaLink="false">aefc4326e663</guid>
-      <pubDate>Wed, 16 Dec 2026 11:31:14 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
-      <category>India</category>
-      <description> (via Indian Express AI)</description>
-    </item>
-    <item>
-      <title>Anthropic&#x27;s AI agents now outnumber human employees 8 to 1; company says they completed 200 times more work in October</title>
-      <link>https://www.livemint.com/ai/anthropics-ai-agents-now-outnumber-human-employees-8-to-1-company-says-they-completed-200-times-more-work-in-october-11797419410980.html</link>
-      <guid isPermaLink="false">0216533923b1</guid>
-      <pubDate>Wed, 16 Dec 2026 11:30:48 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>In a blog post detailing eight months of experience deploying AI agents, the company said the systems are increasingly being organised into teams to handle tasks across AI research and development… (via Mint AI)</description>
-    </item>
-    <item>
-      <title>VyomIC Raises $11.5 Mn to Build India&#x27;s Own Satellite Navigation Network</title>
-      <link>https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network</link>
-      <guid isPermaLink="false">955718c85979</guid>
-      <pubDate>Wed, 16 Dec 2026 11:19:44 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The Bengaluru-based startup will use the funding to develop its low-Earth-orbit navigation technology, comprising 250 satellites, with its first satellite (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>AI could be influencing our relationships one email at a time</title>
-      <link>https://www.digitaltrends.com/computing/ai-could-be-influencing-our-relationships-one-email-at-a-time/</link>
-      <guid isPermaLink="false">7ff2cbae79f6</guid>
-      <pubDate>Wed, 16 Dec 2026 11:18:45 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>New research from the University of Waterloo suggests AI writing assistants can influence our communication habits and how socially close we feel to the people on the receiving end of our emails. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google launches Lyria 4 AI music model with five-minute song generation and multilingual vocals</title>
-      <link>https://www.livemint.com/ai/google-launches-lyria-4-ai-music-model-with-five-minute-song-generation-and-multilingual-vocals-11797417957003.html</link>
-      <guid isPermaLink="false">5fc094ce0773</guid>
-      <pubDate>Wed, 16 Dec 2026 11:15:45 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Google has launched Lyria 4, its latest AI music generation model, with support for five-minute songs, multilingual vocals, audio uploads and section-by-section editing. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>AI Just Guessed Phone PINs Without Seeing The Screen</title>
-      <link>https://www.techjuice.pk/gpt-6-3-astra-guesses-phone-pin-video/</link>
-      <guid isPermaLink="false">4437c38fac09</guid>
-      <pubDate>Wed, 16 Dec 2026 11:14:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>OpenAI&#x27;s GPT-6.3 Astra correctly guessed four of five smartphone PINs from video recordings, even with the screens hidden, in a test by Intelligence. Gemini 4 Neon got just one right, while Claude… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language</title>
-      <link>https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language</link>
-      <guid isPermaLink="false">c126438fe2b7</guid>
-      <pubDate>Wed, 16 Dec 2026 11:08:31 GMT</pubDate>
+      <title>They were laid off in the AI boom. But they’re still betting on tech</title>
+      <link>https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers</link>
+      <guid isPermaLink="false">796a10f22045</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:49 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
-      <description>Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign… (via The Guardian AI)</description>
+      <description>Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Streaming Market Data at Scale with NVIDIA Holoscan Finance</title>
+      <link>https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/</link>
+      <guid isPermaLink="false">7f6856ca2108</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">NVIDIA Developer</source>
+      <category>Tools</category>
+      <description>Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window... (via NVIDIA Developer)</description>
+    </item>
+    <item>
+      <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/</link>
+      <guid isPermaLink="false">4b6fd9785ad7</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">NVIDIA Developer</source>
+      <category>Tools</category>
+      <description>Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to... (via NVIDIA Developer)</description>
+    </item>
+    <item>
+      <title>Trust in Depth at work: Let agents do more, on your terms</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/</link>
+      <guid isPermaLink="false">30f148b3656e</guid>
+      <pubDate>Wed, 16 Dec 2026 16:43:51 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>AI agents can now act on a company&#x27;s behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Cost can be a challenge in full AI-driven video generation: Animaker CEO</title>
+      <link>https://www.thehindubusinessline.com/info-tech/cost-can-be-a-challenge-in-full-ai-driven-video-generation-animaker-ceo/article71823410.ece</link>
+      <guid isPermaLink="false">2c01b89abbd7</guid>
+      <pubDate>Wed, 16 Dec 2026 16:35:18 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>CEO RS Raghavan says Agent Max brings basic animated video cost down to $1-2; firm eyes 10-15 per cent topline growth in 2026 (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>OpenAI thinks AI agents need to get simpler</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
+      <guid isPermaLink="false">30892329e164</guid>
+      <pubDate>Wed, 16 Dec 2026 16:33:19 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech&#x27;s development: There was the year of ideation, the year of experimentation, the year of… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>IIT Kharagpur&#x27;s CSE department gets Rs 1 crore CSR grant from Nutanix to boost AI research - Careers360</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOdWJ3eEFQOFNab0dYX2d2dXNxbndwT2xiVnQ1QTRkbnJrVHUwSDRWZmkwRUYwQ05BcC1NMU9KRU41eUFhOGVCaV92emtWUDJlM0hMTFV4aXIwSW1kTDFzNHBFeElUSjh3VGxXX2w2Y1hlc3JSNFU0cmRtem11Y3g4bzNzUHhUMjZwUjNWMDdDOFZ5SmpDcUg4UDhWYnR1UkJPUVczZjRxZHczRmcteGdoU9IBtgFBVV95cUxOR1FpZXJoa05pdjNPc1hjV3VzY0FGQjV3aXJLZnhUQzBwYnJLNlRoMGZPSjZyVGJaLXd4RzZsUWtOdDRiR0RoakJpOFNEMHhLOWZfckdXM3did183dnd1OHhkbUN4VVJINFd2M0VVM0ZsUXBkUmVFV3NJTzlhQzBuWTFXVVdKUDg4ZFZhUi1sTEc2RFF2VnViY3pGbkpvamZLQUxKclJYaG5TWXFjYU02VXB0NTQ2UQ?oc=5</link>
+      <guid isPermaLink="false">8f58f9d90662</guid>
+      <pubDate>Wed, 16 Dec 2026 16:32:07 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>IIT Kharagpur&#x27;s CSE department gets Rs 1 crore CSR grant from Nutanix to boost AI research Careers360 (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Nvidia CEO Reportedly Admits to More Affairs That Could Land Him in Legal Trouble</title>
+      <link>https://propakistani.pk/2026/12/16/nvidia-ceo-reportedly-admits-to-more-affairs-that-could-land-him-in-legal-trouble/</link>
+      <guid isPermaLink="false">3ac73ff33dae</guid>
+      <pubDate>Wed, 16 Dec 2026 16:14:23 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Nvidia CEO Jensen Huang has reportedly admitted to having intimate relationships with at least two additional foreign women during a … (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Advancing frontier cyber defense with Gemini Titanium</title>
+      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
+      <guid isPermaLink="false">dfe2ff371af2</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:35 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google DeepMind</source>
+      <category>Company Blog</category>
+      <description> (via Google DeepMind)</description>
     </item>
   </channel>
 </rss>
