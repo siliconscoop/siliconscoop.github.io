@@ -6,7 +6,16 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:40:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ChatGPT’s desktop voice control is a wild glimpse of the future</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
+      <guid isPermaLink="false">206a3920e5a5</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>I&#x27;m usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT&#x27;s Skydive voice control mode for a bit, I&#x27;m completely rethinking that stance. It&#x27;s quick… (via The Verge AI)</description>
+    </item>
     <item>
       <title>AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV</title>
       <link>https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round</link>
@@ -24,6 +33,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>Jalapeño chip was tested on Meta’s Muse Spark Open 816B model, showing it could handle workloads beyond OpenAI’s own models. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Delhi HC refuses to restrain Netflix’s documentary, directs MIB to take the final call</title>
+      <link>https://www.medianama.com/2026/12/223-delhi-hc-restrain-netflix-documentary-mib/</link>
+      <guid isPermaLink="false">9508ccfac2e4</guid>
+      <pubDate>Wed, 16 Dec 2026 12:32:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>The court directed the Ministry of Information and Broadcasting to decide on Chandrashekhar&#x27;s pending representations under the IT Rules by December 17, a day before the documentary&#x27;s scheduled… (via MediaNama)</description>
     </item>
     <item>
       <title>Anthropic Has 8 AI Agents for Every Employee</title>
@@ -438,24 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Quantum Memory beyond Classical Bounds for Long-Context Language Models</title>
-      <link>https://arxiv.org/abs/2612.16703</link>
-      <guid isPermaLink="false">ffb34dc71749</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Auditing Rank-Based Evaluation with Finite Reference Banks</title>
-      <link>https://arxiv.org/abs/2612.21959</link>
-      <guid isPermaLink="false">ff105b7fedcd</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit finite-bank rank tests via rank symmetry and introduce exact-arithmetic… (via arXiv cs.LG)</description>
     </item>
   </channel>
 </rss>
