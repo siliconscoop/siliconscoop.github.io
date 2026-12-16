@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var PAGE_SIZE = 30;
+  var PAGE_SIZE = 30;      // cards added per "Load more" (divides evenly into 2 and 3 columns)
   var root = document.documentElement;
 
   // ------------------------------------------------------------ helpers
@@ -27,6 +27,11 @@
     return String(s).replace(/[&<>"']/g, function (ch) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
     });
+  }
+
+  // "Company Blog" -> "cat cat-company-blog" (colour classes defined in style.css)
+  function catClass(category) {
+    return "cat cat-" + String(category || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
 
   function escapeRegex(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
@@ -141,12 +146,13 @@
     return m;
   }
 
-  function buildChips(container, values, current, onPick, allLabel) {
+  function buildChips(container, values, current, onPick, allLabel, classFn) {
     container.innerHTML = "";
     var opts = allLabel ? [{ value: "", label: allLabel }] : [];
     values.forEach(function (v) { opts.push({ value: v, label: v }); });
     opts.forEach(function (o) {
-      var b = el("button", { type: "button", className: "chip", "aria-pressed": String(o.value === current), text: o.label });
+      var cls = "chip" + (classFn && o.value ? " " + classFn(o.value) : "");
+      var b = el("button", { type: "button", className: cls, "aria-pressed": String(o.value === current), text: o.label });
       b.dataset.value = o.value;
       b.addEventListener("click", function () { onPick(o.value); });
       container.appendChild(b);
@@ -174,7 +180,7 @@
       var ia = CATEGORY_ORDER.indexOf(a), ib = CATEGORY_ORDER.indexOf(b);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || a.localeCompare(b);
     });
-    buildChips($("category-chips"), cats, state.cat, function (v) { state.cat = v; update(); }, "All");
+    buildChips($("category-chips"), cats, state.cat, function (v) { state.cat = v; update(); }, "All", catClass);
 
     var topicCounts = countBy(allItems, function (i) { return i.topics; });
     var topics = Object.keys(topicCounts).sort(function (a, b) { return topicCounts[b] - topicCounts[a] || a.localeCompare(b); });
@@ -231,11 +237,13 @@
     }).join("");
   }
 
-  function renderItem(it) {
+  function renderItem(it, featured) {
     var time = el("time", { datetime: it.published, title: new Date(it.published).toLocaleString(), text: relativeTime(it.published) });
     var badge = el("button", { type: "button", className: "badge", title: "Show only " + it.source, text: it.source });
     badge.addEventListener("click", function () { state.source = it.source; update(); window.scrollTo({ top: 0 }); });
-    var meta = el("div", { className: "item-meta" }, [badge, el("span", { text: it.category }), time]);
+    var meta = el("div", { className: "item-meta" }, [
+      featured ? el("span", { className: "featured-label", text: "Latest" }) : null,
+      badge, el("span", { className: "cat-label", text: it.category }), time]);
     var link = el("a", { href: safeUrl(it.url), target: "_blank", rel: "noopener noreferrer", html: highlight(it.title) });
     var title = el("h2", { className: "item-title" }, [link]);
     var children = [meta, title];
@@ -249,15 +257,17 @@
       });
       children.push(tags);
     }
-    return el("li", { className: "item" }, [el("article", null, children)]);
+    return el("li", { className: "item " + catClass(it.category) + (featured ? " featured" : "") }, [el("article", null, children)]);
   }
 
   function renderMore() {
     var list = $("feed");
     var frag = document.createDocumentFragment();
-    filtered.slice(shown, shown + PAGE_SIZE).forEach(function (it) { frag.appendChild(renderItem(it)); });
+    var start = shown;
+    var count = start === 0 ? PAGE_SIZE + 1 : PAGE_SIZE;  // +1 for the big "Latest" card
+    filtered.slice(shown, shown + count).forEach(function (it, i) { frag.appendChild(renderItem(it, start === 0 && i === 0)); });
     list.appendChild(frag);
-    shown = Math.min(filtered.length, shown + PAGE_SIZE);
+    shown = Math.min(filtered.length, shown + count);
     var more = $("load-more");
     more.hidden = shown >= filtered.length;
     more.textContent = "Load more (" + (filtered.length - shown) + " left)";
