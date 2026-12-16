@@ -6,7 +6,70 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:45:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:40:43 GMT</lastBuildDate>
+    <item>
+      <title>AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV</title>
+      <link>https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round</link>
+      <guid isPermaLink="false">b3cc5095ba64</guid>
+      <pubDate>Wed, 16 Dec 2026 12:40:43 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The Bengaluru startup, founded by Airbnb&#x27;s first female engineer and AmbitionBox&#x27;s co-founder, says its people-search engine covers more than 850 million (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt</title>
+      <link>https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency</link>
+      <guid isPermaLink="false">326588b1a235</guid>
+      <pubDate>Wed, 16 Dec 2026 12:33:14 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Jalapeño chip was tested on Meta’s Muse Spark Open 816B model, showing it could handle workloads beyond OpenAI’s own models. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Anthropic Has 8 AI Agents for Every Employee</title>
+      <link>https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee</link>
+      <guid isPermaLink="false">af060cb772a3</guid>
+      <pubDate>Wed, 16 Dec 2026 12:28:10 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Almost all communication in Anthropic’s public internal channels now involves agents. In March, only 3% of communication was agent-to-agent. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</title>
+      <link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link>
+      <guid isPermaLink="false">594bea3ca11b</guid>
+      <pubDate>Wed, 16 Dec 2026 12:15:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
+      <category>News</category>
+      <description>Kansas man fighting Airbnb faces sanctions over his AI use. (via Ars Technica AI)</description>
+    </item>
+    <item>
+      <title>Bengaluru Startup General Autonomy Unveils Humanoid Robot for Indian Army</title>
+      <link>https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas</link>
+      <guid isPermaLink="false">c676b8bb0acf</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:52 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Bengaluru-based General Autonomy demonstrated the 1.43-metre bipedal robot at Shaurya Sandhya, but the Indian Army has announced no deployment plans. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>AI shopping is glitchy, messy, and maybe great for business</title>
+      <link>https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism</link>
+      <guid isPermaLink="false">cf7dc596399f</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Indian IT Wants to Turn AI’s Cybersecurity Problem Into a Business</title>
+      <link>https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business</link>
+      <guid isPermaLink="false">ccd1d5e980fa</guid>
+      <pubDate>Wed, 16 Dec 2026 11:57:17 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>AI-powered attacks are changing the economics of cybersecurity. Indian IT firms are acquiring capabilities and building partnerships to meet growing demand. (via Analytics India Magazine)</description>
+    </item>
     <item>
       <title>Meta’s Big Data Center Push Is Off to a Rocky Start</title>
       <link>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/</link>
@@ -393,69 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
       <category>Research</category>
       <description>When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit finite-bank rank tests via rank symmetry and introduce exact-arithmetic… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>NLS: Native Local Search for Asymmetric Routing via Learned Guidance</title>
-      <link>https://arxiv.org/abs/2612.23542</link>
-      <guid isPermaLink="false">fef7afbe374c</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Many real-world routing settings are inherently asymmetric because travel cost depends on direction. However, high-quality local search solvers, most notably the Lin-Kernighan-Helsgaun (LKH) family… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE</title>
-      <link>https://arxiv.org/abs/2612.19754</link>
-      <guid isPermaLink="false">fec77b8d1d6e</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>In overlap-scheduled, shared-cache relaxed self-speculative serving ($\delta=0.60$), step-level microbenchmark and teacher-forced local gains fail to transfer to free-running trajectory outcomes. We… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models</title>
-      <link>https://arxiv.org/abs/2612.23744</link>
-      <guid isPermaLink="false">fe68ce41c012</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Can a unified physics-informed learning framework resolve payoff irregularities, capture nonlocal jump dynamics, and accurately price options across diverse market conditions? We propose a… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>A lag-variance criterion for target network shaping: From linear critic-target dynamics to deep reinforcement learning</title>
-      <link>https://arxiv.org/abs/2612.23064</link>
-      <guid isPermaLink="false">fe55454f060c</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Target networks stabilize bootstrapped reinforcement learning, but standard exponential moving average (EMA) updates use a single rate to control both tracking lag and disturbance transmission. We… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Concept-based Measures of Disentanglement for Interpretable Data Descriptions</title>
-      <link>https://arxiv.org/abs/2612.24402</link>
-      <guid isPermaLink="false">fe114c337d2b</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>In a disentangled latent representation, each dimension captures a single factor of variation, yet verifying whether a model has actually learned such a representation remains difficult. Most… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>LocalKMeans: Convergence of Lloyd&#x27;s Algorithm with Distributed Local Iterations</title>
-      <link>https://arxiv.org/abs/2505.18420</link>
-      <guid isPermaLink="false">fdaab1f2a9ee</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>In this paper, we analyze the classical $K$-means alternating-minimization algorithm, also known as Lloyd&#x27;s algorithm (Lloyd, 1956), for a mixture of Gaussians in a data-distributed setting that… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation</title>
-      <link>https://arxiv.org/abs/2612.23001</link>
-      <guid isPermaLink="false">fc6b91b0d485</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Early and accurate detection of Mild Cognitive Impairment and Dementia remains an open issue in electroencephalogram (EEG)-based decision support systems. In this article, the researchers introduced… (via arXiv cs.AI)</description>
     </item>
   </channel>
 </rss>
