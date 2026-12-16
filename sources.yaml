@@ -228,3 +228,15 @@
   site: https://www.latent.space/
   category: Newsletter
   enabled: true
+
+- name: AI News Hub
+  feed: https://aienews.org/rss.xml
+  site: https://aienews.org/
+  category: News
+  enabled: true
+
+- name: The Rundown AI
+  feed: https://www.therundown.ai/feed
+  site: https://www.therundown.ai
+  category: Newsletter
+  enabled: true
