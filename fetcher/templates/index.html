@@ -1,0 +1,27 @@
+    <div class="status-bar">
+      <p class="last-updated" id="last-updated" aria-live="polite">Loading latest headlines…</p>
+    </div>
+
+    <section class="controls" aria-label="Filter headlines">
+      <div class="search-row">
+        <label class="visually-hidden" for="search">Search headlines</label>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" id="search" placeholder="Search headlines, sources, topics…" autocomplete="off" spellcheck="false">
+        </div>
+        <label class="visually-hidden" for="source-select">Filter by source</label>
+        <select id="source-select">
+          <option value="">All sources</option>
+        </select>
+      </div>
+      <div class="chip-row" id="category-chips" role="group" aria-label="Categories"></div>
+      <div class="chip-row topics" id="topic-chips" role="group" aria-label="Topics"></div>
+    </section>
+
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <ol class="feed" id="feed" aria-label="Headlines"></ol>
+    <div class="empty" id="empty" hidden></div>
+    <div class="more-row">
+      <button type="button" class="load-more" id="load-more" hidden>Load more</button>
+    </div>
+    <noscript><p class="empty">This page needs JavaScript to show the headlines. You can also subscribe to our <a href="feed.xml">RSS feed</a>.</p></noscript>

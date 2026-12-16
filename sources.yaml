@@ -1,0 +1,230 @@
+# =====================================================================
+#  AI News Radar — the list of news sources
+#  This is the ONLY file you need to edit to add or remove sources.
+#
+#  Easiest way to add one:   python fetcher/add_source.py https://example.com
+#  (or ask Claude Code: "add this site: https://example.com")
+#
+#  Each source looks like this:
+#    - name: Display name shown on the site
+#      feed: the RSS/Atom feed address
+#      site: the website's normal address (shown on the Sources page)
+#      category: News | Research | Company Blog | India | Tools | Policy | Newsletter
+#      enabled: true          # set to false to pause a source without deleting it
+#      max_per_run: 20        # optional: max new items taken per update (for noisy feeds)
+# =====================================================================
+
+# ---------- Company blogs ----------
+- name: OpenAI
+  feed: https://openai.com/news/rss.xml
+  site: https://openai.com/news/
+  category: Company Blog
+  enabled: true
+  max_per_run: 25
+
+- name: Google DeepMind
+  feed: https://deepmind.google/blog/rss.xml
+  site: https://deepmind.google/discover/blog/
+  category: Company Blog
+  enabled: true
+  max_per_run: 25
+
+- name: Google AI Blog
+  feed: https://blog.google/technology/ai/rss/
+  site: https://blog.google/technology/ai/
+  category: Company Blog
+  enabled: true
+
+- name: Google Research
+  feed: https://research.google/blog/rss/
+  site: https://research.google/blog/
+  category: Research
+  enabled: true
+  max_per_run: 25
+
+- name: NVIDIA Blog
+  feed: https://blogs.nvidia.com/feed/
+  site: https://blogs.nvidia.com/
+  category: Company Blog
+  enabled: true
+
+- name: NVIDIA Developer
+  feed: https://developer.nvidia.com/blog/feed
+  site: https://developer.nvidia.com/blog/
+  category: Tools
+  enabled: true
+  max_per_run: 15
+
+- name: Meta Engineering (AI)
+  feed: https://engineering.fb.com/category/ml-applications/feed/
+  site: https://engineering.fb.com/category/ml-applications/
+  category: Company Blog
+  enabled: true
+
+- name: Microsoft Research
+  feed: https://www.microsoft.com/en-us/research/feed/
+  site: https://www.microsoft.com/en-us/research/blog/
+  category: Research
+  enabled: true
+
+- name: Microsoft Source (AI)
+  feed: https://news.microsoft.com/source/topics/ai/feed/
+  site: https://news.microsoft.com/source/topics/ai/
+  category: Company Blog
+  enabled: true
+
+- name: Hugging Face
+  feed: https://huggingface.co/blog/feed.xml
+  site: https://huggingface.co/blog
+  category: Tools
+  enabled: true
+  max_per_run: 25
+
+- name: AWS Machine Learning Blog
+  feed: https://aws.amazon.com/blogs/machine-learning/feed/
+  site: https://aws.amazon.com/blogs/machine-learning/
+  category: Company Blog
+  enabled: true
+
+# ---------- News ----------
+- name: The Verge AI
+  feed: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+  site: https://www.theverge.com/ai-artificial-intelligence
+  category: News
+  enabled: true
+
+- name: MIT Technology Review AI
+  feed: https://www.technologyreview.com/topic/artificial-intelligence/feed
+  site: https://www.technologyreview.com/topic/artificial-intelligence/
+  category: News
+  enabled: true
+
+- name: Ars Technica AI
+  feed: https://arstechnica.com/ai/feed/
+  site: https://arstechnica.com/ai/
+  category: News
+  enabled: true
+
+- name: TechCrunch AI
+  feed: https://techcrunch.com/category/artificial-intelligence/feed/
+  site: https://techcrunch.com/category/artificial-intelligence/
+  category: News
+  enabled: true
+
+- name: Wired AI
+  feed: https://www.wired.com/feed/tag/ai/latest/rss
+  site: https://www.wired.com/tag/artificial-intelligence/
+  category: News
+  enabled: true
+
+- name: IEEE Spectrum AI
+  feed: https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+  site: https://spectrum.ieee.org/topic/artificial-intelligence/
+  category: News
+  enabled: true
+
+- name: The Guardian AI
+  feed: https://www.theguardian.com/technology/artificialintelligenceai/rss
+  site: https://www.theguardian.com/technology/artificialintelligenceai
+  category: News
+  enabled: true
+
+- name: MIT News AI
+  feed: https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml
+  site: https://news.mit.edu/topic/artificial-intelligence2
+  category: Research
+  enabled: true
+
+# ---------- Research ----------
+- name: arXiv cs.AI
+  feed: https://rss.arxiv.org/rss/cs.AI
+  site: https://arxiv.org/list/cs.AI/recent
+  category: Research
+  enabled: true
+  max_per_run: 10
+
+- name: arXiv cs.LG
+  feed: https://rss.arxiv.org/rss/cs.LG
+  site: https://arxiv.org/list/cs.LG/recent
+  category: Research
+  enabled: true
+  max_per_run: 10
+
+- name: Berkeley AI Research (BAIR)
+  feed: https://bair.berkeley.edu/blog/feed.xml
+  site: https://bair.berkeley.edu/blog/
+  category: Research
+  enabled: true
+
+# ---------- India ----------
+- name: Analytics India Magazine
+  feed: https://analyticsindiamag.com/feed/
+  site: https://analyticsindiamag.com/
+  category: India
+  enabled: true
+  max_per_run: 20
+
+- name: Economic Times AI
+  feed: https://economictimes.indiatimes.com/tech/artificial-intelligence/rssfeeds/119215726.cms
+  site: https://economictimes.indiatimes.com/tech/artificial-intelligence
+  category: India
+  enabled: true
+  max_per_run: 20
+
+- name: Mint AI
+  feed: https://www.livemint.com/rss/AI
+  site: https://www.livemint.com/ai
+  category: India
+  enabled: true
+  max_per_run: 20
+
+- name: Indian Express AI
+  feed: https://indianexpress.com/section/technology/artificial-intelligence/feed/
+  site: https://indianexpress.com/section/technology/artificial-intelligence/
+  category: India
+  enabled: true
+  max_per_run: 20
+
+- name: MediaNama
+  feed: https://www.medianama.com/feed/
+  site: https://www.medianama.com/
+  category: Policy
+  enabled: true
+
+# ---------- Newsletters & independent blogs ----------
+- name: Import AI
+  feed: https://importai.substack.com/feed
+  site: https://importai.substack.com/
+  category: Newsletter
+  enabled: true
+
+- name: The Batch (DeepLearning.AI)
+  feed: https://charonhub.deeplearning.ai/rss/
+  site: https://www.deeplearning.ai/the-batch/
+  category: Newsletter
+  enabled: true
+
+- name: Ahead of AI (Sebastian Raschka)
+  feed: https://magazine.sebastianraschka.com/feed
+  site: https://magazine.sebastianraschka.com/
+  category: Newsletter
+  enabled: true
+
+- name: Simon Willison
+  feed: https://simonwillison.net/atom/everything/
+  site: https://simonwillison.net/
+  category: Tools
+  enabled: true
+  max_per_run: 15
+
+- name: Interconnects (Nathan Lambert)
+  feed: https://www.interconnects.ai/feed
+  site: https://www.interconnects.ai/
+  category: Newsletter
+  enabled: true
+
+- name: Latent Space
+  feed: https://www.latent.space/feed
+  site: https://www.latent.space/
+  category: Newsletter
+  enabled: true

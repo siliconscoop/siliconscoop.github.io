@@ -1,0 +1,22 @@
+    <article class="page">
+      <h1>About {{site_name}}</h1>
+      <p>{{site_name}} is a news <strong>aggregator</strong>. It gathers the latest headlines about artificial intelligence from {{source_count}} publishers in one place, so you can scan them quickly and then read the full story on the publisher's own website.</p>
+
+      <h2>How it works</h2>
+      <ul>
+        <li>Once an hour, an automated job reads each publisher's public <strong>RSS or Atom feed</strong>, the format publishers offer for exactly this purpose. We do not scrape web pages.</li>
+        <li>For each article we keep only the <strong>headline, source name, date, link and a short excerpt</strong> (up to 200 characters of plain text). We never copy full articles or images.</li>
+        <li>Every headline links to the <strong>original article</strong>, and the publisher's name is shown next to it.</li>
+        <li>Headlines are kept for {{retention_days}} days, then removed.</li>
+        <li>There are no ads, no tracking and no analytics on this site.</li>
+      </ul>
+
+      <h2>Who owns the content</h2>
+      <p>All headlines, excerpts and articles belong to their original publishers and authors. {{site_name}} does not claim any ownership of them and is not affiliated with any of the publishers listed on the <a href="sources.html">Sources</a> page.</p>
+
+      <h2>Takedown requests and contact</h2>
+      <p>If you are a publisher and would like your content removed, or a feed adjusted, email <a href="mailto:{{contact_email}}">{{contact_email}}</a> and include your website address. Requests are handled promptly, and your feed will be removed from the next update.</p>
+
+      <h2>Subscribe</h2>
+      <p>You can follow the combined headline stream in any feed reader: <a href="feed.xml">RSS feed</a>.</p>
+    </article>

@@ -1,0 +1,47 @@
+# =====================================================================
+#  AI News Radar — site settings
+#  This is the file to edit to change the site's name, text and limits.
+#  After editing, the change shows up on the next hourly update
+#  (or run the fetcher yourself: see README).
+# =====================================================================
+
+# The name shown at the top of every page and in browser tabs.
+site_name: "AI News Radar"
+
+# One short line shown under the site name.
+tagline: "The latest AI headlines from across the web, refreshed every hour."
+
+# The public address of the site (no trailing slash).
+# Used in our RSS feed, sitemap and link previews.
+site_url: "https://siliconscoop.github.io"
+
+# Email address shown on the About page for questions and takedown requests.
+# REPLACE THIS with an address you want to make public.
+contact_email: "contact@example.com"
+
+# How many headlines to keep in total (the oldest are dropped first).
+max_items: 2000
+
+# Delete headlines older than this many days.
+retention_days: 30
+
+# How many items go into our own RSS feed (site/feed.xml).
+feed_items: 50
+
+# Identifies us to the websites we read feeds from. Keep it honest.
+user_agent: "AINewsRadarBot/1.0 (+https://siliconscoop.github.io/about.html; RSS aggregator)"
+
+# Topic tags: a headline gets a tag if its title or excerpt contains
+# any of the listed words (not case-sensitive, whole words only).
+# Add, remove or rename freely. The site builds its topic filters from this list.
+topics:
+  OpenAI: ["OpenAI", "ChatGPT", "GPT-4", "GPT-5", "Sora", "Sam Altman"]
+  Anthropic: ["Anthropic", "Claude"]
+  Google: ["Google", "Gemini", "DeepMind", "Gemma", "Bard"]
+  Meta: ["Meta", "Llama", "Zuckerberg"]
+  Microsoft: ["Microsoft", "Copilot", "Azure"]
+  NVIDIA: ["NVIDIA", "GPU", "GPUs", "CUDA", "Jensen Huang"]
+  Open Source: ["open source", "open-source", "open weights", "open-weight", "Hugging Face", "Mistral", "DeepSeek", "Qwen"]
+  Regulation: ["regulation", "regulator", "AI Act", "legislation", "lawsuit", "copyright", "policy", "ban", "antitrust", "MeitY"]
+  Agents: ["agent", "agents", "agentic"]
+  Robotics: ["robot", "robots", "robotics", "humanoid"]
