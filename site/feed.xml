@@ -6,7 +6,34 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:30:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:45:00 GMT</lastBuildDate>
+    <item>
+      <title>Meta’s Big Data Center Push Is Off to a Rocky Start</title>
+      <link>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/</link>
+      <guid isPermaLink="false">5ade34164691</guid>
+      <pubDate>Wed, 16 Dec 2026 11:45:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>Chemists’ body backs FRAI’s warning of monopolisation and job losses due to quick commerce</title>
+      <link>https://www.medianama.com/2026/12/223-chemists-frai-monopolisation-quick-commerce/</link>
+      <guid isPermaLink="false">ba883f776690</guid>
+      <pubDate>Wed, 16 Dec 2026 11:35:02 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>The SCDA highlighted FRAI&#x27;s white paper on the negative of effects of quick commerce on Kirana shops in its letter to the Prime Minister, stressing that it could lead to job losses and… (via MediaNama)</description>
+    </item>
+    <item>
+      <title>How Russian recruitment scam used AI, social media to lure men into Ukraine war</title>
+      <link>https://indianexpress.com/article/technology/artificial-intelligence/how-russian-recruitment-scam-used-ai-ukraine-war-11008601/</link>
+      <guid isPermaLink="false">aefc4326e663</guid>
+      <pubDate>Wed, 16 Dec 2026 11:31:14 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
+      <category>India</category>
+      <description> (via Indian Express AI)</description>
+    </item>
     <item>
       <title>Anthropic&#x27;s AI agents now outnumber human employees 8 to 1; company says they completed 200 times more work in October</title>
       <link>https://www.livemint.com/ai/anthropics-ai-agents-now-outnumber-human-employees-8-to-1-company-says-they-completed-200-times-more-work-in-october-11797419410980.html</link>
@@ -429,33 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
       <category>Research</category>
       <description>Early and accurate detection of Mild Cognitive Impairment and Dementia remains an open issue in electroencephalogram (EEG)-based decision support systems. In this article, the researchers introduced… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling</title>
-      <link>https://arxiv.org/abs/2612.23516</link>
-      <guid isPermaLink="false">fb56ffeb931e</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Can an individual&#x27;s internal state be inferred in the absence of direct observation? This question is increasingly critical in multimodal interaction settings where privacy constraints, occlusion… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>TrioPose: Native Triple-Stream Diffusion Transformers for Pose-Guided Text-to-Image Generation</title>
-      <link>https://arxiv.org/abs/2606.07053</link>
-      <guid isPermaLink="false">fa113333f28d</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Pose-guided text-to-image generation often suffers from limb distortions and feature crosstalk in complex multi-person scenarios. While existing UNet-based adapters struggle with long-range spatial… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction</title>
-      <link>https://arxiv.org/abs/2612.17759</link>
-      <guid isPermaLink="false">f9ec36021945</guid>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Predicting the condition-specific phenotypic effects of gene deletions in yeast is a central task in functional genomics for characterizing gene function and prioritizing unmeasured perturbations… (via arXiv cs.AI)</description>
     </item>
   </channel>
 </rss>
