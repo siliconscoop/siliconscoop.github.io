@@ -6,456 +6,456 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:25:34 GMT</lastBuildDate>
     <item>
-      <title>Introducing Eleven Lipsync, our first lip sync model</title>
-      <link>https://elevenlabs.io/blog/eleven-lipsync</link>
-      <guid isPermaLink="false">309c946fdffe</guid>
-      <pubDate>Thu, 17 Dec 2026 15:48:42 GMT</pubDate>
+      <title>Gustave Roussy Joins Bioptimus to Link Tumor Samples With Treatment Outcomes</title>
+      <link>https://www.unite.ai/gustave-roussy-bioptimus-cancer-treatment-outcomes/</link>
+      <guid isPermaLink="false">85a97ac58fda</guid>
+      <pubDate>Thu, 17 Dec 2026 20:25:34 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker&#x27;s lips to any audio track. (via AI News Hub)</description>
+      <description>French cancer center Gustave Roussy will link tumor samples from consenting patients with records of the treatments they received and how they responded. The work is part of a long-term partnership… (via AI News Hub)</description>
     </item>
     <item>
-      <title>House voting under way in effort to override Trump’s veto of Epstein bill – live</title>
-      <link>https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates</link>
-      <guid isPermaLink="false">5af6d09c03c1</guid>
-      <pubDate>Thu, 17 Dec 2026 15:48:30 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
+      <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
+      <guid isPermaLink="false">c6b36ff4217d</guid>
+      <pubDate>Thu, 17 Dec 2026 20:25:08 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>Trump called his last-minute veto ‘courageous’ and vowed to repeatedly veto future Epstein bills, despite not having that power House to vote on overriding Trump veto of Epstein bill Sign up for the… (via The Guardian AI)</description>
+      <description>Paris-based foundation model developer Mistral AI SAS today announced the launch of the Mistral 5 family of models, starting with Nano and Flash, officially dubbed the “NanoChonks.” The company has… (via AI News Hub)</description>
     </item>
     <item>
-      <title>Frontier labs aren’t opening up AI chatbots for user safety testing</title>
-      <link>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</link>
-      <guid isPermaLink="false">95d3bf167c60</guid>
-      <pubDate>Thu, 17 Dec 2026 15:21:16 GMT</pubDate>
+      <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE</title>
+      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5</link>
+      <guid isPermaLink="false">c118dde7581b</guid>
+      <pubDate>Thu, 17 Dec 2026 20:25:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Mistral announces Nano and Flash, the first two Mistral 5 AI family models SiliconANGLE (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Inside Google’s Decision to Roll Out A.I. for Kids</title>
+      <link>https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html</link>
+      <guid isPermaLink="false">9ce331e02b2e</guid>
+      <pubDate>Thu, 17 Dec 2026 20:24:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>How Anthropic is Eating IT Services and Niche AI Apps</title>
+      <link>https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps</link>
+      <guid isPermaLink="false">fce66503ec7c</guid>
+      <pubDate>Thu, 17 Dec 2026 20:18:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>It’s no secret that corporate spending on AI is rapidly eating into spending on traditional software, as we have covered extensively. New data from Zip, whose software helps companies buy other… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Faraday Future is selling its EV business to focus on &#x27;Physical AI&#x27;</title>
+      <link>https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/</link>
+      <guid isPermaLink="false">1ef57eada6ca</guid>
+      <pubDate>Thu, 17 Dec 2026 20:17:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The company chased EV hype for 12 years with few results. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Anthropic lets Claude-based apps offer customers zero data retention</title>
+      <link>https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products</link>
+      <guid isPermaLink="false">44f8923b1472</guid>
+      <pubDate>Thu, 17 Dec 2026 20:04:01 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Anthropic has extended Enterprise Frontier Safeguards so companies building products on Claude can offer zero data retention to their eligible customers. Data stays in the customer’s or product… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Claude&#x27;s new Quick Write feature lets you dictate into almost any desktop app</title>
+      <link>https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/</link>
+      <guid isPermaLink="false">6dff994aa73d</guid>
+      <pubDate>Thu, 17 Dec 2026 20:02:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Anthropic has added &quot;Quick Write&quot; to Claude&#x27;s desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>House Democrats Have an AI Bill of Rights. Now They Need Some Laws</title>
+      <link>https://gizmodo.com/house-democrats-ai-bill-of-rights-jeffries-2000853786</link>
+      <guid isPermaLink="false">8df08c1eb05a</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The document provides a framework for Democrats&#x27; expected scrutiny on AI during the incoming Congress. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them</title>
+      <link>https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/</link>
+      <guid isPermaLink="false">12f8255e7f53</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The company is putting up $100 million to fund research that can verify or disprove the theories that its AI model has found (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
+      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
+      <guid isPermaLink="false">37307a6af782</guid>
+      <pubDate>Thu, 17 Dec 2026 19:55:41 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
       <category>News</category>
-      <description>AI safety researchers say they can&#x27;t determine if chatbots are safe for users&#x27; mental health without more access from frontier labs. (via TechCrunch AI)</description>
+      <description>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations. (via TechCrunch AI)</description>
     </item>
     <item>
-      <title>Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs</title>
-      <link>https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china</link>
-      <guid isPermaLink="false">f0f11ef339ca</guid>
-      <pubDate>Thu, 17 Dec 2026 15:15:00 GMT</pubDate>
+      <title>OpenAI eyes retail investors in new job posting ahead of expected IPO</title>
+      <link>https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html</link>
+      <guid isPermaLink="false">3f15d253d894</guid>
+      <pubDate>Thu, 17 Dec 2026 19:53:03 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>The theft has been going on for months and even involved employees working directly on the production line. (via AI News Hub)</description>
+      <description>The person hired will report to OpenAI&#x27;s head of investor relations and &quot;shape how retail investors understand OpenAI&#x27;s business and long-term strategy.&quot; (via AI News Hub)</description>
     </item>
     <item>
-      <title>Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon</title>
-      <link>https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/</link>
-      <guid isPermaLink="false">7477ed408b72</guid>
-      <pubDate>Thu, 17 Dec 2026 15:06:45 GMT</pubDate>
+      <title>Disney Approved to License Tech Behind Chatbot Said to Harm Kids</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids</link>
+      <guid isPermaLink="false">b0bda31aea23</guid>
+      <pubDate>Thu, 17 Dec 2026 19:46:57 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up… (via AI News Hub)</description>
+      <description>Walt Disney Co. won court permission to license technology behind artificial-intelligence chatbots for children and to shield the programmers who built the platform from any potential lawsuits that… (via AI News Hub)</description>
     </item>
     <item>
-      <title>MediaTek Backs TYLsemi’s Chiplet Platform for Custom AI Silicon</title>
-      <link>https://www.unite.ai/mediatek-backs-tylsemis-chiplet-platform-for-custom-ai-silicon/</link>
-      <guid isPermaLink="false">ee29c215fae7</guid>
-      <pubDate>Thu, 17 Dec 2026 15:06:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>MediaTek has invested in TYLsemi, backing the startup’s effort to supply reusable chiplet building blocks for custom AI infrastructure. TYLsemi announced the investment on December 17, 2026, saying… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Lithuania signs the funding deal for its €130M LitAI AI factory</title>
-      <link>https://thenextweb.com/news/litai-ai-factory-lithuania-vilnius-university-130m</link>
-      <guid isPermaLink="false">086a28639d98</guid>
-      <pubDate>Thu, 17 Dec 2026 15:06:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Lithuania has signed the funding agreement for LitAI, a €130 million AI factory led by Vilnius University. The national AI factory will give researchers, start-ups, companies and public bodies a… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Lenovo is building an RTX Spark gaming laptop with no dedicated GPU, and it looks surprisingly sleek</title>
-      <link>https://www.digitaltrends.com/computing/lenovo-is-set-to-launch-gaming-laptop-with-nvidia-rtx-spark-in-ces-2027/</link>
-      <guid isPermaLink="false">78f010ea59a8</guid>
-      <pubDate>Thu, 17 Dec 2026 15:02:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>After testing NVIDIA RTX Spark processor in creator laptops for a while, Lenovo is finally bringing it to their Legion laptops, starting with Legion 7n. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>IISc’s AI-enabled oral cancer screening initiative reaches 80,000 people across India - The Hindu</title>
-      <link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRGU4bHBHUkJlZTJ4Q0k0RFB6MzhzSHhWbTZTVUM5Q0NuVUJRTHlfNEt2RC00TFFCUzBmX25MWjNUbkdwVE1YSFFkSVV6RWVpWUg3UHBSZ240WnRNZUdxZ1NndFdOQTdKaE54TU5mUnA4THpFNUU1eGUyYXA5aHJuQnVLSlRqMi0xcU9sYTNPdkVmb05MTkgwcDU0MURCSkQ0Q2ZaZ1pQMTNVSTYyODJGTXIzaW0xUXlmemh2WmcwRmVDZldjOEM3OEJ3ZDdjR1M2V2tCdFpEdndlUXhhZVBSQjZMVEhScU3SAe4BQVVfeXFMUEtPM1JSamVvUi1wLWI5a2ZEanV0TEZzWlJWemhpTk9BdUFSS1FNSUhLcHh2ZGVONVp5Ykd4UVVfcUtYRndfeVRnVVVBTXgxZ2ltY2pCUUpwOGNpVjQxaHY3V0M3ZlN2T0JncFM5c0hIOHAxQmV4SkRvZW9ZcllkTzZsTDN3Tm5KMXJLMTJzUTNSUjBrOGtpOXAxQVhZRV9keUhnaUhnNThoTzRKOW1Mb2V5ZHpNeU9kemRXY01ZaHpXb0dvWXhNQWdua2ZqZ2dFVEtMUHhrcnlyXzVzWno5a191aFZadjdoUGVqVUdQdw?oc=5</link>
-      <guid isPermaLink="false">a9ef27f96c63</guid>
-      <pubDate>Thu, 17 Dec 2026 15:01:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>IISc’s AI-enabled oral cancer screening initiative reaches 80,000 people across India The Hindu (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Personal Agents Struggle with Emotional Intelligence</title>
-      <link>https://www.theinformation.com/articles/personal-agents-struggle-emotional-intelligence</link>
-      <guid isPermaLink="false">cdfe85942544</guid>
-      <pubDate>Thu, 17 Dec 2026 15:01:24 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Before we get to today’s news about a new test for personal AI assistants, my colleague Jyoti and I have to point out some of the juiciest details that emerged Wednesday in declarations from former… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Signal’s Meredith Whittaker warns AI could end private messaging within two years</title>
-      <link>https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</link>
-      <guid isPermaLink="false">e304c5d07437</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Top 5 AI Software Development Trends of 2026</title>
-      <link>https://latent.space/p/top-5-ai-dev-trends-2026/</link>
-      <guid isPermaLink="false">7416798eda26</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse! (via Latent Space)</description>
-    </item>
-    <item>
-      <title>Google’s New AI Can Turn Your Notes Into Complete Audio Shows</title>
-      <link>https://propakistani.pk/2026/12/17/googles-new-ai-can-turn-your-notes-into-complete-audio-shows/</link>
-      <guid isPermaLink="false">831898546ea3</guid>
-      <pubDate>Thu, 17 Dec 2026 14:54:04 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google has introduced a new artificial intelligence feature that can transform documents, lecture notes, and other study materials into customized … (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
-      <guid isPermaLink="false">6531b65f6233</guid>
-      <pubDate>Thu, 17 Dec 2026 14:49:19 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
-      <guid isPermaLink="false">99c9a3637d81</guid>
-      <pubDate>Thu, 17 Dec 2026 14:30:22 GMT</pubDate>
+      <title>Small pipes could be a big business—if Autofac can automate it</title>
+      <link>https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/</link>
+      <guid isPermaLink="false">1ca263296c19</guid>
+      <pubDate>Thu, 17 Dec 2026 19:30:32 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
       <category>News</category>
-      <description>Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies… (via TechCrunch AI)</description>
+      <description>Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig… (via TechCrunch AI)</description>
     </item>
     <item>
-      <title>JPMorgan&#x27;s bankers for the ultra rich are getting a small army of AI agents</title>
-      <link>https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html</link>
-      <guid isPermaLink="false">5fde6479f8e5</guid>
-      <pubDate>Thu, 17 Dec 2026 14:30:01 GMT</pubDate>
+      <title>Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing</title>
+      <link>https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">146f1dc3edd8</guid>
+      <pubDate>Thu, 17 Dec 2026 19:29:17 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers. (via AI News Hub)</description>
+      <description>Lutnick often appeared agitated during the committee hearing, accusing senators of quoting &quot;fake news&quot;. (via AI News Hub)</description>
     </item>
     <item>
-      <title>Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals</title>
-      <link>https://analyticsindiamag.com/ai-news/accenture-revenue-rises-4-sees-momentum-in-50-million-ai-and-data-deals</link>
-      <guid isPermaLink="false">498a88d59b58</guid>
-      <pubDate>Thu, 17 Dec 2026 14:29:13 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>In Q1 FY27, Accenture reported double-digit growth in cybersecurity, a 58% productivity gain in a UK AI trial, and more than 65% fixed-price bookings. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate</title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate</link>
-      <guid isPermaLink="false">66f9eeee6eea</guid>
-      <pubDate>Thu, 17 Dec 2026 14:28:41 GMT</pubDate>
+      <title>Oracle’s $300 billion OpenAI deal is at the heart of its risky AI bet</title>
+      <link>https://www.fastcompany.com/91660131/oracles-300-billion-openai-deal-is-at-the-heart-of-its-risky-ai-bet?partner=rss</link>
+      <guid isPermaLink="false">c878569140f8</guid>
+      <pubDate>Thu, 17 Dec 2026 19:26:04 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
-      <description>Commerce Secretary Howard Lutnick said he expects former Megaspeed International Pte executive Alice Huang, who played a central role in the Nvidia Corp. scandal, to be indicted “very soon.” (via AI News Hub)</description>
+      <description>Oracle is pivoting aggressively into AI . But will its gamble pay off? That’s the big question after the Texas-based company released its second-quarter results for fiscal year 2027 on Monday. Sure… (via AI News Hub)</description>
     </item>
     <item>
-      <title>Infosys Bank Tech Index Vol. 7: Cybersecurity Leads Spend, AI Lags Behind - CXOToday.com</title>
-      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMkx0dHJ3bXBMeTV5YThnR2ZlVFJEZHFmbWZzaWM3MUIwdnJvMHRKejRKekNmUXo5VmVCbktuRkxwcGdmc1FvRHhnUldINFk0MUlOOFZGRnNvdUlPSldIR05yZnBFQnVuaUFBUFI1dnhuNFhhYm1uSERoZWNlTTQ3ampxU2FaYmdYTjBSSWNzTE9HMFhrRzRoN2V0QW0xbzNSUFBtbU5IU3U4dw?oc=5</link>
-      <guid isPermaLink="false">10f84fcf872a</guid>
-      <pubDate>Thu, 17 Dec 2026 14:26:16 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Infosys Bank Tech Index Vol. 7: Cybersecurity Leads Spend, AI Lags Behind CXOToday.com (via AI News Hub)</description>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="false">095590ad8c10</guid>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Hugging Face</source>
+      <category>Tools</category>
+      <description> (via Hugging Face)</description>
     </item>
     <item>
-      <title>Dream11 To Begin New Innings With AI Platform For Sports Fans</title>
-      <link>https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/</link>
-      <guid isPermaLink="false">4d601e39a864</guid>
-      <pubDate>Thu, 17 Dec 2026 14:19:16 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>In another attempt at revamping its business post regulatory crackdown on RMG, Harsh Jain has announced that Dream11 is now… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Foxconn says Nvidia AI chips stolen in Taiwan</title>
-      <link>https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan</link>
-      <guid isPermaLink="false">e5464aa857a2</guid>
-      <pubDate>Thu, 17 Dec 2026 14:17:18 GMT</pubDate>
+      <title>GPT-6.3 Astra fuelling AI doomsday fears</title>
+      <link>https://economictimes.indiatimes.com/news/international/world-news/openais-gpt-6-3-astra-fuelling-ai-doomsday-fears-chatgpts-new-ai-model-can-diagnose-car-problems-build-3d-worlds-and-guess-phone-passwords-check-price-features-and-more/articleshow/136831819.cms</link>
+      <guid isPermaLink="false">76a550d76df2</guid>
+      <pubDate>Thu, 17 Dec 2026 19:22:34 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description> (via AI News Hub)</description>
     </item>
     <item>
-      <title>KIME raises €5.8M to help companies market to AI agents</title>
-      <link>https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/</link>
-      <guid isPermaLink="false">e85202164512</guid>
-      <pubDate>Thu, 17 Dec 2026 14:16:47 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Tenable Announces AI Model Selection for Tenable One Exposure Management Platform - Quiver Quantitative</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWE4UGlVdXh2Q0UzRnl6UEZ0X3dKbGZycm1sX1VYSlBzb25fb3ozYzNiWmc0WGlWdG43ZFFrcTE4M2liREkyZmlPZFZFZXVHdlUzZjVfV21Bd2FOVnJFdVRhLVgzZG5rOWFIUXktMjFBNi1pNGJObEhsYm5WZzNiamlvclVMRU9QRndCNDFhSlVoTHVLNUpSQ3lmWmlkSEhMVkx5cldzcFhEb3Fuc01jMVJJOWQ?oc=5</link>
-      <guid isPermaLink="false">a582aa6c1edc</guid>
-      <pubDate>Thu, 17 Dec 2026 14:15:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Tenable Announces AI Model Selection for Tenable One Exposure Management Platform Quiver Quantitative (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model</title>
-      <link>https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</link>
-      <guid isPermaLink="false">4d78bf502a3f</guid>
-      <pubDate>Thu, 17 Dec 2026 14:14:33 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous - Analytics India Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTNZWHBvUWFtVnd4WnNUZzc2Y0N3TzBmaTlCWTMtcmtTSWJJWGgzTlZsLWtaM0FjLUFsQURRTVVNWGhQTkxQVFdQcDh2V0JRdGVxMjRXWURGMDBuZHo2MzBwN09TT1FNTTIzakstcFdXR0hHNVpHU2xoTE1hTDRDd29KTWpDYzdYUldhcmtxekFkd0V0Zk8ybVZ1UWpmS1RaaEJ2UWFQTTRmOFpZR3RaZ3N3?oc=5</link>
-      <guid isPermaLink="false">9bbea5df0560</guid>
-      <pubDate>Thu, 17 Dec 2026 14:13:56 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous Analytics India Magazine (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous</title>
-      <link>https://analyticsindiamag.com/ai-features/anthropics-india-lab-is-comingand-indian-ai-startups-should-be-nervous</link>
-      <guid isPermaLink="false">2992004a6724</guid>
-      <pubDate>Thu, 17 Dec 2026 14:13:56 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Anthropic’s move puts Indian startups in an interesting position. They will now have to compete with the AI giant for the same public-sector contracts. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain</title>
-      <link>https://latent.space/p/langchain-agents/</link>
-      <guid isPermaLink="false">c1b8cc2c56e9</guid>
-      <pubDate>Thu, 17 Dec 2026 14:07:52 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain… (via Latent Space)</description>
-    </item>
-    <item>
-      <title>‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up</title>
-      <link>https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam</link>
-      <guid isPermaLink="false">c83a1658615b</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:42 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Workstream AI wants hourly workers to show robots how the job is done</title>
-      <link>https://siliconangle.com/2026/12/17/workstream-ai-wants-hourly-workers-to-show-robots-how-the-job-is-done/</link>
-      <guid isPermaLink="false">9e12db59dc69</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:34 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Hourly workforce management platform company Workstream AI today launched Workstream AI Data Labs, a robotics data lab that provides artificial intelligence labs and robotics companies with training… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Could Hardwired Hardware Pause Frontier AI Development?</title>
-      <link>https://spectrum.ieee.org/hardwired-pause-ai-frontier-models</link>
-      <guid isPermaLink="false">22d1f09333a4</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:01 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">IEEE Spectrum AI</source>
-      <category>News</category>
-      <description>In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of people, including Turing Award winner Yoshua Bengio and… (via IEEE Spectrum AI)</description>
-    </item>
-    <item>
-      <title>What artists taught us about creative tools in 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
-      <guid isPermaLink="false">6d956e4e30c0</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
-      <category>Company Blog</category>
-      <description>Scrolling collage of various artistic works (via Google AI Blog)</description>
-    </item>
-    <item>
-      <title>Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses</title>
-      <link>https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/</link>
-      <guid isPermaLink="false">17d84f350a85</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Alibaba, Tencent, ByteDance Seek Smaller Korean Memory Deals - AI Weekly</title>
-      <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0xJMC1ObXZEY3VoSUplX1JRM0JfZGR3cXpzZ3QtRTlrSVI0WXA2LVVOTVl2RldLSVA4Q2Vvcl82VmNLSE51MldBaElLaDBaU3VoeVFjdFVyZDRZV0pxbncyc0RUV0dMM09VYXMzSW1sR1B1MmhnaDRjWC1ma3U4SGlqSHh6ckdId09NZVhR?oc=5</link>
-      <guid isPermaLink="false">6e6789cb9121</guid>
-      <pubDate>Thu, 17 Dec 2026 13:57:53 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Alibaba, Tencent, ByteDance Seek Smaller Korean Memory Deals AI Weekly (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI’s new model: Breaking windows and then getting paid to fix them</title>
-      <link>https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">e120365bfc1d</guid>
-      <pubDate>Thu, 17 Dec 2026 13:49:19 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>HSBC prevents AI agents from accessing customer accounts</title>
-      <link>https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts</link>
-      <guid isPermaLink="false">387ef3e86e65</guid>
-      <pubDate>Thu, 17 Dec 2026 13:33:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Who’s responsible for what an AI agent does with your money? No one’s sure</title>
-      <link>https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law</link>
-      <guid isPermaLink="false">e3710ea987f1</guid>
-      <pubDate>Thu, 17 Dec 2026 13:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&#x27;t come… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information</title>
-      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5</link>
-      <guid isPermaLink="false">c298ff469634</guid>
-      <pubDate>Thu, 17 Dec 2026 13:27:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix The Information (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google launches Titanium, its first dedicated cyber model, but only for vetted defenders</title>
-      <link>https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376</link>
-      <guid isPermaLink="false">791de1b72af6</guid>
-      <pubDate>Thu, 17 Dec 2026 13:26:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google has released Gemini Titanium, its first artificial intelligence (AI) model built specifically for cybersecurity work, and is keeping it on a short leash. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>The new Apple products and services you can expect in 2027</title>
-      <link>https://www.engadget.com/2348841/apple-new-products-services-2027/</link>
-      <guid isPermaLink="false">0d22a4ba28ac</guid>
-      <pubDate>Thu, 17 Dec 2026 13:15:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it&#x27;ll be even bigger. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>The Download: AI’s year in 10 charts and China’s grip on rare earths</title>
-      <link>https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/</link>
-      <guid isPermaLink="false">3c2ba005e4c3</guid>
-      <pubDate>Thu, 17 Dec 2026 13:10:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Big Tech tightens platform control as AI agents challenge business models</title>
-      <link>https://www.thehindubusinessline.com/info-tech/big-tech-tightens-platform-control-as-ai-agents-challenge-business-models/article71826607.ece</link>
-      <guid isPermaLink="false">2b714f1544be</guid>
-      <pubDate>Thu, 17 Dec 2026 13:02:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google prohibits scraping or systematically probing Workspace APIs and access points beyond what is necessary to complete user-authorised tasks (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Octave Expands Reliance NXG Quality Management System - Quality Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPSU1nZmlZdE5tUFZMQWVLZ1paYTJILWhKUkkxNGYzdmk1dWJESVNkU3prWGxLaWY3Vk5wZFdINEl2WWdwWktTMmQwTE00a2xiVVBmbGF2REJ3ZVM1SGs4aHFZOXZXeENqLVFDR2x2N184Vm5FZENpd1hIZHZ4Y0NMa0xyX1pLR1AwdTA1VkVDX29jMUx0aDFERUkxdnc?oc=5</link>
-      <guid isPermaLink="false">32f299f32d07</guid>
-      <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Octave Expands Reliance NXG Quality Management System Quality Magazine (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Lutnick’s Strategy on Chips Is to Blame the Biden Administration</title>
-      <link>https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html</link>
-      <guid isPermaLink="false">2788c6333765</guid>
-      <pubDate>Thu, 17 Dec 2026 12:51:41 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>The secretary’s rebuttal follows months after the Trump administration approved sales of powerful Nvidia chips to China (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google to let schools and parents turn off AI in Search for children under proposed FTC settlement</title>
-      <link>https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/</link>
-      <guid isPermaLink="false">e87a1c366071</guid>
-      <pubDate>Thu, 17 Dec 2026 12:35:24 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Access the copy of the court order here: [PDF] Google said schools and parents could choose a version of Google… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push</title>
-      <link>https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push</link>
-      <guid isPermaLink="false">d93a8e5a0138</guid>
-      <pubDate>Thu, 17 Dec 2026 12:30:13 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’</title>
-      <link>https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama</link>
-      <guid isPermaLink="false">d6ee3d8558a4</guid>
-      <pubDate>Thu, 17 Dec 2026 12:02:40 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>The law needs to protect both AI innovation and human knowledge | Stephen LaPorte</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright</link>
-      <guid isPermaLink="false">fcc2281b2cee</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:39 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose The solution to our high-stakes battles over AI and copyright is expanding beyond an… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Open models had a moment this year: Here&#x27;s what you need to know about them.</title>
-      <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
-      <guid isPermaLink="false">c22927eb7e80</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:05 GMT</pubDate>
+      <title>LG announces &quot;AI sidekick&quot; software for its 2027 monitors</title>
+      <link>https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/</link>
+      <guid isPermaLink="false">f89e189f69eb</guid>
+      <pubDate>Thu, 17 Dec 2026 19:18:22 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
       <category>News</category>
-      <description>Experts explain why open models don’t work quite like open source software. (via Ars Technica AI)</description>
+      <description>With AIbyME, the new monitors can have an area dedicated to a chatbot. (via Ars Technica AI)</description>
     </item>
     <item>
-      <title>Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks</title>
-      <link>https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/</link>
-      <guid isPermaLink="false">1af211296fc5</guid>
-      <pubDate>Thu, 17 Dec 2026 11:45:00 GMT</pubDate>
+      <title>Family sues xAI over Grok&#x27;s role in gambling losses and suicide - Quartz</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE9DdUZ1ZlBOcTJQdFRZRC1valhyalBEOFhvMnVDeHotRTBqWVZyTzU3dEZqOG9WLUtDdGFRVi1zTWlQR2VHTHR2X2VQWW8wUUNna24wYjNpX1lyTGRYZGZfVFJrLWl6bXp3S1ZNUzJZMXNfaDI5NXdVa2dn?oc=5</link>
+      <guid isPermaLink="false">39b341044c7d</guid>
+      <pubDate>Thu, 17 Dec 2026 19:07:30 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Family sues xAI over Grok&#x27;s role in gambling losses and suicide Quartz (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
+      <link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
+      <guid isPermaLink="false">029a1afbb339</guid>
+      <pubDate>Thu, 17 Dec 2026 18:55:47 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>People are going viral turning GPT-6.3 Astra into a surveillance machine</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</link>
+      <guid isPermaLink="false">b0c0ec817ffb</guid>
+      <pubDate>Thu, 17 Dec 2026 18:53:08 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI&#x27;s latest flagship model appears to have an uncanny ability to… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism</link>
+      <guid isPermaLink="false">046a2a7d3fee</guid>
+      <pubDate>Thu, 17 Dec 2026 18:44:54 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of Britain? Readers… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s</title>
+      <link>https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/</link>
+      <guid isPermaLink="false">11350cbc8b0f</guid>
+      <pubDate>Thu, 17 Dec 2026 18:42:51 GMT</pubDate>
       <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
       <category>News</category>
-      <description>Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check. (via Wired AI)</description>
+      <description>The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that. (via Wired AI)</description>
     </item>
     <item>
-      <title>Four states sue AI labs over safety risks</title>
-      <link>https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks</link>
-      <guid isPermaLink="false">45d945029eb2</guid>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
-      <category>Newsletter</category>
-      <description>PLUS: Get ChatGPT to write emails that sound like you (via The Rundown AI)</description>
+      <title>Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/</link>
+      <guid isPermaLink="false">55d149394b83</guid>
+      <pubDate>Thu, 17 Dec 2026 18:31:34 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Mistral takes aim at China’s open AI dominance with two new models</title>
+      <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
+      <guid isPermaLink="false">4e07ec033af0</guid>
+      <pubDate>Thu, 17 Dec 2026 18:29:37 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models?</title>
+      <link>https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/</link>
+      <guid isPermaLink="false">dbe19c7d49d6</guid>
+      <pubDate>Thu, 17 Dec 2026 18:28:36 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
+      <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+      <guid isPermaLink="false">8862f17f88c1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:27:22 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Lutnick blames Bessent and other Trump officials over Nvidia scandal</title>
+      <link>https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">89a4bd53e4ef</guid>
+      <pubDate>Thu, 17 Dec 2026 18:19:59 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI</title>
+      <link>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</link>
+      <guid isPermaLink="false">2f117a9d1ef2</guid>
+      <pubDate>Thu, 17 Dec 2026 18:16:09 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>Anthropic launches Claude dictation tool, adds live translation and expands language support</title>
+      <link>https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-dictation-tool-adds-live-translation-and-expands-language-support/article71828539.ece</link>
+      <guid isPermaLink="false">854736abbe9a</guid>
+      <pubDate>Thu, 17 Dec 2026 18:13:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The latest additions allow users to dictate, edit and translate conversations, while enabling Claude to perform tasks through voice commands (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>How operations teams use AWS Quick to achieve operational excellence</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/</link>
+      <guid isPermaLink="false">0ff256abf09a</guid>
+      <pubDate>Thu, 17 Dec 2026 18:12:48 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>You can use Claude to dictate text in other apps and websites now</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</link>
+      <guid isPermaLink="false">e1af946f632d</guid>
+      <pubDate>Thu, 17 Dec 2026 18:12:25 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Lovable now lets you vibe-code native iOS and Android apps</title>
+      <link>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</link>
+      <guid isPermaLink="false">583fc6834845</guid>
+      <pubDate>Thu, 17 Dec 2026 18:09:35 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple&#x27;s and Google&#x27;s app stores. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>From 20B to 120B: heterogeneous attention-FFN disaggregation for GPT-OSS-120B with d-Matrix Corsair and Nvidia H100</title>
+      <link>https://www.d-matrix.ai/from-20b-to-120b-heterogeneous-attention-ffn-disaggregation-for-gpt-oss-120b-with-d-matrix-corsair-and-nvidia-h100/</link>
+      <guid isPermaLink="false">bd47b42b8f8c</guid>
+      <pubDate>Thu, 17 Dec 2026 18:08:42 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Disaggregated inference pipelines with heterogeneous hardware configurations offer an immense opportunity to drastically improve latency while improving the utilization of GPUs. We’ve previously… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Meta’s Muse wants to be the voice of your app</title>
+      <link>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</link>
+      <guid isPermaLink="false">05669f5e3148</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>The same model powering Muse&#x27;s voice interactions is now available to developers. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Claude will now let you trigger tasks and write emails by voice</title>
+      <link>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</link>
+      <guid isPermaLink="false">1b7f2b467b5d</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:08 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Claude can also now live translate a conversation with another person (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch</title>
+      <link>https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/</link>
+      <guid isPermaLink="false">ef822c1e0b23</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">NVIDIA Developer</source>
+      <category>Tools</category>
+      <description>Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a... (via NVIDIA Developer)</description>
+    </item>
+    <item>
+      <title>Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it</title>
+      <link>https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/</link>
+      <guid isPermaLink="false">56ead9009857</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Does the future of computing include keyboards? (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid isPermaLink="false">3da94ff0babc</guid>
+      <pubDate>Thu, 17 Dec 2026 17:52:43 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Hugging Face</source>
+      <category>Tools</category>
+      <description> (via Hugging Face)</description>
+    </item>
+    <item>
+      <title>Nvidia’s board told to testify publicly about chip smuggling next year</title>
+      <link>https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/</link>
+      <guid isPermaLink="false">7431f6be4d10</guid>
+      <pubDate>Thu, 17 Dec 2026 17:42:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Exasperated lawmakers want more answers about Nvidia&#x27;s role in alleged AI chip smuggling to China. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Andhra HC restrains govt from evicting farmers for Reliance AI data centre project - The Times of India</title>
+      <link>https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbnJkMGp6elhXMnhWOWc0bEg3aFJUMnNicFF6bHNKcmQyWmxKZUE2TF96aU9pT0xPYV9zdmFjbDB0UTZMSVNYampmZ0xuT0NYY1RPanVsM1EyVVlFbnp6c01iUDE3c0VKZFkzNDJRUkRiZDVuSER6NVpYUjdmM2JXRGphS1YzemxDRU03SHZCZzRscURQbl9EQ0ZDTWJKSWpjRmUwekFQUE5pT0FSdHNXZmpjZDJteVhJbjN6NVJ3SHdsMTBacjI0Vkk2MW44dzBtN0lWZTVyVkVFdGdZTDJ4WU1PNGxjYmNrdWRLM0FmN0o3OGNnNlhr0gH3AUFVX3lxTFBucmQwanp6WFcyeFY5ZzRsSDdoUlQyc2JwUXpsc0pyZDJabEplQTZMX3ppT2lPTE9hX3N2YWNsMHRRNkxJU1hqamZnTG5PQ1hjVE9qdWwzUTJVWUVuenpzTWJQMTdzRUpkWTM0MlFSRGJkNW5IRHo1WlhSN2YzYldEamFLVjN6bENFTTdIdkJnNGxxRFBuX0RDRkNNYkpJamNGZTB6QVBQTmlPQVJ0c1dmamNkMm15WEluM3o1UndId2wxMFpyMjRWSTYxbjh3MG03SVZlNXJWRUV0Z1lMMnhZTU80bGNiY2t1ZEszQWY3Sjc4Y2c2WGs?oc=5</link>
+      <guid isPermaLink="false">a3629dd942ca</guid>
+      <pubDate>Thu, 17 Dec 2026 17:42:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Andhra HC restrains govt from evicting farmers for Reliance AI data centre project The Times of India (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Flexible Floating Point Precision and Analysis in CCCL</title>
+      <link>https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/</link>
+      <guid isPermaLink="false">b754b7fdafd8</guid>
+      <pubDate>Thu, 17 Dec 2026 17:39:15 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">NVIDIA Developer</source>
+      <category>Tools</category>
+      <description>Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits... (via NVIDIA Developer)</description>
+    </item>
+    <item>
+      <title>Suno’s new Spin feature lets users remix AI music without writing prompts - TechCrunch</title>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTltZ1NQR1Y1dGhrTlRpaGN1RE84VktCeWpydVE3R01FbFoxT1pYVnozbWRpM0JuR2VkYk9hckR2S2QtcXF3bEpyT3NleGh2NjE2NVVhTVJvV19qMG0yUEJuVUM0UWwzM3B1S0Z3aWZuaUpWdDZUd2g3UVRKSEtXUDVxamYxYmoxcWlqZE5MYmJQbTdQYVh6S19lU1RSdFhpNk9oQldCaUdOdUU?oc=5</link>
+      <guid isPermaLink="false">b07852ac8616</guid>
+      <pubDate>Thu, 17 Dec 2026 17:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Suno’s new Spin feature lets users remix AI music without writing prompts TechCrunch (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Introducing EmbeddingGemma for Biomedicine</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+      <guid isPermaLink="false">fddcf68d54ef</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
+      <category>Company Blog</category>
+      <description>EmbeddingGemma for Biomedicine (via Google AI Blog)</description>
+    </item>
+    <item>
+      <title>Anthropic Wants to Solve Biology. It Needs Scientists’ Help</title>
+      <link>https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/</link>
+      <guid isPermaLink="false">a52b36718685</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
+      <link>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/</link>
+      <guid isPermaLink="false">88ee34456292</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">NVIDIA Developer</source>
+      <category>Tools</category>
+      <description>An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the... (via NVIDIA Developer)</description>
+    </item>
+    <item>
+      <title>Pocket says it has sold 600k devices as it preps to launch an agent for work automation</title>
+      <link>https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/</link>
+      <guid isPermaLink="false">68642098548d</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
+      <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
+      <guid isPermaLink="false">5fbd0d13d426</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
+      <category>Company Blog</category>
+      <description>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today. (via Google AI Blog)</description>
+    </item>
+    <item>
+      <title>Global post-election report</title>
+      <link>https://openai.com/index/global-post-election-report</link>
+      <guid isPermaLink="false">3770d2014e4f</guid>
+      <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">OpenAI</source>
+      <category>Company Blog</category>
+      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems. (via OpenAI)</description>
     </item>
   </channel>
 </rss>
