@@ -6,7 +6,97 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:38:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:53:24 GMT</lastBuildDate>
+    <item>
+      <title>Quoting Maciej Cegłowski</title>
+      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
+      <guid isPermaLink="false">559f6dd96f22</guid>
+      <pubDate>Sat, 19 Dec 2026 21:53:24 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Grok Build can now build iPhone apps without you owning a Mac</title>
+      <link>https://www.digitaltrends.com/computing/grok-build-virtual-mac-xcode-iphone-app-development/</link>
+      <guid isPermaLink="false">ca047382bec9</guid>
+      <pubDate>Sat, 19 Dec 2026 21:31:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Grok Build now offers Apple silicon virtual machines with Xcode and the iOS Simulator, allowing AI coding agents to build and test iPhone apps in the cloud. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <guid isPermaLink="false">bc91a62df2ec</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.” (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="false">97e1bf952b9e</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot; (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>PixVerse Review: Up to 60-Second AI Videos From One Prompt</title>
+      <link>https://www.unite.ai/pixverse-review/</link>
+      <guid isPermaLink="false">2eb9a077427c</guid>
+      <pubDate>Sat, 19 Dec 2026 19:39:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Most AI video clips end just as they get interesting. You get five or ten seconds, then you have to generate the next shot, hope the character still looks the same, and stitch it all together… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers</title>
+      <link>https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers</link>
+      <guid isPermaLink="false">1e1ebbbb1a8a</guid>
+      <pubDate>Sat, 19 Dec 2026 19:34:37 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Anthropic is further limiting Claude’s ability to help users research how to train their own large language models. The Claude maker’s Friday announcement received frustrated reactions from AI… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</title>
+      <link>https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</link>
+      <guid isPermaLink="false">3da3b43e5ec9</guid>
+      <pubDate>Sat, 19 Dec 2026 19:11:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Two Sony patents potentially hint at how the next PlayStation could handle lighting</title>
+      <link>https://mashable.com/tech/sony-playstation-patent-ai-ray-tracing</link>
+      <guid isPermaLink="false">b1d5dcb151ca</guid>
+      <pubDate>Sat, 19 Dec 2026 18:58:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>A pair of new Sony patents involve using AI to produce ray-traced lighting with fewer hardware resources. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>OpenAI&#x27;s AI agents took on more research decisions while humans lost track</title>
+      <link>https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/</link>
+      <guid isPermaLink="false">70de648c4590</guid>
+      <pubDate>Sat, 19 Dec 2026 18:46:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>OpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>AI Investment Cycle Faces New Financing Challenges</title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-19/ai-investment-cycle-faces-new-financing-challenges-video</link>
+      <guid isPermaLink="false">fd2fb8bc77c8</guid>
+      <pubDate>Sat, 19 Dec 2026 18:24:13 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Ann Miletti, Head of Equity Investments at Allspring Global Investments, joins Bloomberg This Weekend to discuss why she believes the AI earnings cycle has peaked as investors increasingly… (via AI News Hub)</description>
+    </item>
     <item>
       <title>Mistral 5 Nano: 95B Parameters, 1 GPU, 15x Faster - shattered.io</title>
       <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxQNDRpNTVSYW9XaHRqajBQY0hGcmcydm8tU3Y5ei1IVnIzMU02cVdLemdGajZHekFuU2xaRkZWSERrZ3pISDBTX0E3MHRLTDdaUDVfRjZ3YUhrYlZOV3pFOTI3Q2I5eU5rOUMwdDNtWnlpRi1ha0JPTEhoOUd2cGlzcnF2OEpCcFVCVlp3aDRlVFM1YklYbFdDOQ?oc=5</link>
@@ -107,6 +197,15 @@
       <description>Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers. (via AI News Hub)</description>
     </item>
     <item>
+      <title>Grok Bots in your Tesla, can you work while the car drives itself? - Pasquale Pillitteri</title>
+      <link>https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWc1Ylk0WGw0cER5Z0V0NjNJNmNrTlBaSzFMakk4QjFXUXlwV3JjTnRvYVlreGN5Zk9HTzVTdUdmRnozam1KZ1VPYno3N1JoeGdacjgxQjNuWkdaeWlUSlVvanpQcEJ2YXJGNzhiYUVvdk43cDlySk83NjNFMEZmNmpHM08?oc=5</link>
+      <guid isPermaLink="false">4c98d649c397</guid>
+      <pubDate>Sat, 19 Dec 2026 15:45:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Grok Bots in your Tesla, can you work while the car drives itself? Pasquale Pillitteri (via AI News Hub)</description>
+    </item>
+    <item>
       <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
       <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
       <guid isPermaLink="false">07364e74ca32</guid>
@@ -114,6 +213,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI&#x27;s… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Tencent, Alibaba, ByteDance Battle in China&#x27;s AI Office Market as Subsidies Face Retention Test - BigGo Finance</title>
+      <link>https://news.google.com/rss/articles/CBMidkFVX3lxTE1falVhdU8wekpyNFcwT3BlY1gzVXZPTTZWMGpGcWppN2FsejVmb0FFaFRCZlNiWVVTbW81RlRpMVJZTXJ6b20tZ3VBVW04MWwyUHZCWmJLRGk0VXZtTXVUSzJCYU9lQ0Y1Z196NXdJUHl6X0twQkE?oc=5</link>
+      <guid isPermaLink="false">9ba61c69fefb</guid>
+      <pubDate>Sat, 19 Dec 2026 15:25:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Tencent, Alibaba, ByteDance Battle in China&#x27;s AI Office Market as Subsidies Face Retention Test BigGo Finance (via AI News Hub)</description>
     </item>
     <item>
       <title>Anthropic Wants to Stop Claude From Building Better AI Models</title>
@@ -141,6 +249,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Poor early reviews and a franchise-low 40% Rotten Tomatoes score sparked 1.077 million China ticket refunds and a 550% spike in refund searches, even as India breaks records. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Tech Mahindra’s Comviva Targets 2x Revenue in Three Years: CEO Explains - Outlook Business</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOZktGbWNZTkJyd04yQVc1cTd5RlhjMlh4aHNYemVXN2o4ZGdfTXNjX3NnNUdsQWJGTTVGbVVKdGdRa1BXb3RWTC15bjRVOXoxeEFkSkd6RVl3WFVDQkt6RVBUM2pWWkQtaWhmaXNPMDh4VS16RHRXU0c5U3NIVmRLVXczV19iT1dTMXpSZ0t3eWlxcVhscFRuRlB1NGZ6OFcyUkVBancwQ2RZNWlTNWJDQdIBvgFBVV95cUxPUV9PYnY5NG5DS1k2MTVjZ2FZUGRJTG5fckxObWdMMXMwTm4tb2VTTVpfSkQtS0hEOE5Ra0pKOWZRcDE3WW5QVEVtVTFzUVRFZno0cDd2ek42eFJTeEVkT2hfN1FJT0ZTeVM0SUl2bzJHc2RmUk9ScFBTSkRaaDUtWFpCUVNLWXR2cGZJYXNGVnNCV05McFlVZ0pCeFVxUW1vc3NKWFBKcFhnUmdVX3g5UkJkMHRpajV0QTBOYV9n?oc=5</link>
+      <guid isPermaLink="false">8f4389f1e802</guid>
+      <pubDate>Sat, 19 Dec 2026 14:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Tech Mahindra’s Comviva Targets 2x Revenue in Three Years: CEO Explains Outlook Business (via AI News Hub)</description>
     </item>
     <item>
       <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
@@ -339,123 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>A little coding black magic has brought a Super Mario 64-style experience to Nintendo’s original 8-bit console. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership</title>
-      <link>https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community</link>
-      <guid isPermaLink="false">5166a0bcc176</guid>
-      <pubDate>Sat, 19 Dec 2026 12:20:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>‘It’s me but not me’: can AI give good beauty advice?</title>
-      <link>https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots</link>
-      <guid isPermaLink="false">ece0fde66546</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks</title>
-      <link>https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement</link>
-      <guid isPermaLink="false">ebfb69c979d8</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Google Finance Finally Lands On iPhone, With AI Built In</title>
-      <link>https://www.techjuice.pk/google-finance-ios-app-iphone-launch/</link>
-      <guid isPermaLink="false">9404f2395c24</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google has launched a dedicated Google Finance app for iPhone, six months after Android. The free app lets users ask finance questions and get AI answers, track portfolios that sync with the web and… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Anthropic billionaire&#x27;s chilling AI warning</title>
-      <link>https://economictimes.indiatimes.com/news/international/world-news/get-some-sleep-anthropic-billionaires-chilling-2027-warning-as-ai-threatens-to-unleash-biological-weapons-overthrow-governments-and-wipe-out-jobs/articleshow/136875480.cms</link>
-      <guid isPermaLink="false">27d3e7bb2ce8</guid>
-      <pubDate>Sat, 19 Dec 2026 11:47:28 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description> (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>🔮 AI in science: oracle or telescope?</title>
-      <link>https://www.exponentialview.co/p/fourth-era-science-ai</link>
-      <guid isPermaLink="false">ba90ac15d3d4</guid>
-      <pubDate>Sat, 19 Dec 2026 11:21:42 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Science has become harder and more expensive. AI could change that – and how we understand the world (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon</title>
-      <link>https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon</link>
-      <guid isPermaLink="false">777b4e4acefc</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:34 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description> (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
-      <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
-      <guid isPermaLink="false">54e48cec73ce</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>‘Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants</title>
-      <link>https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/</link>
-      <guid isPermaLink="false">f0e71bc13a9f</guid>
-      <pubDate>Sat, 19 Dec 2026 10:30:53 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Indian consumer electronics brands are increasingly looking beyond the home turf, driven by a growing conviction to build global businesses. … (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>This free grammar checker is like Grammarly without AI</title>
-      <link>https://www.fastcompany.com/91653482/free-grammarly-alternative-no-ai?partner=rss</link>
-      <guid isPermaLink="false">e4cf6c1b52ba</guid>
-      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Remember when grammar checkers like Grammarly didn’t do anything besides check your grammar? With every tech company seemingly under holy decree to insert AI everywhere, it’s not enough to merely… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Liquid AI Details ParaTTT for Parallel Test-Time Training Layers</title>
-      <link>https://www.unite.ai/liquid-ai-details-parattt-for-parallel-test-time-training-layers/</link>
-      <guid isPermaLink="false">3dbe83d45838</guid>
-      <pubDate>Sat, 19 Dec 2026 09:50:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Liquid AI has published new results and implementation details for ParaTTT, a research method that parallelizes the learning updates inside a language model’s neural-network memory. Using models… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI</title>
-      <link>https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html</link>
-      <guid isPermaLink="false">c97c6e128401</guid>
-      <pubDate>Sat, 19 Dec 2026 09:46:52 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
-      <link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
-      <guid isPermaLink="false">d1fec860d325</guid>
-      <pubDate>Sat, 19 Dec 2026 09:26:59 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE… (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
