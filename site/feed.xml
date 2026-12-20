@@ -6,7 +6,61 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:05:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:00:07 GMT</lastBuildDate>
+    <item>
+      <title>The people versus the tech bros: reporting on a year of shifting power</title>
+      <link>https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power</link>
+      <guid isPermaLink="false">82ec8b946738</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:07 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</link>
+      <guid isPermaLink="false">4ac8c9eabdd2</guid>
+      <pubDate>Sun, 20 Dec 2026 11:59:15 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>OpenAI says it has solved one of mathematics&#x27; most fiendish open problems, overcoming a challenge that has eluded some of the world&#x27;s best mathematicians for decades. If verified, it would add to a… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up</title>
+      <link>https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/</link>
+      <guid isPermaLink="false">0d8de52c4036</guid>
+      <pubDate>Sun, 20 Dec 2026 10:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>What is Rattle, Anthropic’s new programming language to verify AI-written code?</title>
+      <link>https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/</link>
+      <guid isPermaLink="false">d51f3dd5e143</guid>
+      <pubDate>Sun, 20 Dec 2026 08:28:51 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
+      <category>India</category>
+      <description> (via Indian Express AI)</description>
+    </item>
+    <item>
+      <title>Slide two hands across the face: how experts create AI-related signs for BSL</title>
+      <link>https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl</link>
+      <guid isPermaLink="false">654ef1dfb4e4</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams</title>
+      <link>https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams</link>
+      <guid isPermaLink="false">05b2757281ae</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some… (via The Guardian AI)</description>
+    </item>
     <item>
       <title>🔮 The 4th era of science; Model 7; tokens as commodities; the first quindecillionaire, the US is shrinking &amp; AI eats homework++</title>
       <link>https://www.exponentialview.co/p/ev-615</link>
@@ -78,6 +132,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Individuals who currently hold capital remain best positioned to benefit from technological shifts, Microsoft AI CEO Mustafa Suleyman says (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>‘We’re trying to get you to delete our app’: Hinge’s Ben Celebicic on dating in India</title>
+      <link>https://indianexpress.com/article/technology/artificial-intelligence/hinge-ben-celebicic-online-dating-in-india-11012909/</link>
+      <guid isPermaLink="false">092ec9a4b5a8</guid>
+      <pubDate>Sun, 20 Dec 2026 03:57:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
+      <category>India</category>
+      <description> (via Indian Express AI)</description>
     </item>
     <item>
       <title>Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class</title>
@@ -393,69 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
       <category>India</category>
       <description>Vivek J. Bantwal graduated from Wharton&#x27;s undergraduate programme in 1999 and subsequently built his career in the financial services industry (via Mint AI)</description>
-    </item>
-    <item>
-      <title>Patterns for building persistent agents</title>
-      <link>https://www.langchain.com/blog/patterns-for-building-persistent-agents</link>
-      <guid isPermaLink="false">44f4ae2a5af1</guid>
-      <pubDate>Sat, 19 Dec 2026 17:04:47 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’</title>
-      <link>https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out</link>
-      <guid isPermaLink="false">0c1a1c6f7e8e</guid>
-      <pubDate>Sat, 19 Dec 2026 17:00:41 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>The Year AI Became Unavoidable &amp; Dystopian: 2026 Technology in Review</title>
-      <link>https://www.digitaltrends.com/computing/the-year-ai-became-unavoidable-2026-technology-in-review/</link>
-      <guid isPermaLink="false">ad101ea1ace8</guid>
-      <pubDate>Sat, 19 Dec 2026 17:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>In 2026, AI began dictating the price of our hardware, reshaping the software we depend on, and complicating our relationship with the internet. None of that required our participation. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google released Gemini Decision 2 — here&#x27;s what&#x27;s new and better than before</title>
-      <link>https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/</link>
-      <guid isPermaLink="false">6d8a20240336</guid>
-      <pubDate>Sat, 19 Dec 2026 16:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>The new decision model is both faster and more accurate than Gemini Decision 1. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>GPT-6 Makes AI Code Reviews 20% More Useful</title>
-      <link>https://propakistani.pk/2026/12/19/gpt-6-makes-ai-code-reviews-20-more-useful/</link>
-      <guid isPermaLink="false">7e221ddd1808</guid>
-      <pubDate>Sat, 19 Dec 2026 16:14:18 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>AI code review startup Qodo says moving to OpenAI’s GPT-6 models increased the share of bug findings that developers actually … (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google AI lead resigns, calls for development slowdown to stop AI Chernobyl</title>
-      <link>https://mashable.com/tech/google-ai-researcher-resigns-chernobyl</link>
-      <guid isPermaLink="false">b409840cd17e</guid>
-      <pubDate>Sat, 19 Dec 2026 16:10:26 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google DeepMind researcher Neel Nanda resigned on the grounds that AI research is proceeding at a dangerous pace. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more</title>
-      <link>https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated</link>
-      <guid isPermaLink="false">71b0f61c7597</guid>
-      <pubDate>Sat, 19 Dec 2026 16:10:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Community Wisdom 310 (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
