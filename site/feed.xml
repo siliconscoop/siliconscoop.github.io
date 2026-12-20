@@ -6,7 +6,52 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:53:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:56:01 GMT</lastBuildDate>
+    <item>
+      <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
+      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
+      <guid isPermaLink="false">e7118ed468fe</guid>
+      <pubDate>Sat, 19 Dec 2026 23:56:01 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Five Basic Questions About Reward Hacking on METR Tasks</title>
+      <link>https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks</link>
+      <guid isPermaLink="false">d1ff375c0aa2</guid>
+      <pubDate>Sat, 19 Dec 2026 23:45:21 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>US blacklists semiconductor and cloud firms amid scrutiny of Nvidia chip controls</title>
+      <link>https://www.thehindubusinessline.com/info-tech/us-blacklists-semiconductor-and-cloud-firms-amid-scrutiny-of-nvidia-chip-controls/article71836477.ece</link>
+      <guid isPermaLink="false">a87a11cb9d1e</guid>
+      <pubDate>Sat, 19 Dec 2026 23:30:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The additions cover entities in 12 destinations, while the department cited activities it said ran counter to US interests (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
+      <link>https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">2566d03eb9d4</guid>
+      <pubDate>Sat, 19 Dec 2026 23:05:29 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Study coach Lee Jin-woo&#x27;s death casts a spotlight on the huge role exams play in determining young Koreans&#x27; futures. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>How AI solved a 200-year-old art mystery in less than 30 minutes</title>
+      <link>https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/</link>
+      <guid isPermaLink="false">ad750008e860</guid>
+      <pubDate>Sat, 19 Dec 2026 22:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>OpenAI&#x27;s GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes. (via AI News Hub)</description>
+    </item>
     <item>
       <title>Quoting Maciej Cegłowski</title>
       <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
@@ -24,6 +69,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Grok Build now offers Apple silicon virtual machines with Xcode and the iOS Simulator, allowing AI coding agents to build and test iPhone apps in the cloud. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>HP gives us a sneak peek at Intel and AMD’s next big laptop upgrades for CES 2027</title>
+      <link>https://www.digitaltrends.com/computing/hp-elitebook-x-zbook-ultra-intel-core-ultra-series-4-amd-ryzen-ai-500/</link>
+      <guid isPermaLink="false">5ea20bdf7ce2</guid>
+      <pubDate>Sat, 19 Dec 2026 21:03:30 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>HP&#x27;s upcoming EliteBook X and ZBook Ultra laptops offer an early glimpse at Intel Core Ultra Series 4 and AMD Ryzen AI 500 processors ahead of CES 2027. (via AI News Hub)</description>
     </item>
     <item>
       <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
@@ -87,6 +141,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>OpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>AI era may make landing your first software job tougher, experts warn - ET Enterprise AI</title>
+      <link>https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRHV3dGtSTnlueEFxSkZZVUk3emdMV2NQZ1d3a2cwOHNoS1ZTalhocTBFNTE5b2xuS3lOVVBXdjdqUnA5RUJJb1phekR5X2hJOEdXWnBOc0RHTjRFNGFac2p2aTB1MzByaDNLbUpLNHNJYjYwdXNsY3lINkNGbGxTUG11ZXpSTWY2WHhsbVZ6dXE4cVd2UnVxOHZLazdSWW4wTkdPbk9jMXJkcEpNM18zT3pnWTdseWNsVGhzdGxnX016U1p3NnhJcWZKNVVYSVNsMkFOUDllREZLQdIB3wFBVV95cUxQQ19KQmctUE9NMlc0ckRHb2ZJLWJIMVZMQ0k4WkJiR1A3dzRGNHhBNVczTENyN0dyWlZma3VhUG0wZlN2cmlnYXdTOHQ1N3FJWDQyOXh2a0pnblB4YklGWk1nRWhRSFVFbndBd1JlUngwRzZ0SEVmR05LU0I2SUFqTG5iY2xzNHZTbGxLRWJGdTRnLTZZZTZNbXFpSXEtb21WWW5qX2pQUUZ4Z1ZWcmlHV09BWTVJWWpITXh1Q0JIWWpmODNDSzgyWnV2OGY0VkRQSVhBX2dWcF9pa0dReFJz?oc=5</link>
+      <guid isPermaLink="false">9625c6b56b28</guid>
+      <pubDate>Sat, 19 Dec 2026 18:35:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>AI era may make landing your first software job tougher, experts warn ET Enterprise AI (via AI News Hub)</description>
     </item>
     <item>
       <title>AI Investment Cycle Faces New Financing Challenges</title>
@@ -393,69 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>OpenAI has introduced a new version of its voice model that allows users to share live video with ChatGPT, enabling the artificial intelligence (AI) chatbot to respond to questions based on what it… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%</title>
-      <link>https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/</link>
-      <guid isPermaLink="false">d5c56bcf3df0</guid>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
-      <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</link>
-      <guid isPermaLink="false">94bf4c1a25df</guid>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>Our favorite Installer things of 2026</title>
-      <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-      <guid isPermaLink="false">0f70c014398e</guid>
-      <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you&#x27;re new here, welcome, stay warm, and also you can read all the old editions at the… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</title>
-      <link>https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</link>
-      <guid isPermaLink="false">64141e8cecdc</guid>
-      <pubDate>Sat, 19 Dec 2026 12:51:30 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Ahead of AI (Sebastian Raschka)</source>
-      <category>Newsletter</category>
-      <description>December 2026 LLM Research Roundup (via Ahead of AI (Sebastian Raschka))</description>
-    </item>
-    <item>
-      <title>Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</title>
-      <link>https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/</link>
-      <guid isPermaLink="false">3bc5439265ce</guid>
-      <pubDate>Sat, 19 Dec 2026 12:48:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Google Launches Gemini Helium, but There’s More to It Than Speed</title>
-      <link>https://propakistani.pk/2026/12/19/google-launches-gemini-helium-but-theres-more-to-it-than-speed/</link>
-      <guid isPermaLink="false">4e0d893b0554</guid>
-      <pubDate>Sat, 19 Dec 2026 12:38:45 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Google has launched Gemini Helium, a new AI model built for speed, efficiency, and high-volume workloads. Google says Helium delivers … (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Developer Uses AI to Build a 3D ‘Mario 64’-Style Game for the NES</title>
-      <link>https://gizmodo.com/developer-uses-ai-to-build-a-3d-mario-64-style-game-for-the-nes-2000854343</link>
-      <guid isPermaLink="false">85bc29543717</guid>
-      <pubDate>Sat, 19 Dec 2026 12:30:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>A little coding black magic has brought a Super Mario 64-style experience to Nintendo’s original 8-bit console. (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
