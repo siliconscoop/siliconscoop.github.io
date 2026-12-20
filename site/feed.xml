@@ -6,7 +6,34 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 17:57:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:03:31 GMT</lastBuildDate>
+    <item>
+      <title>Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan</title>
+      <link>https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks</link>
+      <guid isPermaLink="false">f9a73861f5f3</guid>
+      <pubDate>Sun, 20 Dec 2026 22:03:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+      <guid isPermaLink="false">30db5d2a019f</guid>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>&quot;If it replaces human creativity, then there&#x27;s a problem.&quot; (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>US Senate passes new chip export controls</title>
+      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+      <guid isPermaLink="false">a369c0f0ff86</guid>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>The House could take up the bill on Monday. (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>Viral clips turn GPT-6.3 Astra into a spy tool, and some of it holds up</title>
       <link>https://thenextweb.com/news/gpt-6-3-astra-privacy-viral-clips-pin-shredded-documents</link>
@@ -429,33 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>From AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantage. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale - Analytics India Magazine</title>
-      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1Iwcnp3TWFBZDNhOHBpUkljZ3QxYTJOWEZCR3BmWXVPa2xESDBZSFBiOF9xMEhTRkN5WGw1TDFycXQweDBXMTJOdDMtdkxfUnhPRGJ2VUx3bEw2a2l4SkJ0TDYwS0FMNzN1elBLYjhCSkM5b3pib2UxZkVvUTZHVVlXb2hwZ1ZxRWl6OXlLel8xdW5tdndzNUtBNFV4SmM?oc=5</link>
-      <guid isPermaLink="false">a2db9e1b3511</guid>
-      <pubDate>Sun, 20 Dec 2026 04:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale Analytics India Magazine (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale</title>
-      <link>https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled</link>
-      <guid isPermaLink="false">9d3e45295cb4</guid>
-      <pubDate>Sun, 20 Dec 2026 04:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Sarvam, BharatGen, Soket, Gnani, CoRover, Tech Mahindra, Fractal and Krutrim rated on what they launched in 2026 and who actually uses their models. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>&#x27;AI may take jobs, taxes must pay the price&#x27;</title>
-      <link>https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-ai-ceo-warns-of-massive-job-losses-calls-for-higher-taxes-and-wealth-redistribution/articleshow/136889138.cms</link>
-      <guid isPermaLink="false">1eddb78da50a</guid>
-      <pubDate>Sun, 20 Dec 2026 04:05:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description> (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
