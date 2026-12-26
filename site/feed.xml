@@ -6,7 +6,97 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 19:15:00 GMT</lastBuildDate>
+    <item>
+      <title>5 Safari alternatives for those looking to ditch Apple&#x27;s web browser</title>
+      <link>https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/</link>
+      <guid isPermaLink="false">85fd8a99c798</guid>
+      <pubDate>Sat, 26 Dec 2026 19:15:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Anthropic&#x27;s internal &quot;Model 7&quot; can solve complex problems without showing its work</title>
+      <link>https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/</link>
+      <guid isPermaLink="false">c500f79782b5</guid>
+      <pubDate>Sat, 26 Dec 2026 19:10:36 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Anthropic&#x27;s unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much &quot;in its head&quot;… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Outgoing US officials approve AI data centres before new governors arrive</title>
+      <link>https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials</link>
+      <guid isPermaLink="false">9d7e110f1b47</guid>
+      <pubDate>Sat, 26 Dec 2026 19:01:40 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Officials in Texas and Ohio have kept issuing AI data centre approvals in their last weeks in office. The governors who replace them in January want to pause new projects, or set conditions on them… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Tesla FSD v15.2 reaches early testers with Grok voice control of driving</title>
+      <link>https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjJ1VGxkNWdLWXNCX2FpWi1mVGlPQUlwYVk2NUJLTmoxcDNnQmM0UXhrQURCMEZpTTNKVG84UTAwVGR1Q3U3ZGhUcDR6V05sMmVtaFgyMkNPcmZEUjJkNGFidU5HTXZBMmxhb2h4M053dkNsZ3BVaFVReXdEZEhBSDg1bERtQVJLOWkycUg4cmVqYjJybElR?oc=5</link>
+      <guid isPermaLink="false">0a66c1a85ff8</guid>
+      <pubDate>Sat, 26 Dec 2026 18:54:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Tesla FSD v15.2 reaches early testers with Grok voice control of driving MLQ.ai (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+      <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+      <guid isPermaLink="false">efba66516ff1</guid>
+      <pubDate>Sat, 26 Dec 2026 18:25:12 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?</title>
+      <link>https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html</link>
+      <guid isPermaLink="false">c966714583ad</guid>
+      <pubDate>Sat, 26 Dec 2026 18:03:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over fears of secret filming. The ruling also restricts the use of recordings of Dutch residents… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030</title>
+      <link>https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/</link>
+      <guid isPermaLink="false">7e22d45efe33</guid>
+      <pubDate>Sat, 26 Dec 2026 17:48:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>A Developer Used OpenAI’s $100 Tool to Clone It in 30 Minutes</title>
+      <link>https://propakistani.pk/2026/12/26/a-developer-used-openais-100-tool-to-clone-it-in-30-minutes/</link>
+      <guid isPermaLink="false">4cc018285beb</guid>
+      <pubDate>Sat, 26 Dec 2026 17:40:45 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Less than 24 hours after OpenAI introduced its Skydive computer-use agent, a developer built a free, open-source alternative called Freefall—and … (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>As AI takes over Nepal’s signboards, local artists fear for their future</title>
+      <link>https://kathmandupost.com/art-culture/2026/12/26/as-ai-takes-over-nepal-s-signboards-local-artists-fear-for-their-future</link>
+      <guid isPermaLink="false">c803a6056f88</guid>
+      <pubDate>Sat, 26 Dec 2026 17:00:19 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>AI-generated designs are changing the country’s streetscape and threatening the livelihoods of traditional signboard painters. (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
+      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+      <guid isPermaLink="false">05420e8484a1</guid>
+      <pubDate>Sat, 26 Dec 2026 16:49:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Florida healthcare system Orlando Health has confirmed that it&#x27;s recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. (via AI News Hub)</description>
+    </item>
     <item>
       <title>The year the big tech backlash got real</title>
       <link>https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real</link>
@@ -15,6 +105,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Don’t suppress the Jevons paradox. In the AI era, own it instead</title>
+      <link>https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/</link>
+      <guid isPermaLink="false">4f41ac3bb59b</guid>
+      <pubDate>Sat, 26 Dec 2026 16:00:20 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became… (via AI News Hub)</description>
     </item>
     <item>
       <title>Amazon in talks to open its store to Meta and OpenAI agents, FT reports</title>
@@ -51,6 +150,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>SOOP demonstrated Supers, a humanoid designed to film live broadcasts and respond to viewer donations, at its Streamer Awards on December 26, 2026. The company plans to use it initially at public… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology</title>
+      <link>https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZmSGZubTJTX3hCRnNFZkVKUmpNWFhTUUN5VEpVRmtoRWpheUpxNWEzbkZqYU1sSm5jbFFQeWVOZEh6WFE2ZXRCYzl0cHdmSHQ1OF9meS1ZUktKaUg5eGE3TkloRWZFb3g2ak90WU9NazlVQUFVZjZaQ2ZCWWtoVzF1bXk3TG12TEJwMmhNUzZSRE94SlFYVldvaGtKaGZGcWZ0RDFqVUpSamNTVjRIMHMyUDVCQklwMnpZSFgtR1FkNXctSktrSk1tSTVXbFBWbFhnUTA3RjhjbFVUY0xjWNIB5AFBVV95cUxNTG5tQXNzazBiWWNvajlScndVT2FObmpkb09yNUhVTzJiY1g2cTg3OFBWNVRXNFpzcDJfa1JzVlNVTGVUd0tfV1RKVTVoMng3bE1MZVRVYVFydkh2MGtySDQwTWZlR1VLcGNzcHZHZmZtbkVfRzNieGJFVlNOb1hJR2JaVllQeEUwVGFUa0hKRVRpUUQwdzFQSE14NS1UdUVWYmdjMWl1ajdGWDdzdUhPUk5PLV9Udmkta1RSaVEzdjlRSFRzd2stYkZ4b3FUQkdObURzRkthX08wVGdLbWR2TFMySEg?oc=5</link>
+      <guid isPermaLink="false">dc94642a6fc0</guid>
+      <pubDate>Sat, 26 Dec 2026 14:17:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology The Tribune (via AI News Hub)</description>
     </item>
     <item>
       <title>Pakistan Stock Market Faces Pressure Ahead of 2027</title>
@@ -348,114 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>AI-powered cyberattack exposes data of 860,000 travellers in South Korea</title>
-      <link>https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906</link>
-      <guid isPermaLink="false">3fbca294421b</guid>
-      <pubDate>Sat, 26 Dec 2026 08:02:07 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>South Korea&#x27;s customs agency said a suspected artificial intelligence-powered cyberattack had compromised the personal information of an estimated 860,000 travellers. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>From AI crash to El Niño: five threats to the global economy in 2027</title>
-      <link>https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027</link>
-      <guid isPermaLink="false">efa2eba57684</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:16 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Researchers strip 97% of neurons from Alibaba&#x27;s Qwen model and find its reasoning core still intact</title>
-      <link>https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/</link>
-      <guid isPermaLink="false">c8070e7f74de</guid>
-      <pubDate>Sat, 26 Dec 2026 08:00:06 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Project Cale has isolated a &quot;reasoning core&quot; with just around 3 billion parameters from Alibaba&#x27;s 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI makes solo coders faster; slows down teams, claims Zoho co-founder | &#x27;World still learning to use this machine best&#x27; | Inshorts - Inshorts</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXRoc2o3d1UxTkQtMHNReGtQMF9DU0pfdFdqZWJpTFpydjlaODdjNzVNdEtKT2FJR1FDV25mUmtQMWFBZC1tOFUxQWFJZlVLX1MwY29ZSnlGVzBNeTg4YVlxdXcyZkVvX0RkYk1jX3doOUU3WkZKeEpPd05DeUh6b3hwTDRkV1ZZV1hhZVlCNHJ3RE03VUlYY3MwZ0ZVS3JORUZTdzNQWXBkR0M4Q0RrOGxR0gG3AUFVX3lxTE92QlpGR1JUTzRLSmRkWUFQalBFVTl1M0dyNFE1OGxJcGdJV0Jfa0RGUE16LVItR0Z6RWNLd3JhRjhrems3WVlXcDlaR0xjR0FxUXpfa2JsMHU3WEEydWRORDBhZ0lCQTdmbTdiME5vLU8yVGg2aVBYVlNvRkViOV81R2pJd2RLRnUwWjR0bldpQUI4RnEyWl83Q0h3TG1YZFltdHFrQkc5UFM1M1dHby1NV2RLdzZJbw?oc=5</link>
-      <guid isPermaLink="false">d2e7af8f862d</guid>
-      <pubDate>Sat, 26 Dec 2026 07:45:58 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>AI makes solo coders faster; slows down teams, claims Zoho co-founder | &#x27;World still learning to use this machine best&#x27; | Inshorts Inshorts (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Ant Group&#x27;s inclusionAI Open-Sources Ling-3.3-flash, a 560B Multimodal MoE Model</title>
-      <link>https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source</link>
-      <guid isPermaLink="false">79f45408cf50</guid>
-      <pubDate>Sat, 26 Dec 2026 07:11:22 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Ant Group&#x27;s inclusionAI open-sources Ling-3.3-flash, a native multimodal MoE model with 560B total and 25B active parameters, a 1M-token context and an MIT license. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>DeepSeek Adds Image Search to Its Search API With Text, Image and Region Queries</title>
-      <link>https://pandaily.com/deepseek-search-api-image-search-text-image-region-queries</link>
-      <guid isPermaLink="false">23a44de6f0b4</guid>
-      <pubDate>Sat, 26 Dec 2026 07:11:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>DeepSeek&#x27;s Search API now supports text-to-image and image-to-image search, including region queries, at the same price as text search. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Sarvam plans $1M bet on Kaze.AI to push into smart glasses - Dealroom</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjJaaVhXWUhXeVFxSmtaZ244aHAta3l5c3BfVHdtUzBYVUZGaGtHNjQ0cDN1YVE3ZW1rZHBKRnd3eV9rWk80SUxOR1dxQmpvUjFTMDZMN2RnMENXRjNxeU4td3hablFHaFBxc0hiVWNqX3NaODJLLWVnSnZCTl9MYW9UWk92MHhyUG0tSzNXdWtuWXYybGc?oc=5</link>
-      <guid isPermaLink="false">70de63676e82</guid>
-      <pubDate>Sat, 26 Dec 2026 06:58:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Sarvam plans $1M bet on Kaze.AI to push into smart glasses Dealroom (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Sridhar Vembu Says AI Makes Solo Coders Faster, But Teams Slower - The Hans India</title>
-      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVpUbnVLcUF0OENuRTJLNzhYdlM2Zmg2c3VoTkdHSmMzdUtJTmZ1eWZadjlwNUQ3amo1MUFubUsxWUxXZ3ZqYjVTVWFJUks1dXZ6ZmNZQldrdU9tTGlnbi12c0NsUVNJZW5pZFNPTFgxZzZGZ3p5V050ejNYRC00OTNXQzRENnBvSHlLa25ZWWJDTHp3d05EN0JBN29WeDdBY2Fld3lqZXHSAa4BQVVfeXFMUEpBSk9kUldzNm5HRG1CVW5VQUc4cmpjbkxGd3RBWS1QdW1ZV243ZjVlb2VVaTJzUjhiN25BcFl5YUhucDhhRUNVYnRPS3pzdVhxdTItT0x2aEIyMGxYU2IyLXFHcjNRYkl1R0poMzdlamZQek5lcVJfZEJPY1E0am9FaXNTeFM2dlA0SU1yaTFBT3NHMmZTcThHMEUyTXI5UHNVMDEtRDdPSTJZMmR3?oc=5</link>
-      <guid isPermaLink="false">e59e76132223</guid>
-      <pubDate>Sat, 26 Dec 2026 06:54:42 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Sridhar Vembu Says AI Makes Solo Coders Faster, But Teams Slower The Hans India (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>At Huawei EV partner Seres, AI is both a selling point and a barrier to going global</title>
-      <link>https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global</link>
-      <guid isPermaLink="false">9309b1478a17</guid>
-      <pubDate>Sat, 26 Dec 2026 06:38:09 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>China wants to harness “new quality productive forces” to upgrade its vast industrial base. Last month, I saw this attempted upgrading close-up during a tour of a sprawling car factory in the… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Zoho&#x27;s Sridhar Vembu spots a strange AI paradox: Programmers work faster, but teams are getting slower. Wh</title>
-      <link>https://news.google.com/rss/articles/CBMi-AJBVV95cUxQVURFWDZrUVNpRTJPY0JmaVVsTVA2WW9rMk9QRklpRDl4Z0lUcXJZeVNrYk9tT1ZTVXVHSXZ2M1FJNUROd285M2Z6RTRhRm5VN1lOWHdheVpiTkwxajdoR0dwLVVZeXZKcjZldzZtdXQtUHhWV0Qxa3ljSmk1Sm1FbjdtS0VkZDBWam9ESkJsbzlTS3RQVmFQSHdvZ25GUmlOclFFV2lOLTNQRU11Y0FDdTdNVHAtblR5WUQwYW90X2t2cHR0THZaMjRQdU9NZkpkcW5fcEo0bmVobWFONEhNNllJUV9pVEF1MjV3Z1ZxX2w3TmIwLXhaX2ZPLXNySUVKM0w2Vks0U0hYb0I2R2JDQklfemVnb2pJR0toZE8xdF80OXFnamx3VmZUQkRIS2NFRXkwT3JvaG80bXd3TGlaUWtfSnh3eGJOS2M1UXZsNVoybWYwelU4S1dHbHZNVWtpaERxOWZTQU1mYk1fQnFKUkt0R3V2UlpX0gGUAkFVX3lxTE1lRzJ1cVJVOTJtUm5YcV9vM2w2NGlJT3ZEeXViMFM2ZW03OXJmRmV3cE1BSjlKRU9EY25Wbkg2YlpoNXg2LUZPbzZJeTl2OXloa0NKZkZKYk9TWmJiNldIT2NkNlNGZXhJZmRiSnZxRi1LazFDRnJXb1M4NGZtcnZFdjhLUDM5SGg0YVotNlpwNWdldEpUTEJfLVFVSmtRRG84T2thSDhHelJHdGo2YktSLW1MTmd4QlBDUEhiWmZydWZyb2Rwcnl1TGxBaE50UUtMemJjeUJsYUx6R3JjTGlCWTItaGp2Q3FIa3BETkthTE1KVkhEQUpjNFF6TmFPcDZWdmdha09uWWhRVVhZRDR3Q05CTw?oc=5</link>
-      <guid isPermaLink="false">7e5af5a621f1</guid>
-      <pubDate>Sat, 26 Dec 2026 06:19:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Zoho&#x27;s Sridhar Vembu spots a strange AI paradox: Programmers work faster, but teams are getting slower. Wh The Economic Times (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds</title>
-      <link>https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds</link>
-      <guid isPermaLink="false">12f2054d5277</guid>
-      <pubDate>Sat, 26 Dec 2026 06:11:09 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>From crying fruit to Jensen Huang’s movie makeovers, AI slop rules our feeds. Here is a throwback to 2026 social media trends. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>PVR Ordered to Pay Rs 75,000 Over 22-Minute Movie Delay in Hyderabad</title>
-      <link>https://trak.in/stories/pvr-ordered-to-pay-rs-75000-over-22-minute-movie-delay-hyderabad/</link>
-      <guid isPermaLink="false">1ba84cc56def</guid>
-      <pubDate>Sat, 26 Dec 2026 05:50:44 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>A Hyderabad consumer commission ordered PVR Cinemas and PVR INOX Ltd to pay Rs 75,000 after ads delayed a late-night film by 22 minutes, flagging unfair trade practice. (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
