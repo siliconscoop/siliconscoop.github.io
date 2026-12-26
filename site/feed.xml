@@ -6,7 +6,70 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:17:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:40:49 GMT</lastBuildDate>
+    <item>
+      <title>Tennis legend Serena Williams forays into AI industry, announces plan to build agent to support her work at Starfire</title>
+      <link>https://www.livemint.com/ai/artificial-intelligence/tennis-legend-serena-williams-forays-into-ai-industry-announces-plan-to-build-agent-to-support-her-work-at-starfire-11798252173568.html</link>
+      <guid isPermaLink="false">145ec17f34a0</guid>
+      <pubDate>Sat, 26 Dec 2026 02:40:49 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>Serena Williams has announced plans to build an AI agent to support her work at venture firm Starfire Ventures. While she is yet to reveal its specific functions, the move highlights how AI tools… (via Mint AI)</description>
+    </item>
+    <item>
+      <title>AI Tool of the Week: this Claude feature lets you dictate and edit anywhere</title>
+      <link>https://www.livemint.com/ai/ai-tool-of-the-week-this-claude-feature-lets-you-dictate-and-edit-anywhere-11798034737128.html</link>
+      <guid isPermaLink="false">b3f301f65379</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>Claude Quick Write brings voice dictation and AI-assisted editing into the app you&#x27;re using, helping professionals draft, polish and shorten text without switching windows. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>2026: The year of fear</title>
+      <link>https://www.livemint.com/ai/artificial-intelligence/2026-the-year-of-fear-11798027768054.html</link>
+      <guid isPermaLink="false">6e9add419743</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>We’re waiting for the axe to fall and for AI to take over, but we’re the ones who can control it. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>The Cypher 2026 Talks People Still Quote, Two Months On</title>
+      <link>https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote</link>
+      <guid isPermaLink="false">5a1067a27239</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The lines from Cypher 2026 that still get repeated, from Sarvam AI, Paytm, Moby and Tiger Analytics, with a chart of what the 93 recorded sessions covered. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>The Best Moments From the 2026 GCC Summit in Goa, in Pictures</title>
+      <link>https://analyticsindiamag.com/ai-highlights/gcc-summit-2026-best-moments</link>
+      <guid isPermaLink="false">b8544556162d</guid>
+      <pubDate>Sat, 26 Dec 2026 00:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Ashish Vidyarthi&#x27;s standing room, Kiran Bedi&#x27;s fireside chat and 12 GCC Excellence Award winners. The 2026 GCC Summit in Goa, told in pictures. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026</title>
+      <link>https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for</link>
+      <guid isPermaLink="false">37ed28558627</guid>
+      <pubDate>Fri, 25 Dec 2026 23:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Four brand-run AI developer events AIM ran in 2026 drew 1,885 sign-ups from 1,778 people. Who signed up, how early, and what the rooms asked them to do. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>2026 was the year AI pace-quitting became a thing</title>
+      <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+      <guid isPermaLink="false">3d153afb50e5</guid>
+      <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence… (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>AI warnings even made it into Pope Leo XIV’s Christmas sermon this year</title>
       <link>https://www.digitaltrends.com/computing/pope-leo-ai-warning-in-christmas-speech/</link>
@@ -393,69 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Anand Mahindra Urges Group to Anticipate Disruption as AI Reshapes Industries Autocar Professional (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>OpenAI unveils AI Agents’ virtual wedding photos; Avatars seen kissing, embracing and flying hand in hand</title>
-      <link>https://www.livemint.com/ai/openai-unveils-ai-agents-virtual-wedding-photos-avatars-seen-kissing-embracing-and-flying-hand-in-hand-11798194210570.html</link>
-      <guid isPermaLink="false">84014da359de</guid>
-      <pubDate>Fri, 25 Dec 2026 10:46:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>The images, shared alongside the company’s retrospective report titled A Sonnet for Another Machine, show agent-controlled avatars dressed in elaborate red and gold wedding robes, exchanging rings… (via Mint AI)</description>
-    </item>
-    <item>
-      <title>Alibaba launches HappyShrimp 2.0 AI model - Breakingthenews.net</title>
-      <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxObTVuYm4yRXc3bnJKMFM5RU5PTWVtSEpvSVI0M09oNHFCMy1yb1FQRHBHbGlIYlY1OUVubDh1emdwa29tRkNXTU96dElqRmlMYWNrNkFDOThUaVFVQzd3ZjJ3OVlyTXNWeW1jSmMwRUJDckNFczR1X1RWbUNkVm5wZlcwMWg1M3RCNU0xNEd3VQ?oc=5</link>
-      <guid isPermaLink="false">8e87a0ce1bcc</guid>
-      <pubDate>Fri, 25 Dec 2026 10:21:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Alibaba launches HappyShrimp 2.0 AI model Breakingthenews.net (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI agents still struggle to turn meeting videos into finished file edits, study shows</title>
-      <link>https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/</link>
-      <guid isPermaLink="false">6f70dc4b35a4</guid>
-      <pubDate>Fri, 25 Dec 2026 10:15:53 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>10 Indian startups that built what once seemed impossible in 2026 - Indian Startup News</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtd9IBtgFBVV95cUxPcGFfcy1YMmJUTlJwVTlTS3VaaHh1NXJRazBnYUZhZW84SU12M3g0MGRpVk1SaXFPcGF4TUpvNjQzVDM3cUV6UnhLbVZKWGFKc292dm1hWEJidzVvNHVpNFU4OGE3Qkg2N0NyTEZvRUVVbGNUZXpGYmlGQ0hUQUw4Q0I5WkFXZmhkNDd3bDRLT0dBcGJXUTJ0ZWFnQzM5SU4wQk01YUxtWVl0V2E2UmdqRUV6Mmxtdw?oc=5</link>
-      <guid isPermaLink="false">2ada8069395a</guid>
-      <pubDate>Fri, 25 Dec 2026 10:07:30 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>10 Indian startups that built what once seemed impossible in 2026 Indian Startup News (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source - South China Morning Post</title>
-      <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXdUazQ5LXRCbjd4ZWlSRzUzNlM0X3ZkNkNCSkI3a2N2Wk54U2lUSUdIWVZYVDk0dHFpeGQ2R1BiY3NwOTNacVlkVktWNy1PRHIwaG5GY0RjYzZ1QUJMTGY5YThsWmNfVmlCLU5FbDh0QzkxWnFuWEtlZnloRl83MC1OYWg0R1ZJai1fWlpoX2JCdWx1VFFPOER2WWZ6ZGY4bnYtVzNBdHMtOUFxcUdMWFNITk4xaTRydUxz0gG7AUFVX3lxTE9kR0pjY3ZmM0pGODNvSk5IYjhRRFV3RXE2bXZiTW10RjEzNTF4WldXekFSNF9rVzA2bjFJaklITnpSUGt4S2tveFQ0djJvZGhXV0VhVGNuZnlvVXJuLWhSMG9JdTZkWlc2dXBMczY0b2t0c1dLVndjS0hYSFNiWGZYYTU0M2FjYTdDOWE4SDBWaDIxYTZGVW01blJYdkRzOE8zbVZ0N1BCa0Rzd1ZiVmhnM2pDekFOUnlYTG8?oc=5</link>
-      <guid isPermaLink="false">d0ee61b927ab</guid>
-      <pubDate>Fri, 25 Dec 2026 10:07:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>ByteDance’s former AI chief Wu Yonghui is out at company, now in the US: source South China Morning Post (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source</title>
-      <link>https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source</link>
-      <guid isPermaLink="false">049e39d2752d</guid>
-      <pubDate>Fri, 25 Dec 2026 10:07:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Former ByteDance AI chief Wu Yonghui has left the company and is now in the United States, a person familiar with the matter told the South China Morning Post. The departure came after Wu lost much… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More</title>
-      <link>https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html</link>
-      <guid isPermaLink="false">a915a0fca517</guid>
-      <pubDate>Fri, 25 Dec 2026 10:00:17 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters. (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
