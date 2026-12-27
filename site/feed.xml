@@ -6,7 +6,52 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <item>
+      <title>IT Company Rivalries to Watch in AIM Chess League 2027</title>
+      <link>https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027</link>
+      <guid isPermaLink="false">025c8b5ba9ea</guid>
+      <pubDate>Sun, 27 Dec 2026 00:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>TCS led sign-ups, Wipro played the most, and Oracle and Accenture scored best. The company rivalries the 2027 Company Cup will settle. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
+      <link>https://latent.space/p/goodfire-2/</link>
+      <guid isPermaLink="false">0a0a25d16821</guid>
+      <pubDate>Sat, 26 Dec 2026 23:44:20 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
+      <category>Newsletter</category>
+      <description>Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes… (via Latent Space)</description>
+    </item>
+    <item>
+      <title>Learning was Weak Spot Even at India&#x27;s Best Firms for Data Scientists in 2026</title>
+      <link>https://analyticsindiamag.com/ai-highlights/best-firm-2026-learning-and-career-growth-gap-for-data-scientists</link>
+      <guid isPermaLink="false">5cf8ef122a97</guid>
+      <pubDate>Sat, 26 Dec 2026 23:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>In 2026 Best Firm surveys, growth and learning scored lowest in 17 of 24 runs. Data and AI staff were learning but often saw no reward or career path. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp</title>
+      <link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxNREZBRTRaV2xIVnFyV0RlNWNnYzBYdkk0ckdndlZpeFNXMFNhd09RMEl6Z2JNV3MwU2J4aVJ5dFEwY3QwOUVhU0JxR2Jlc21NMXBhemZvcnBKcmVKVVMyejdOVUtMSUcyb2Z5YUxnWWpIdDZTMkhTUjJEMHdhcWFkRnBJeG9mOEJmZ0Nqc0MzUmF5aE4tVzUxTHJLMWJ1VXo1cG00ZnRPZTRDZHpHemZFRE9zUzlkX05LcUVhWlVhOEJaQ1FoVHdVWVZlaHpYVlhvYmVIUzBhYzByMWRDMEFPZ2E2b1d3NE3SAewBQVVfeXFMT3QxZE9vMkE4a1JFMzZEUGlReWk2WEtGaEhOU2x4TmdZRWFZV09DaEdMVW04SThWdGpnc0hEWGFGRzI3c2NrN21JdGthQzhDdjVhMDFlRnFUakZ1VU43NUV2bzByQ2ZYSEdZNklEbVRmU0ZpYzdYMW1EcUh5SEdxcXRsOGJoMXIxN2VsZi1CZXlJSnZCM1lwalFCT0Z3TTR2M0JQVFZQa05yRHVBWDRZOWFqdWN3dUVBNzhyUjIwQTFqNUpjX2k1el91RkFMdWdoYW1UcU5ZNDZoUTNHWjVWREdmbnkzMlkyRFBLQ0E?oc=5</link>
+      <guid isPermaLink="false">d790e87d19c4</guid>
+      <pubDate>Sat, 26 Dec 2026 21:45:40 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp Wccftech (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+      <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+      <guid isPermaLink="false">de21a90e09f3</guid>
+      <pubDate>Sat, 26 Dec 2026 21:30:32 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto… (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>5 Safari alternatives for those looking to ditch Apple&#x27;s web browser</title>
       <link>https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/</link>
@@ -78,6 +123,24 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Less than 24 hours after OpenAI introduced its Skydive computer-use agent, a developer built a free, open-source alternative called Freefall—and … (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>Reid Hoffman blames open-weight AI for a coming ‘cybersecurity apocalypse’</title>
+      <link>https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai</link>
+      <guid isPermaLink="false">f8219705e29f</guid>
+      <pubDate>Sat, 26 Dec 2026 17:29:10 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>LinkedIn co-founder Reid Hoffman says a “cybersecurity apocalypse” has already started, and he expects the real test in 2027. He puts much of the blame on AI models that anyone can download. The… (via AI News Hub)</description>
+    </item>
+    <item>
+      <title>One 26-Year-Old With AI Tools Just Exposed Banking’s Biggest Fear</title>
+      <link>https://propakistani.pk/2026/12/26/one-26-year-old-with-ai-tools-just-exposed-bankings-biggest-fear/</link>
+      <guid isPermaLink="false">ce93a67e4305</guid>
+      <pubDate>Sat, 26 Dec 2026 17:06:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Banks and financial institutions worldwide are confronting a sharp rise in cyberattacks powered by artificial intelligence, with security leaders warning … (via AI News Hub)</description>
     </item>
     <item>
       <title>As AI takes over Nepal’s signboards, local artists fear for their future</title>
@@ -341,6 +404,15 @@
       <description>US hospitals’ reliance on AI tools triggers confusion, privacy concerns Medical Buyer (via AI News Hub)</description>
     </item>
     <item>
+      <title>Developers strip 97% of neurons from Alibaba’s Qwen model and keep its reasoning core</title>
+      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmp4SXgtdEVhQWtHWF9YRG91OURJSjhBTlFnYndWWHRvSFhDYUhtVFZndWJGTUxLZFEwdWt4SVVVVGZiRXZUTC1hcURRdmNkLVRnSlRvSVVQaG1hNVk2STktanNRVzJFNXJ1N1BpSG9rN0lsRVloamJfY1pSZzJNcjlzVGNkVWt3VGl5NGt2bk8wdzFiRGhuNXUxSW5yV0V6NzhaTnZvYW9QVG5UTjAw?oc=5</link>
+      <guid isPermaLink="false">b4d6a0dea635</guid>
+      <pubDate>Sat, 26 Dec 2026 10:30:45 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
+      <category>News</category>
+      <description>Developers strip 97% of neurons from Alibaba’s Qwen model and keep its reasoning core Arageek (via AI News Hub)</description>
+    </item>
+    <item>
       <title>Alibaba says HappyShrimp 2.0 AI music model can copy a singer’s voice and accent</title>
       <link>https://news.google.com/rss/articles/CBMickFVX3lxTE1nZzNPUHNLaEJnbmNsNVFmd1ZZdmFTS0RGQzEzNHZ0MWV6YlR4TG1HSEp2dkZBMW5wUGo5eDFjVW0ybFhfSUhiWlR6MGJHS3Vqb3JLQjAtbzhvZ0dKT004MGRkUUs5RzJMTW1ObGUxZnNBQQ?oc=5</link>
       <guid isPermaLink="false">a6e2adebff11</guid>
@@ -384,78 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
       <category>News</category>
       <description>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>AI isn’t just for coders: How commerce, psychology and linguistics students can build a career with it</title>
-      <link>https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUDB3dEFlNUZBT1BSVjNEbUtjLTFxLWNydi00XzZsX1RoeFlSTDUtQldkdXN1bFNYeVhEWHVkSzExcDlmRGtTUk1rY0YtU2daX202dUlCcllmRklaZTRuNkliS3owS1NZUHUxU185N2NVbWxHQjlEMHdTSExZUFdVNEtEaFN3ek5nUm1JZk9yYjRxaDI3Rk5tRFhydEROanBJUDhKaHRjMXVNRElkY2NjN1pVZTVPVnNmdENxVXJYV0pPRGNNODdhOFQwZW9BWFhvLUUzVHFTeVpmZGhvMHpjRzBZVlpDX2FuOWxndDI0aEpRMWZoTWVIMDRB0gGAAkFVX3lxTE1aSGxlRGh5ZkdxTVdaS0I5T1ZxNGpSc0dGbzFYakhTUmg3ZVVPelI2blFqcXRMc3VSbnlPZW8tRnJ5b2RzR1VMMnRSQTU4SEVPN3R1TGhIMEtnTlhvTlNCQzhjX19UX1ZvV1gwbnhPYndpc3FOd0lSN1hYVThSanNaVFFXVDF4bXdXemdLaTZuMzkxVVJJOWJsekFGbDQ2em1MMDIzOW4zY0wxNmh2YTAza2FwdjhGZHpwUFg2NHJ2dFVYdFB5S2tnb1ZJeFJoMnVFbGJTWGJJV21MOXlmdGE5QmNyMTM2RFR6djRNY3VSdExIZGNadm1ZRTV6RjllZkQ?oc=5</link>
-      <guid isPermaLink="false">427c27033898</guid>
-      <pubDate>Sat, 26 Dec 2026 09:26:49 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>AI isn’t just for coders: How commerce, psychology and linguistics students can build a career with it The Indian Express (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda - ET BrandEquity</title>
-      <link>https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUEZ1MDFvNWpHLVlDRTQyX2Z5NDREMmowanpCWE1rNHFydFEtQUhINjBodmdtSFA5SkxFZmdLRHgzbDRhb3FSLW82QVE5TUo3S2dCUTZTQ2xnMVBld1ltcE1BZkhMOFdfRjBBTjdIT1BOcE5wdlYwT3hVM3I0VUZJYjBXeDVwMkVBQ0UzRWpEZTlMYVc1akxZY0J4RWY5VXlyZUJGQWlzaTRjcWtlY3JPenl3VGQ5NW52QzRvcFNkNUV6Y3JIaEU4a0tCcnFpZ3B6b3RTVWdRYXVHX0ZobDk5UTJJOGxfNE1tMG9ZenUtY3FsWVduZmfSAfsBQVVfeXFMT0hXTmJaSHVXUHN4T2tMb1oyWFp1X1ZEYTRvVTgzUkFtM0pMUXREQ1hGZkdCb01sdkVKMkJHYk5HbEtORlVRWDlrSDhZYkw1UUJCYXNLSXNxdVBBN1pJYVNha0IzMHB6Y25CWDVjSWZMU01pMjVmVmVMdlFYZEVxUUxhTFpnNHY4SzlTWEc0M25qaG1HUFloeGJkVFVnYVFSVGFBUEhnVHk3d25ZYlEzeFhyM0pJS1FVU21wbFRmVHZhQ1FxZU5OX2NyaFoxeVZyaWlmbVFyajNUVGZ0cFlHQUdZRU1KSmt2Ym9TZWZhdEF2MDR5V2N3cGRBMkU?oc=5</link>
-      <guid isPermaLink="false">e403b886bb6f</guid>
-      <pubDate>Sat, 26 Dec 2026 09:18:35 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda ET BrandEquity (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Top 10 AI &amp; tech books of 2026</title>
-      <link>https://www.fastcompany.com/91662768/top-10-ai-tech-books-of-2026?partner=rss</link>
-      <guid isPermaLink="false">0c2dff4fdd2e</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>As artificial intelligence transforms how we work, learn, and connect, this year’s standout technology books ask important questions about the future we’re creating and our place within it. Here are… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>IIT Bombay graduate who skipped campus placements now builds themMachines behind 60% of India&#x27;s solar glass: Owais Chunawala&#x27;s journey from a JEE drop year to Augle AI - Education Times</title>
-      <link>https://news.google.com/rss/articles/CBMizgJBVV95cUxNQ3pWZndsRVFKYUk4NmlsbkVqdHBucWRWZHZRaDlkMWxQZzBPcF9KVmVRaDBDdHBBOFpXSzdCMGQtbHUyMWRRUnRPTzFyNzBCdEFyY004OG9OWnhvcUNTV1ZnLTBwRlRxTnd5TENmekFhNFp0OTVXVERKYUJ5ZUhJa0d2R3FzXzRwbjBUQ0RYUlBTRWZzTjVwaVJFekNiTUhvUkVjY1RIa0tseVNmaXJkX2tSdS0yWmNDN1VoWk1xUXM1QlpQQ2xqQV96M3cyQ2pGeEp3RTRLcngyN3d4eXJOQnN4dVJ5TDIzQzdZeFZxMGhjdmZPTi1nVWRtazNlZjhwSVllOVRFdmJPeGNiVWtsTldTdV9ySktNa3ZvWFFSdTFJU3lyV3FmWEVoYi04ek11OVU0REtVNmlBX0NkclhFQ2MzcHRBUXRmZU53RTh30gHTAkFVX3lxTE9lQVIzWXo4aUF0amVoMXBpejJPMkZxUXhpQTVBRmpoZWJnV1A0dEhKRUxDUHZFU212eGJpaHdXNjM1MjNpTkc4TmtzNklTVmJiaklPcHBKNlMwYUxSWmlaUGpRTXNmMTBEWkw1RDhrQlVJRjBZdlVhRURZazRmYmhPSXEtdEt5eHpfZmdnbVRPVWl2UlRTR3hnOGpBNkxXTm9DWnFUSE03NjNlaEJ3dkI3b0tTSWV3SzNsc1FCT0FFOWgtWE9UQ1p2MS1zRGFicElzMGgwUG5rZ2pHZ1VZTjg1SF9JaTJzSTRGQ3Y2d05HZUdyeWt3XzVKRHAxTGdkUkVyRld6Z21DXzV0eHZXR1AtdlpKYzBFXzhRakxzQ3BIVDdOaXlBWnBOUS1KTTZ3OW1mSnAtSUYyZXdSRlB2UEtCVUJ1X3hkUnZuN2Q0Uk5maHNIOA?oc=5</link>
-      <guid isPermaLink="false">bfde9d55db45</guid>
-      <pubDate>Sat, 26 Dec 2026 08:21:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>IIT Bombay graduate who skipped campus placements now builds themMachines behind 60% of India&#x27;s solar glass: Owais Chunawala&#x27;s journey from a JEE drop year to Augle AI Education Times (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Ant Group Releases Ling-3.3-Flash for Multimodal Agentic Workflows</title>
-      <link>https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/</link>
-      <guid isPermaLink="false">bf6e269e2a77</guid>
-      <pubDate>Sat, 26 Dec 2026 08:19:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Developers can now download and self-host Ant Group’s Ling-3.3-flash under the MIT license for agentic workloads involving text, images and video. In its December 26, 2026 announcement, Ant Group… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Researchers test AI agents on cloning popular open-source software without source code</title>
-      <link>https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/</link>
-      <guid isPermaLink="false">30a95c8f41c4</guid>
-      <pubDate>Sat, 26 Dec 2026 08:12:33 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Why Bengaluru Draws Half Of India’s AI Startup Funding - Inc42</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalBnRVlsUWlENl82T3M0a0dMRlF1bmVJRWRZcGw3LS1hSlNMb1lJdEFSYS01RzNYdGxVVGc3Q3g4LVJYMjREdnNOLVowU3NjYzh1SHlYTFRLWWFhZEQ3TTk5RkdfRGxicE82S2JPVl8wNHJocTk3WDVvQjRsY2llQlRuR1NsVnNh?oc=5</link>
-      <guid isPermaLink="false">3539f0001013</guid>
-      <pubDate>Sat, 26 Dec 2026 08:09:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Why Bengaluru Draws Half Of India’s AI Startup Funding Inc42 (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Western public opinion towards AI defined by distrust, survey finds</title>
-      <link>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</link>
-      <guid isPermaLink="false">79a4ffa9bcd3</guid>
-      <pubDate>Sat, 26 Dec 2026 08:08:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply… (via The Guardian AI)</description>
     </item>
   </channel>
 </rss>
