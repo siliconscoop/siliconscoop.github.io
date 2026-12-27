@@ -6,7 +6,79 @@
     <description>The latest AI headlines from across the web, refreshed every hour.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:28:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:00:53 GMT</lastBuildDate>
+    <item>
+      <title>Can we just not? A manifesto on defeating the AI apocalypse with laziness</title>
+      <link>https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not</link>
+      <guid isPermaLink="false">cc37219c798e</guid>
+      <pubDate>Sun, 27 Dec 2026 14:00:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <guid isPermaLink="false">dab4133c70da</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot;dumb… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid isPermaLink="false">6395153d4bb2</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>Endings and Beginnings Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one. I share Armin&#x27;s concern… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Vibe Printing Is the Future of Manufacturing</title>
+      <link>https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/</link>
+      <guid isPermaLink="false">6a71f90f1542</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>It’s Official. I’m a Widget Guy Now</title>
+      <link>https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/</link>
+      <guid isPermaLink="false">12c96625b783</guid>
+      <pubDate>Sun, 27 Dec 2026 10:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>Why a ₹9.5 crore offer couldn’t buy an AI leader in India</title>
+      <link>https://www.livemint.com/ai/artificial-intelligence/india-ai-talent-gap-fresher-hiring-crunch-11798363380085.html</link>
+      <guid isPermaLink="false">d0c87d2844e8</guid>
+      <pubDate>Sun, 27 Dec 2026 10:18:48 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>The role was new, the budget was massive, and the search dragged on for months. When an auto company finally found its man, he walked away. Here’s the story of an uncomfortable truth. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid isPermaLink="false">7ce385f2fde5</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>What happens when you challenge AI chatbots’ medical advice? Key findings from study</title>
+      <link>https://indianexpress.com/article/technology/artificial-intelligence/ai-chatbots-medical-advice-new-research-study-11022704/</link>
+      <guid isPermaLink="false">ba97740be95d</guid>
+      <pubDate>Sun, 27 Dec 2026 08:08:54 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
+      <category>India</category>
+      <description> (via Indian Express AI)</description>
+    </item>
     <item>
       <title>Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
       <link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/</link>
@@ -384,78 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
       <category>News</category>
       <description>Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store, the Financial Times reported on Friday, citing people familiar with the matter. Amazon blocks both companies’… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Power-Hungry Data Centers Welcome Analog Chips in 2027</title>
-      <link>https://spectrum.ieee.org/analog-ai-chips</link>
-      <guid isPermaLink="false">d36e59edb4ae</guid>
-      <pubDate>Sat, 26 Dec 2026 15:00:02 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">IEEE Spectrum AI</source>
-      <category>News</category>
-      <description>In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but… (via IEEE Spectrum AI)</description>
-    </item>
-    <item>
-      <title>Wipro’s AI Metrics: Distinguishing Activity from Outcome</title>
-      <link>https://news.google.com/rss/articles/CBMiggFBVV95cUxNemJTb0VNT0wzVnFLNUlPcFFyWGUtaThKNkZrX0RrOHNoNXEwUWlLRXl3eU1aZUp0dS1UUXU1ck10cFYtdks1SG05MDI3VmdCNUhFeWJkaU93eHEzS0RWeDRKV25TeURDZERTT0JBSFhGZXllMDdwZXNRZnM3dVA1LXhB?oc=5</link>
-      <guid isPermaLink="false">5302361c9671</guid>
-      <pubDate>Sat, 26 Dec 2026 14:34:17 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Wipro’s AI Metrics: Distinguishing Activity from Outcome forkast.news (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>SOOP Demonstrates Supers Humanoid for Event-Based Streamer Support</title>
-      <link>https://www.unite.ai/soop-demonstrates-supers-humanoid-for-event-based-streamer-support/</link>
-      <guid isPermaLink="false">6fb2418786eb</guid>
-      <pubDate>Sat, 26 Dec 2026 14:30:08 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>SOOP demonstrated Supers, a humanoid designed to film live broadcasts and respond to viewer donations, at its Streamer Awards on December 26, 2026. The company plans to use it initially at public… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology</title>
-      <link>https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMzZmSGZubTJTX3hCRnNFZkVKUmpNWFhTUUN5VEpVRmtoRWpheUpxNWEzbkZqYU1sSm5jbFFQeWVOZEh6WFE2ZXRCYzl0cHdmSHQ1OF9meS1ZUktKaUg5eGE3TkloRWZFb3g2ak90WU9NazlVQUFVZjZaQ2ZCWWtoVzF1bXk3TG12TEJwMmhNUzZSRE94SlFYVldvaGtKaGZGcWZ0RDFqVUpSamNTVjRIMHMyUDVCQklwMnpZSFgtR1FkNXctSktrSk1tSTVXbFBWbFhnUTA3RjhjbFVUY0xjWNIB5AFBVV95cUxNTG5tQXNzazBiWWNvajlScndVT2FObmpkb09yNUhVTzJiY1g2cTg3OFBWNVRXNFpzcDJfa1JzVlNVTGVUd0tfV1RKVTVoMng3bE1MZVRVYVFydkh2MGtySDQwTWZlR1VLcGNzcHZHZmZtbkVfRzNieGJFVlNOb1hJR2JaVllQeEUwVGFUa0hKRVRpUUQwdzFQSE14NS1UdUVWYmdjMWl1ajdGWDdzdUhPUk5PLV9Udmkta1RSaVEzdjlRSFRzd2stYkZ4b3FUQkdObURzRkthX08wVGdLbWR2TFMySEg?oc=5</link>
-      <guid isPermaLink="false">dc94642a6fc0</guid>
-      <pubDate>Sat, 26 Dec 2026 14:17:28 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>CyberPeace pushes for human oversight of AI-driven decisions, flags risks of over-reliance on technology The Tribune (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Pakistan Stock Market Faces Pressure Ahead of 2027</title>
-      <link>https://www.techjuice.pk/pakistan-stock-market-faces-pressure-ahead-of-2027/</link>
-      <guid isPermaLink="false">72b726423b92</guid>
-      <pubDate>Sat, 26 Dec 2026 14:17:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>The Pakistan Stock Exchange (PSX) may face a challenging start to 2027 as weak liquidity, cautious investor sentiment and limited positive triggers continue to weigh on market performance. The… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Amazon in Talks With Meta, OpenAI on Agent Access, Report Says</title>
-      <link>https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says</link>
-      <guid isPermaLink="false">971743007288</guid>
-      <pubDate>Sat, 26 Dec 2026 14:04:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Amazon is in talks with both Meta Platforms and OpenAI about possible arrangements to give their AI agents access to its shopping website, The Financial Times reported on Friday. The report follows… (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops</link>
-      <guid isPermaLink="false">c97716c75b2b</guid>
-      <pubDate>Sat, 26 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air. (via AI News Hub)</description>
-    </item>
-    <item>
-      <title>Don&#x27;t push ChatGPT and other chatbots too hard on medical advice, study warns</title>
-      <link>https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/</link>
-      <guid isPermaLink="false">b27d4aec90ce</guid>
-      <pubDate>Sat, 26 Dec 2026 13:36:24 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AI News Hub</source>
-      <category>News</category>
-      <description>GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they&#x27;re quick to back down when patients push back. A study in Science found that just 16.7… (via AI News Hub)</description>
     </item>
   </channel>
 </rss>
