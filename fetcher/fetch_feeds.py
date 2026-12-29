@@ -16,10 +16,12 @@ import html
 import json
 import os
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common as c  # noqa: E402
@@ -27,6 +29,9 @@ import common as c  # noqa: E402
 TEMPLATES = Path(__file__).resolve().parent / "templates"
 WORKERS = 10
 NEEDS_ATTENTION_AFTER = 7   # consecutive failed runs
+PICTURES_PER_RUN = 200      # article pages to check for a share picture, per run
+PICTURES_PER_SITE = 25      # ...and at most this many on any one website
+PICTURE_TRIES = 3           # give up on a page after this many temporary failures
 VOLATILE_KEYS = {"last_run", "last_checked", "last_success", "seconds", "etag", "last_modified"}
 
 
@@ -108,6 +113,56 @@ def process_source(source: dict, prev: dict, cfg: dict, now: datetime) -> tuple[
             "items_in_feed": prev.get("items_in_feed", 0),
         })
     return items, status
+
+
+# ---------------------------------------------------------------- pictures
+
+def add_pictures(items: list[dict], new_items: list[dict], sources: dict[str, dict], cfg: dict) -> int:
+    """Give every item an "image" where possible. Returns how many pages were checked.
+
+    First choice is the picture from the feed. Otherwise the article page is checked
+    for its share picture. The answer is saved ("" = none), so no page is re-checked.
+    """
+    from_feed = {i["id"]: i["image"] for i in new_items if i.get("image")}
+    by_site: dict[str, list[dict]] = {}
+    total = 0
+    for it in items:  # newest first
+        if "image" in it:
+            continue
+        if it["id"] in from_feed:
+            it["image"] = from_feed[it["id"]]
+            it.pop("image_tries", None)
+            continue
+        if sources.get(it["source"], {}).get("preview_images", True) is False:
+            continue
+        parts = urlsplit(it["url"])
+        queue = by_site.setdefault(f"{parts.scheme}://{parts.netloc}", [])
+        if total < PICTURES_PER_RUN and len(queue) < PICTURES_PER_SITE:
+            queue.append(it)
+            total += 1
+
+    def check_site(root: str) -> None:
+        # One page at a time per website, with a pause in between.
+        rules = c.load_robots(root, cfg["user_agent"]) if by_site[root] else None
+        for it in by_site[root]:
+            image = None
+            if rules is not None:
+                if rules.can_fetch(cfg["user_agent"], it["url"]):
+                    time.sleep(1)
+                    image = c.fetch_share_image(it["url"], cfg["user_agent"])
+                else:
+                    image = ""
+            if image is None:
+                tries = it.get("image_tries", 0) + 1
+                if tries < PICTURE_TRIES:
+                    it["image_tries"] = tries
+                    continue
+            it["image"] = image or ""
+            it.pop("image_tries", None)
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        list(pool.map(check_site, by_site))
+    return total
 
 
 # ---------------------------------------------------------------- output builders
@@ -237,14 +292,18 @@ def run(now: datetime | None = None) -> bool:
         detail = st["error"] or f"{len(items)} items"
         print(f"  [{st['status']:>6}] {st['name']}: {detail}{flag}")
 
-    known_sources = {s["name"]: s for s in sources}
+    known_sources = {s["name"]: s for s in c.load_sources(include_disabled=True)}
+    # Headlines from a source deleted from sources.yaml leave the site too (paused ones stay).
+    existing = [i for i in existing if i["source"] in known_sources]
     merged = c.merge(existing, new_items)
     # Re-apply category and topic tags so config edits take effect on old items too.
     for it in merged:
-        if it["source"] in known_sources:
-            it["category"] = known_sources[it["source"]].get("category", it["category"])
+        it["category"] = known_sources[it["source"]].get("category", it["category"])
         it["topics"] = c.tag_topics(f"{it['title']} {it['excerpt']}", cfg["topics"])
     final = c.apply_retention(merged, now, int(cfg["retention_days"]), int(cfg["max_items"]))
+    checked = add_pictures(final, new_items, known_sources, cfg)
+    print(f"Pictures: {sum(1 for i in final if i.get('image'))} of {len(final)} items "
+          f"({checked} article pages checked).")
 
     existing_ids = {i["id"] for i in existing}
     counts: dict[str, int] = {}

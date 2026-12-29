@@ -141,3 +141,53 @@ def test_duplicate_detection_in_add_source():
     assert add_source.existing_duplicate("https://example.com/feed", "Other", sources)
     assert add_source.existing_duplicate("https://new.com/rss", "example", sources)
     assert add_source.existing_duplicate("https://new.com/rss", "New", sources) is None
+
+
+# ---------------- pictures
+
+def test_entry_image_prefers_card_sized_media():
+    e = Entry(media_content=[{"url": "https://i.com/s.jpg", "width": "140"},
+                             {"url": "https://i.com/m.jpg", "width": "700"},
+                             {"url": "https://i.com/l.jpg", "width": "4000"},
+                             {"url": "https://i.com/v.mp4", "width": "650", "medium": "video"}])
+    assert c.entry_image(e) == "https://i.com/m.jpg"
+
+
+def test_entry_image_from_enclosure_and_html():
+    assert c.entry_image(Entry(links=[{"rel": "enclosure", "type": "image/png", "href": "http://i.com/a.png"}])) == "https://i.com/a.png"
+    html = '<img src="https://t.com/p.gif" width="1" height="1"><img src="/pic.jpg?a=1&#038;b=2">'
+    assert c.entry_image(Entry(summary=html), "https://e.com/post") == "https://e.com/pic.jpg?a=1&b=2"
+    assert c.entry_image(Entry(summary="<p>no picture</p>")) == ""
+
+
+def test_find_share_image():
+    page = '<head><meta name="twitter:image" content="https://e.com/t.jpg"><meta property="og:image" content="/o.jpg"></head>'
+    assert c.find_share_image(page, "https://e.com/a") == "https://e.com/o.jpg"
+    assert c.find_share_image("<head></head>", "https://e.com/a") == ""
+    assert c.clean_image_url("javascript:alert(1)") == ""
+
+
+def test_add_pictures(monkeypatch):
+    import fetch_feeds as f
+    calls = []
+
+    class Rules:
+        def can_fetch(self, ua, url):
+            return "private" not in url
+
+    def share(url, ua):
+        calls.append(url)
+        return None if "flaky" in url else "https://e.com/og.jpg"
+
+    monkeypatch.setattr(f.c, "load_robots", lambda root, ua: Rules())
+    monkeypatch.setattr(f.c, "fetch_share_image", share)
+    monkeypatch.setattr(f.time, "sleep", lambda s: None)
+    items = [item("https://e.com/" + p, p) for p in ("feed", "page", "private", "flaky")]
+    items.append(item("https://x.com/off", "off", source="Off"))
+    fresh = [dict(items[0], image="https://e.com/feed.jpg")]
+    sources = {"A": {}, "Off": {"preview_images": False}}
+    for _ in range(4):
+        f.add_pictures(items, fresh, sources, {"user_agent": "x"})
+    assert [i.get("image") for i in items] == ["https://e.com/feed.jpg", "https://e.com/og.jpg", "", "", None]
+    assert calls.count("https://e.com/page") == 1      # never re-checked once answered
+    assert calls.count("https://e.com/flaky") == f.PICTURE_TRIES

@@ -12,6 +12,7 @@
 #      category: News | Research | Company Blog | India | Tools | Policy | Newsletter
 #      enabled: true          # set to false to pause a source without deleting it
 #      max_per_run: 20        # optional: max new items taken per update (for noisy feeds)
+#      preview_images: false  # optional: don't look for pictures on this site's article pages
 # =====================================================================
 
 # ---------- Company blogs ----------
@@ -140,6 +141,7 @@
   feed: https://rss.arxiv.org/rss/cs.AI
   site: https://arxiv.org/list/cs.AI/recent
   category: Research
+  preview_images: false   # arXiv pages only offer the arXiv logo
   enabled: true
   max_per_run: 10
 
@@ -147,6 +149,7 @@
   feed: https://rss.arxiv.org/rss/cs.LG
   site: https://arxiv.org/list/cs.LG/recent
   category: Research
+  preview_images: false   # arXiv pages only offer the arXiv logo
   enabled: true
   max_per_run: 10
 
@@ -227,12 +230,6 @@
   feed: https://www.latent.space/feed
   site: https://www.latent.space/
   category: Newsletter
-  enabled: true
-
-- name: AI News Hub
-  feed: https://aienews.org/rss.xml
-  site: https://aienews.org/
-  category: News
   enabled: true
 
 - name: The Rundown AI

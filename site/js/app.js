@@ -237,27 +237,36 @@
     }).join("");
   }
 
+  // A picture used by several stories is a site logo or stock banner, not a picture of the news.
+  var imageUses = {};
+
+  function renderPicture(it, featured) {
+    var link = el("a", { className: "thumb", href: safeUrl(it.url), target: "_blank", rel: "noopener noreferrer", tabindex: "-1", "aria-hidden": "true" });
+    function showTile() {
+      link.classList.add("tile");
+      link.textContent = it.source;
+    }
+    if (it.image && /^https:\/\//i.test(it.image) && imageUses[it.image] < 5) {
+      var img = el("img", { alt: "", decoding: "async", loading: featured ? "eager" : "lazy", referrerpolicy: "no-referrer" });
+      img.addEventListener("error", showTile);
+      img.src = it.image;
+      link.appendChild(img);
+    } else showTile();
+    return link;
+  }
+
   function renderItem(it, featured) {
     var time = el("time", { datetime: it.published, title: new Date(it.published).toLocaleString(), text: relativeTime(it.published) });
     var badge = el("button", { type: "button", className: "badge", title: "Show only " + it.source, text: it.source });
     badge.addEventListener("click", function () { state.source = it.source; update(); window.scrollTo({ top: 0 }); });
     var meta = el("div", { className: "item-meta" }, [
       featured ? el("span", { className: "featured-label", text: "Latest" }) : null,
-      badge, el("span", { className: "cat-label", text: it.category }), time]);
+      badge, el("span", { className: "visually-hidden", text: it.category }), time]);
     var link = el("a", { href: safeUrl(it.url), target: "_blank", rel: "noopener noreferrer", html: highlight(it.title) });
     var title = el("h2", { className: "item-title" }, [link]);
-    var children = [meta, title];
-    if (it.excerpt) children.push(el("p", { className: "excerpt", html: highlight(it.excerpt) }));
-    if (it.topics && it.topics.length) {
-      var tags = el("div", { className: "item-tags" });
-      it.topics.forEach(function (t) {
-        var b = el("button", { type: "button", className: "tag", title: "Show only " + t, text: "#" + t });
-        b.addEventListener("click", function () { state.topic = t; update(); window.scrollTo({ top: 0 }); });
-        tags.appendChild(b);
-      });
-      children.push(tags);
-    }
-    return el("li", { className: "item " + catClass(it.category) + (featured ? " featured" : "") }, [el("article", null, children)]);
+    var children = [title, meta];
+    if (featured && it.excerpt) children.push(el("p", { className: "excerpt", html: highlight(it.excerpt) }));
+    return el("li", { className: "item " + catClass(it.category) + (featured ? " featured" : "") }, [renderPicture(it, featured), el("article", null, children)]);
   }
 
   function renderMore() {
@@ -342,6 +351,7 @@
     showSkeleton();
     getJson("data/items.json").then(function (items) {
       allItems = Array.isArray(items) ? items : [];
+      imageUses = countBy(allItems, function (i) { return i.image; });
       $("feed").innerHTML = "";
       buildControls();
       update();

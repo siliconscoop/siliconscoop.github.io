@@ -126,7 +126,7 @@ It will ask you to pick a category (News, Research, Company Blog, India, Tools, 
 
 For a very busy feed, add `--max-per-run 15` so it can't flood the list.
 
-If the site has no feed, you'll see **"No RSS or Atom feed was found for this site"**. That site can't be added (we only use feeds, never scraping).
+If the site has no feed, you'll see **"No RSS or Atom feed was found for this site"**. That site can't be added (we only take headlines from feeds, never from web pages).
 
 **Or just ask Claude Code:** *"add this site: https://www.example.com"*. It will run the command, and can commit and push the change for you.
 
@@ -140,7 +140,7 @@ Pushing to `main` starts an update straight away.
 
 ### Pause or remove a source
 
-Open `sources.yaml`, find the source, and change `enabled: true` to `enabled: false` to pause it. To remove it, delete its whole block (the `- name:` line and the lines under it). Commit and push as above.
+Open `sources.yaml`, find the source, and change `enabled: true` to `enabled: false` to pause it. To remove it, delete its whole block (the `- name:` line and the lines under it); its headlines leave the site at the next update. A paused source keeps the headlines it already has. Commit and push as above.
 
 ### See which sources are broken
 
@@ -220,4 +220,6 @@ All links inside the site are relative, so nothing else needs changing.
 
 ## How it works (short version)
 
-Every hour GitHub Actions runs `fetcher/fetch_feeds.py`. It reads each enabled feed in parallel (15-second timeout, one retry, an honest User-Agent, and polite `ETag`/`Last-Modified` caching). It keeps only the headline, link, source, date and a plain-text excerpt of up to 200 characters, removes tracking parameters and duplicates, merges with existing history, drops anything older than `retention_days`, and writes `site/data/items.json`, `site/data/status.json`, `site/feed.xml`, the HTML pages, `sitemap.xml` and `robots.txt`. If anything changed, the job commits it and publishes the `site/` folder to GitHub Pages. The page itself is plain HTML, CSS and JavaScript reading one JSON file, with no server and no tracking.
+Every hour GitHub Actions runs `fetcher/fetch_feeds.py`. It reads each enabled feed in parallel (15-second timeout, one retry, an honest User-Agent, and polite `ETag`/`Last-Modified` caching). It keeps only the headline, link, source, date and a plain-text excerpt of up to 200 characters, finds a picture for each story, removes tracking parameters and duplicates, merges with existing history, drops anything older than `retention_days`, and writes `site/data/items.json`, `site/data/status.json`, `site/feed.xml`, the HTML pages, `sitemap.xml` and `robots.txt`. If anything changed, the job commits it and publishes the `site/` folder to GitHub Pages. **Pictures:** the picture in the feed is used when there is one. Otherwise the fetcher reads the top of the article page once for its share picture (the one chat apps show for a link), if the site's `robots.txt` allows it. Only the picture's address is saved; visitors' browsers load it from the publisher. Stories with no picture, or only a site logo shared by several stories, show a coloured tile. To stop page checks for one source, add `preview_images: false` to it in `sources.yaml`.
+
+The page itself is plain HTML, CSS and JavaScript reading one JSON file, with no server and no tracking.

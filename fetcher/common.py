@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.robotparser import RobotFileParser
 
 import feedparser
 import requests
@@ -248,6 +249,136 @@ def fetch_feed(url: str, user_agent: str, etag: str | None = None,
             "last_modified": None, "error": last_error, "seconds": time.monotonic() - start}
 
 
+# ---------------------------------------------------------------- pictures
+# We store only the picture's address. The visitor's browser loads it from the publisher.
+
+GOOD_WIDTH = 600              # wide enough for a card; avoids picking huge originals
+PAGE_HEAD_LIMIT = 600_000     # bytes: never read more of an article page than this
+_NOT_A_PICTURE = re.compile(
+    r"gravatar\.com|feedburner|s\.w\.org/|/emoji/|1x1|spacer|/pixel|doubleclick|stats\.wordpress|\.svg(\?|$)", re.I)
+
+
+def clean_image_url(url: str | None, base: str = "") -> str:
+    """An https picture address, or "" if it isn't usable."""
+    url = html.unescape((url or "").strip())
+    if not url:
+        return ""
+    url = urljoin(base, url)
+    if url.startswith("http://"):          # browsers block http pictures on an https page
+        url = "https://" + url[7:]
+    if not url.startswith("https://") or re.search(r"\s", url) or _NOT_A_PICTURE.search(url):
+        return ""
+    return url
+
+
+def _int(value) -> int:
+    m = re.match(r"\d+", str(value or ""))
+    return int(m.group()) if m else 0
+
+
+class _ImageFinder(HTMLParser):
+    """Collects <img> addresses and the share-picture <meta> tags."""
+    META = ("og:image:secure_url", "og:image", "og:image:url", "twitter:image", "twitter:image:src")
+
+    def __init__(self):
+        super().__init__()
+        self.images: list[str] = []
+        self.meta: dict[str, str] = {}
+
+    def handle_starttag(self, tag, attrs):
+        a = {k.lower(): (v or "") for k, v in attrs}
+        if tag == "img" and a.get("src"):
+            small = any(0 < _int(a.get(k)) < 100 for k in ("width", "height"))
+            if not small:
+                self.images.append(a["src"])
+        elif tag == "meta":
+            key = (a.get("property") or a.get("name") or "").lower()
+            if key in self.META and a.get("content"):
+                self.meta.setdefault(key, a["content"])
+
+
+def _find_images(text: str) -> _ImageFinder:
+    finder = _ImageFinder()
+    try:
+        finder.feed(text)
+    except Exception:  # noqa: BLE001 - broken HTML: use whatever was found so far
+        pass
+    return finder
+
+
+def entry_image(entry, base: str = "") -> str:
+    """The picture a feed supplies for an entry, or ""."""
+    media = []
+    for m in entry.get("media_content") or []:
+        kind = f"{m.get('medium', '')} {m.get('type', '')}".lower()
+        url = "" if "video" in kind or "audio" in kind else clean_image_url(m.get("url"), base)
+        if url:
+            media.append((_int(m.get("width")), url))
+    if media:
+        enough = [m for m in media if m[0] >= GOOD_WIDTH]
+        return (min(enough, key=lambda m: m[0]) if enough else max(media, key=lambda m: m[0]))[1]
+    for link in entry.get("links") or []:
+        if link.get("rel") == "enclosure" and str(link.get("type", "")).startswith("image"):
+            url = clean_image_url(link.get("href"), base)
+            if url:
+                return url
+    for m in entry.get("media_thumbnail") or []:
+        url = clean_image_url(m.get("url"), base)
+        if url:
+            return url
+    markup = (entry.get("summary") or "") + "".join(x.get("value", "") for x in entry.get("content") or [])
+    for src in _find_images(markup).images:
+        url = clean_image_url(src, base)
+        if url:
+            return url
+    return ""
+
+
+def find_share_image(page_html: str, base: str) -> str:
+    """The share picture a page declares (the one shown when a link is pasted in a chat app)."""
+    meta = _find_images(page_html).meta
+    for key in _ImageFinder.META:
+        url = clean_image_url(meta.get(key), base)
+        if url:
+            return url
+    return ""
+
+
+def load_robots(root: str, user_agent: str) -> RobotFileParser | None:
+    """A site's robots.txt rules, or None if they couldn't be read (then we stay away)."""
+    rules = RobotFileParser()
+    try:
+        r = http_get(root + "/robots.txt", user_agent, timeout=10)
+    except requests.RequestException:
+        return None
+    if r.status_code >= 500:
+        return None
+    rules.parse(r.text.splitlines() if r.status_code < 400 else [])
+    return rules
+
+
+def fetch_share_image(url: str, user_agent: str) -> str | None:
+    """Read the top of an article page and return its share picture.
+
+    "" means the page has none (or refuses us); None means a temporary problem.
+    """
+    try:
+        with requests.get(url, headers={"User-Agent": user_agent, "Accept": "text/html"},
+                          timeout=10, stream=True) as r:
+            if r.status_code == 429 or r.status_code >= 500:
+                return None
+            if r.status_code >= 400 or "html" not in r.headers.get("Content-Type", "html"):
+                return ""
+            head = b""
+            for chunk in r.iter_content(16384):
+                head += chunk
+                if b"</head" in head or len(head) > PAGE_HEAD_LIMIT:
+                    break
+            return find_share_image(head.decode(r.encoding or "utf-8", "replace"), r.url)
+    except (requests.RequestException, LookupError):
+        return None
+
+
 # ---------------------------------------------------------------- items
 
 def tag_topics(text: str, topics: dict) -> list[str]:
@@ -274,7 +405,7 @@ def entry_to_item(entry, source: dict, now: datetime) -> dict | None:
     published = entry_datetime(entry) or now
     if published > now:  # never show items dated in the future
         published = now
-    return {
+    item = {
         "id": item_id(url),
         "title": title,
         "url": url,
@@ -283,6 +414,10 @@ def entry_to_item(entry, source: dict, now: datetime) -> dict | None:
         "published": iso(published),
         "excerpt": clean_excerpt(raw),
     }
+    image = entry_image(entry, url)
+    if image:
+        item["image"] = image
+    return item
 
 
 def _similar(a: str, b: str) -> bool:
