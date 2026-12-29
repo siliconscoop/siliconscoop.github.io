@@ -6,7 +6,79 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:13:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:30:00 GMT</lastBuildDate>
+    <item>
+      <title>AIM&#x27;s 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago</title>
+      <link>https://analyticsindiamag.com/ai-highlights/aim-roundtable-city-map-2026</link>
+      <guid isPermaLink="false">ddfbc3479d28</guid>
+      <pubDate>Tue, 29 Dec 2026 09:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Where AIM held its 12 closed-door roundtables in 2026, when they ran and who was in the room, by city, month and seniority, with no names attached. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Trump’s Memo Could Spark a Fire Sale of India’s Stalled GCCs</title>
+      <link>https://analyticsindiamag.com/gcc/trumps-memo-could-spark-a-fire-sale-of-indias-stalled-gccs</link>
+      <guid isPermaLink="false">81f347f6b90f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:32 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Mega GCCs are too expensive for US reshoring. After a year of quiet captive exits, Washington’s 90-day review puts India’s 500 stalled centres under sharper (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>AI Infrastructure Boom Pushes US Trade Deficit to All-Time High</title>
+      <link>https://analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high</link>
+      <guid isPermaLink="false">b9ec8d0bb422</guid>
+      <pubDate>Tue, 29 Dec 2026 09:07:32 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The US goods trade deficit widened 8.7% to a record $162.7 billion in November, data from the Census Bureau showed on Monday. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper</title>
+      <link>https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/</link>
+      <guid isPermaLink="false">1112995acd32</guid>
+      <pubDate>Tue, 29 Dec 2026 08:58:04 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>The MeitY&#x27;s consultation paper for AI framework has proposed 15 foundational principles to guide future AI legislation and covers evidence-based, adaptive governance, regulatory coordination along… (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Tripura Partners With Google and IIT Madras to Bring AI Into Schools</title>
+      <link>https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools</link>
+      <guid isPermaLink="false">dce912e1650e</guid>
+      <pubDate>Tue, 29 Dec 2026 08:48:10 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Tripura is bringing AI into government schools through partnerships with Google and IIT Madras, combining teacher training with technology-enabled supplementary (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Why Cypher 2027 Will Take Place Across Three Days</title>
+      <link>https://analyticsindiamag.com/ai-highlights/why-cypher-2027-is-three-days</link>
+      <guid isPermaLink="false">607e7fba7868</guid>
+      <pubDate>Tue, 29 Dec 2026 07:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Cypher 2027 runs September 15 to 17 in Bengaluru. Eight tracks, two award nights and a chess final, and why the 2026 schedule needed all three days. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>India views gen AI companies as service providers, not intermediaries, says Ashwini Vaishnaw</title>
+      <link>https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/</link>
+      <guid isPermaLink="false">ac6a22da4b67</guid>
+      <pubDate>Tue, 29 Dec 2026 07:25:02 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>Vaishnaw also stated elsewhere that platforms using algorithms to modify, prioritise, or determine user content would lose safe harbour protection. (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks</title>
+      <link>https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks</link>
+      <guid isPermaLink="false">4468075647a8</guid>
+      <pubDate>Tue, 29 Dec 2026 07:24:01 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Sworn statements from seven current and former researchers allege that the companies eased safeguards and rushed safety reviews ahead of the release of models. (via Analytics India Magazine)</description>
+    </item>
     <item>
       <title>Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months</title>
       <link>https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance</link>
@@ -384,78 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
       <category>News</category>
       <description>Whatever it is we&#x27;re trying to achieve with AI, it feels like we&#x27;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>AI is listening in on your conversations in stores and restaurants. Here’s why</title>
-      <link>https://www.livemint.com/ai/ai-is-listening-in-on-your-conversations-11798453197100.html</link>
-      <guid isPermaLink="false">c958fccf6e4c</guid>
-      <pubDate>Mon, 28 Dec 2026 11:41:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>From restaurant chains to fashion stores, retailers are exploring ways to turn customer conversations into business intelligence. While the move is aimed at improving customer experience it raises… (via Mint AI)</description>
-    </item>
-    <item>
-      <title>AI takeover in 2027? Geoffrey Hinton warns of ‘very bleak future’ if risks go unchecked</title>
-      <link>https://indianexpress.com/article/technology/artificial-intelligence/ai-takeover-2027-geoffrey-hinton-bleak-future-11024243/</link>
-      <guid isPermaLink="false">36d97b544622</guid>
-      <pubDate>Mon, 28 Dec 2026 11:36:10 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Indian Express AI</source>
-      <category>India</category>
-      <description> (via Indian Express AI)</description>
-    </item>
-    <item>
-      <title>UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise</title>
-      <link>https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup/</link>
-      <guid isPermaLink="false">56fbdaefe8b7</guid>
-      <pubDate>Mon, 28 Dec 2026 11:33:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>AI tools are slowing down 30% of tech teams — here’s what McKinsey says companies are getting wrong</title>
-      <link>https://www.livemint.com/ai/artificial-intelligence/ai-tools-are-slowing-down-30-of-tech-teams-here-s-what-mckinsey-says-companies-are-getting-wrong-11798454608260.html</link>
-      <guid isPermaLink="false">84f929e3292c</guid>
-      <pubDate>Mon, 28 Dec 2026 11:25:26 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>According to McKinsey estimates, around 80% of software engineers saw an average AI productivity boost of roughly 3%. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave</title>
-      <link>https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026</link>
-      <guid isPermaLink="false">00e6501fbe56</guid>
-      <pubDate>Mon, 28 Dec 2026 11:05:18 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>In 2026, mass layoffs swept across Big Tech and India&#x27;s startup ecosystem as companies restructured, cut costs, and embraced AI. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Math Drama Is Officially the Sexiest Drama</title>
-      <link>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</link>
-      <guid isPermaLink="false">22198bcf54b2</guid>
-      <pubDate>Mon, 28 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>In 2026, AI came for the mathematicians, raising the question: Is anyone safe? (via Wired AI)</description>
-    </item>
-    <item>
-      <title>Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka</title>
-      <link>https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka</link>
-      <guid isPermaLink="false">096089ac533f</guid>
-      <pubDate>Mon, 28 Dec 2026 10:49:17 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>India has notified a new semiconductor manufacturing zone in Doddaballapura, Bengaluru Rural, for Lam Research&#x27;s subsidiary, Silfex India. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Anthropic Engineer Admits Company Put Claude&#x27;s PC Detective to Work</title>
-      <link>https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work</link>
-      <guid isPermaLink="false">d7e6e9af19de</guid>
-      <pubDate>Mon, 28 Dec 2026 10:47:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude&#x27;s desktop (via Analytics India Magazine)</description>
     </item>
   </channel>
 </rss>
