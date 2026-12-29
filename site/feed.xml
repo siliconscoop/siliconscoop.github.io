@@ -6,7 +6,367 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:50:11 GMT</lastBuildDate>
+    <item>
+      <title>Google says hackers stole code linked to Gemini AI models over Christmas</title>
+      <link>https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas</link>
+      <guid isPermaLink="false">b127ef23cf0d</guid>
+      <pubDate>Tue, 29 Dec 2026 17:50:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Beyond the UK, 1975 was also a landmark year | Brief letters</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year</link>
+      <guid isPermaLink="false">49a087cec4ae</guid>
+      <pubDate>Tue, 29 Dec 2026 17:23:37 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Making history | Manual labour | On occasion | With relish | Annual downers Helen McCarthy is right to highlight 1975 as a watershed year (The best year, 23 December), but wrong to focus so narrowly… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>New AI tool spots heart inflammation years before it can cause heart attack</title>
+      <link>https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack</link>
+      <guid isPermaLink="false">86bdc7fc2dbb</guid>
+      <pubDate>Tue, 29 Dec 2026 17:00:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Reuse Layer: What compounds when AI engineers leave the room</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</link>
+      <guid isPermaLink="false">e5261753d800</guid>
+      <pubDate>Tue, 29 Dec 2026 16:52:04 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">a81372bf7412</guid>
+      <pubDate>Tue, 29 Dec 2026 16:50:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Big tech backlash, and even more datacenters: predictions for 2027</title>
+      <link>https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027</link>
+      <guid isPermaLink="false">b7269b092a55</guid>
+      <pubDate>Tue, 29 Dec 2026 16:29:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how technology shapes our… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
+      <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
+      <guid isPermaLink="false">3a38e34afeee</guid>
+      <pubDate>Tue, 29 Dec 2026 16:05:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&#x27;s largest investments. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>AI will get cheaper to use, and pricier to build, in 2027</title>
+      <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
+      <guid isPermaLink="false">f138d1215c37</guid>
+      <pubDate>Tue, 29 Dec 2026 15:45:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors… (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>MeitY’s online safety paper proposes a new law but doesn’t speak of the IT Rules</title>
+      <link>https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law/</link>
+      <guid isPermaLink="false">e4d633b7f878</guid>
+      <pubDate>Tue, 29 Dec 2026 15:03:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>Speaking for the need for a &quot;principles-based law&quot;, MeitY&#x27;s online safety paper said the govt &quot;should have the mandate to disable access to any information, account, service or platform&quot; and can… (via MediaNama)</description>
+    </item>
+    <item>
+      <title>60 of our biggest announcements in 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+      <guid isPermaLink="false">ccba761a2ad2</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
+      <category>Company Blog</category>
+      <description>Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals (via Google AI Blog)</description>
+    </item>
+    <item>
+      <title>The latest AI news we announced in December 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+      <guid isPermaLink="false">2e0a7eb13acb</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
+      <category>Company Blog</category>
+      <description>TK (via Google AI Blog)</description>
+    </item>
+    <item>
+      <title>Black Box: The Chatbots | 14 Days | Episode 2</title>
+      <link>https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2</link>
+      <guid isPermaLink="false">9afcd8e81638</guid>
+      <pubDate>Tue, 29 Dec 2026 14:00:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, believes changed… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The Top 5 AI Stories of 2026</title>
+      <link>https://spectrum.ieee.org/top-ai-news-2026</link>
+      <guid isPermaLink="false">7bee15017674</guid>
+      <pubDate>Tue, 29 Dec 2026 14:00:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">IEEE Spectrum AI</source>
+      <category>News</category>
+      <description>The year’s most popular AI stories in Spectrum centered around two themes: How AI is changing the work of technical professionals, and just how scared of AI we should be. On the first count, readers… (via IEEE Spectrum AI)</description>
+    </item>
+    <item>
+      <title>PlayStation has been training AI on your personal data for months</title>
+      <link>https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training</link>
+      <guid isPermaLink="false">e5828b63f232</guid>
+      <pubDate>Tue, 29 Dec 2026 13:57:14 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder</title>
+      <link>https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder</link>
+      <guid isPermaLink="false">e8e8564463dd</guid>
+      <pubDate>Tue, 29 Dec 2026 13:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The demand for forward deployed engineers is rising, but their availability is limited and costly for Indian IT firms and startups. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Misinformation quickly circulates online in hours after US attack on Cuba</title>
+      <link>https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba</link>
+      <guid isPermaLink="false">7027a48e7e07</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:54 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Claude’s office suite is a logical step toward workplace slopification</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop</link>
+      <guid isPermaLink="false">85e86bcddccc</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Claude&#x27;s version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>A guide to Congress’ big plans for Big Tech</title>
+      <link>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</link>
+      <guid isPermaLink="false">6968bae6e66f</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they&#x27;ll get a chance to put those plans into action. The election was dominated by… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Age verification, parental controls safety audits: MeitY’s plan for online child protection</title>
+      <link>https://www.medianama.com/2026/12/223-age-verification-parental-controls-safety-audits-meity/</link>
+      <guid isPermaLink="false">32b8fafd5b13</guid>
+      <pubDate>Tue, 29 Dec 2026 12:54:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>&quot;The services, content, features, algorithms, recommendation systems, and everything else that affects the well-being and safety of children&quot; should be designed under the basic premise of keeping… (via MediaNama)</description>
+    </item>
+    <item>
+      <title>MeitY proposes fair listing, transparent billing rules for app stores, but leaves competition questions open</title>
+      <link>https://www.medianama.com/2026/12/223-meity-fair-listing-transparent-billing-app-stores/</link>
+      <guid isPermaLink="false">825fda4e7fed</guid>
+      <pubDate>Tue, 29 Dec 2026 12:30:53 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>MeitY wants app stores to disclose fees and follow fair listing policies. What constitutes fair treatment? How can developers challenge decisions to remove their apps? (via MediaNama)</description>
+    </item>
+    <item>
+      <title>India’s Data Centre Capacity to Double by 2029, Drawing ₹1.7 Lakh Cr: ICRA</title>
+      <link>https://analyticsindiamag.com/ai-news/indias-data-centre-industry-eyes-17-lakh-crore-investment-as-capacity-doubles-by-2029</link>
+      <guid isPermaLink="false">6f70302783e0</guid>
+      <pubDate>Tue, 29 Dec 2026 12:29:38 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The latest estimate adds to a growing list of projections on India&#x27;s data centre buildout, with several industry reports expecting capacity to reach 5–8 GW by (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Cyber Losses at Indian Banks, NBFCs Surge 5.5x to ₹419 Cr in 2026</title>
+      <link>https://analyticsindiamag.com/ai-news/cyberattacks-on-rbi-regulated-entities-more-than-double-in-2026-losses-surge-to-rs-419-crore</link>
+      <guid isPermaLink="false">c24b619ec1b4</guid>
+      <pubDate>Tue, 29 Dec 2026 12:19:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>RBI-regulated entities reported 384 cybersecurity incidents in 2026, more than twice the previous year&#x27;s record, the Rajya Sabha reply showed. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>How India’s proposed online safety rules could change the way messaging apps work</title>
+      <link>https://www.medianama.com/2026/12/223-meity-online-safety-paper-messaging-apps-interoperability-proposal/</link>
+      <guid isPermaLink="false">0b20359cb58e</guid>
+      <pubDate>Tue, 29 Dec 2026 11:59:45 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>MeitY proposes messaging app interoperability, tamper-resistant origin records and editing deadlines, but key privacy questions remain unanswered. (via MediaNama)</description>
+    </item>
+    <item>
+      <title>China&#x27;s Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI</title>
+      <link>https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu</link>
+      <guid isPermaLink="false">9583a6181378</guid>
+      <pubDate>Tue, 29 Dec 2026 11:43:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The GPU targets gaming, professional graphics, and local AI workloads, as the Chinese chipmaker expands its consumer graphics portfolio. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Hyderabad Startup Ojanvu Launches 336-Qubit Quantum Computer That Runs at Room Temperature</title>
+      <link>https://analyticsindiamag.com/ai-news/hyderabads-ojanvu-quantum-labs-puts-336-qubit-quantum-computer-on-public-cloud</link>
+      <guid isPermaLink="false">6c733065ab99</guid>
+      <pubDate>Tue, 29 Dec 2026 11:36:47 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The Hyderabad-based quantum computing company is opening access to its 336-qubit photonic hybrid system, which runs without specialised cooling infrastructure. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>AI cracked a 167-year-old problem. Now mathematicians have a bigger one</title>
+      <link>https://economictimes.indiatimes.com/ai/ai-insights/ai-cracked-a-167-year-old-problem-now-mathematicians-have-a-bigger-one/articleshow/137138695.cms</link>
+      <guid isPermaLink="false">4c2d2cc66cb0</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:42 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Economic Times AI</source>
+      <category>India</category>
+      <description>In 2026, AI systems claimed proof of problems that had defeated mathematicians for more than a century. Two of India’s leading mathematicians tell The Economic Times Digital what the field has… (via Economic Times AI)</description>
+    </item>
+    <item>
+      <title>India’s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital</title>
+      <link>https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india</link>
+      <guid isPermaLink="false">65c9c12a04d6</guid>
+      <pubDate>Tue, 29 Dec 2026 11:28:49 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The Bengaluru-based startup built its own autonomous driving models and tested them on Indian roads, but struggled to bridge the gap between technology and (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players</title>
+      <link>https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players</link>
+      <guid isPermaLink="false">798d6552f918</guid>
+      <pubDate>Tue, 29 Dec 2026 11:17:33 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>From building frontier models and autonomous agents to expanding robotics and AI infrastructure, these leaders influenced the direction of artificial (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="false">81619deef758</guid>
+      <pubDate>Tue, 29 Dec 2026 11:11:29 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users&#x27; devices, following backlash that described the inspection feature… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter</title>
+      <link>https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast</link>
+      <guid isPermaLink="false">394ebc2e3cc7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:50 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>In 2026, ‘probability’ was everywhere. We didn’t need to watch the Golden Globes to see the winners, because we could just tune into a prediction market’s real-time betting. We could skip World Cup… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Get Ready for AI in Your Brain</title>
+      <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</link>
+      <guid isPermaLink="false">a806e3ff65be</guid>
+      <pubDate>Tue, 29 Dec 2026 11:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>Will SIM binding disrupt WhatsApp access? Raghav Chadha seeks clarity in Parliament</title>
+      <link>https://www.medianama.com/2026/12/223-raghav-chadha-sim-binding-whatsapp-users/</link>
+      <guid isPermaLink="false">01681172ec6d</guid>
+      <pubDate>Tue, 29 Dec 2026 10:58:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>Chadha raised four practical concerns about the mandate, ranging from WhatsApp access on dual-SIM phones to disruptions for small businesses. (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts</title>
+      <link>https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts</link>
+      <guid isPermaLink="false">55becc1b74bb</guid>
+      <pubDate>Tue, 29 Dec 2026 10:28:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Coforge&#x27;s new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Bosch MPS Bets Mobility&#x27;s Data Economy Will Run on Driver Consent</title>
+      <link>https://analyticsindiamag.com/ai-highlights/bosch-mps-bets-mobilitys-data-economy-will-run-on-driver-consent</link>
+      <guid isPermaLink="false">31e3d6b8956a</guid>
+      <pubDate>Tue, 29 Dec 2026 10:22:06 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>As DPDP rules take hold, Bosch MPS says its partner-led mobility ecosystem rests on consent, with drivers in charge of their data. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Indian Express hit by data breach, phone numbers and email IDs of users exposed</title>
+      <link>https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/</link>
+      <guid isPermaLink="false">ec2fa1bf35cf</guid>
+      <pubDate>Tue, 29 Dec 2026 10:15:21 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>Nearly a month after an API breach, The Indian Express warned readers that hackers may have accessed their email addresses and phone numbers. Why did it take long to notify them? (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO</title>
+      <link>https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny</link>
+      <guid isPermaLink="false">facf43850538</guid>
+      <pubDate>Tue, 29 Dec 2026 10:10:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>An investor lawsuit alleges that Cerebras overstated the useful life of its wafer-scale processors, potentially inflating reported margins and misleading (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed</title>
+      <link>https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed</link>
+      <guid isPermaLink="false">b55b2f086d35</guid>
+      <pubDate>Tue, 29 Dec 2026 10:09:46 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The Worst Hacks of 2026</title>
+      <link>https://www.wired.com/story/the-worst-hacks-of-2026/</link>
+      <guid isPermaLink="false">b199310fb8d2</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
+      <category>News</category>
+      <description>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year. (via Wired AI)</description>
+    </item>
+    <item>
+      <title>AI’s year of math breakthroughs</title>
+      <link>https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs</link>
+      <guid isPermaLink="false">121c7e483ec8</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
+      <category>Newsletter</category>
+      <description>PLUS: Explain a confusing business metric with AI (via The Rundown AI)</description>
+    </item>
+    <item>
+      <title>Verify users, act on misleading names: What MeitY’s online safety paper proposes against digital arrest scams</title>
+      <link>https://www.medianama.com/2026/12/223-meitys-online-safety-paper-digital-arrest-scams/</link>
+      <guid isPermaLink="false">ec8d16ee7432</guid>
+      <pubDate>Tue, 29 Dec 2026 09:42:14 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>Should messaging and internet calling apps verify your identity before use? MeitY’s online safety paper proposes making providers responsible for verification to reduce digital arrest scams. (via MediaNama)</description>
+    </item>
     <item>
       <title>AIM&#x27;s 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago</title>
       <link>https://analyticsindiamag.com/ai-highlights/aim-roundtable-city-map-2026</link>
@@ -96,366 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>Bandhan Bank reported a cybersecurity concern a day after Axis Bank&#x27;s disclosure. The private lender said its digital banking and payment services are (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
-      <link>https://latent.space/p/ainews-declaude/</link>
-      <guid isPermaLink="false">c4cc3c2228b6</guid>
-      <pubDate>Tue, 29 Dec 2026 06:27:20 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic. (via Latent Space)</description>
-    </item>
-    <item>
-      <title>Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study</title>
-      <link>https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt</link>
-      <guid isPermaLink="false">5b8f650e9022</guid>
-      <pubDate>Tue, 29 Dec 2026 06:23:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>A study of 294 occupations found that younger workers were losing ground in AI-exposed jobs even before ChatGPT&#x27;s launch, raising concerns about entry-level (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Bubble or breakthrough? Seven signposts for AI in 2027</title>
-      <link>https://economictimes.indiatimes.com/ai/ai-insights/bubble-or-breakthrough-seven-signposts-for-ai-in-2027/freeform/137129258/</link>
-      <guid isPermaLink="false">0017af78f1d9</guid>
-      <pubDate>Tue, 29 Dec 2026 06:16:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Economic Times AI</source>
-      <category>India</category>
-      <description> (via Economic Times AI)</description>
-    </item>
-    <item>
-      <title>RBI cancels licences of eight NBFCs as digital lending complaints surge</title>
-      <link>https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/</link>
-      <guid isPermaLink="false">dcd54694f288</guid>
-      <pubDate>Tue, 29 Dec 2026 06:05:24 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>The RBI cancelled eight NBFC licences for digital lending violations. Which lenders and loan apps were involved? The government’s response leaves these questions unanswered as complaints grow. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Fed rate hike, Amazon layoffs, OpenAI IPO and Trump impeachment: 18 things Claude AI predicts for 2027</title>
-      <link>https://www.livemint.com/ai/fed-rate-hike-amazon-layoffs-openai-ipo-and-trump-impeachment-18-things-claude-ai-predicts-for-2027-11798521188552.html</link>
-      <guid isPermaLink="false">6c68ca3b3488</guid>
-      <pubDate>Tue, 29 Dec 2026 06:02:58 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Anthropic&#x27;s Claude Opus 5.6 has forecast 18 possible global developments for 2027, including a Fed rate hike, Amazon layoffs, an OpenAI IPO and a possible Tesla-SpaceX merger. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>China&#x27;s Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn</title>
-      <link>https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids</link>
-      <guid isPermaLink="false">b9c7b1f870f4</guid>
-      <pubDate>Tue, 29 Dec 2026 05:58:02 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The Shanghai-based embodied AI company is developing a shared intelligence system for robots that covers spatial perception, environmental interaction, and (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>No single detection method works in every context: MeitY weighs options for deepfake regulation</title>
-      <link>https://www.medianama.com/2026/12/223-detection-meity-options-deepfake-regulation/</link>
-      <guid isPermaLink="false">4468c8f5a648</guid>
-      <pubDate>Tue, 29 Dec 2026 05:42:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>While India already mandates labels on AI-generated content, MeitY’s consultation paper leaves open questions about their effectiveness, accountability and the need for additional safeguards. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports</title>
-      <link>https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports</link>
-      <guid isPermaLink="false">24b373a274f5</guid>
-      <pubDate>Tue, 29 Dec 2026 05:13:25 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Reports point to higher wafer prices in 2027 as AI chip demand strains TSMC’s production capacity and limits room for additional orders. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>UK watchdog warns consumers against sharing bank passwords with AI agents: What are risks?</title>
-      <link>https://www.livemint.com/ai/uk-watchdog-warns-consumers-against-sharing-bank-passwords-with-ai-agents-what-are-risks-11798517229113.html</link>
-      <guid isPermaLink="false">890898167024</guid>
-      <pubDate>Tue, 29 Dec 2026 04:24:44 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Britain&#x27;s Financial Conduct Authority (FCA) has warned consumers against sharing banking passwords and login details with AI agents, citing risks of unauthorised access and financial transactions. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>Black Box: The Chatbots | 14 days | Ep 2 – podcast</title>
-      <link>https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast</link>
-      <guid isPermaLink="false">978dcf174f4f</guid>
-      <pubDate>Tue, 29 Dec 2026 03:00:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>AI’s gift to workers in 2027 could be more security holes to patch</title>
-      <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
-      <guid isPermaLink="false">2e76108b0fe5</guid>
-      <pubDate>Mon, 28 Dec 2026 22:30:28 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
-      <category>News</category>
-      <description>AI hasn&#x27;t brought a job apocalypse yet, but it&#x27;s squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats. (via TechCrunch AI)</description>
-    </item>
-    <item>
-      <title>Can a word-guessing game keep AI under control?</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <guid isPermaLink="false">5de115168928</guid>
-      <pubDate>Mon, 28 Dec 2026 21:27:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
-      <category>News</category>
-      <description>Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it&#x27;s not as simple as it sounds. (via TechCrunch AI)</description>
-    </item>
-    <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <guid isPermaLink="false">f9ca08b9e8bf</guid>
-      <pubDate>Mon, 28 Dec 2026 20:33:01 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
-      <category>News</category>
-      <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027. (via TechCrunch AI)</description>
-    </item>
-    <item>
-      <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">6d0b59f7f50b</guid>
-      <pubDate>Mon, 28 Dec 2026 18:05:17 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
-      <guid isPermaLink="false">a072aef70fe5</guid>
-      <pubDate>Mon, 28 Dec 2026 17:08:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI&#x27;s Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/</link>
-      <guid isPermaLink="false">2a5aa1386409</guid>
-      <pubDate>Mon, 28 Dec 2026 16:30:45 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>6 ways to stick to your 2027 resolutions with Search</title>
-      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-      <guid isPermaLink="false">737a32367cac</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Google AI Blog</source>
-      <category>Company Blog</category>
-      <description>Animation with varying color backgrounds and &quot;2027&quot;. Instead of the 0 there are different products, one at a time, and a Google search bar over each product (via Google AI Blog)</description>
-    </item>
-    <item>
-      <title>Trump refuses to sign tougher AI export control bill — but will let it become law</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</link>
-      <guid isPermaLink="false">7d2a84aa402d</guid>
-      <pubDate>Mon, 28 Dec 2026 15:13:10 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>President Donald Trump says he won&#x27;t sign an export control bill limiting China&#x27;s access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Brain-Like Computing Is Coming to Consumers in 2027</title>
-      <link>https://spectrum.ieee.org/neuromorphic-gadgets</link>
-      <guid isPermaLink="false">6814cec7f4a6</guid>
-      <pubDate>Mon, 28 Dec 2026 15:00:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">IEEE Spectrum AI</source>
-      <category>News</category>
-      <description>Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche… (via IEEE Spectrum AI)</description>
-    </item>
-    <item>
-      <title>AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</title>
-      <link>https://latent.space/p/ai-media-2026/</link>
-      <guid isPermaLink="false">6959d5a446ba</guid>
-      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time. (via Latent Space)</description>
-    </item>
-    <item>
-      <title>Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling</title>
-      <link>https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china</link>
-      <guid isPermaLink="false">6d519753eec4</guid>
-      <pubDate>Mon, 28 Dec 2026 14:35:19 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Singapore has brought charges against Megaspeed, the tech firm under investigation in the US… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>From Agents to Factories: The Rise of Automated Software Factories and the Problem of Human Review</title>
-      <link>https://charonhub.deeplearning.ai/from-agents-to-factories-the-rise-of-automated-software-factories-and-the-problem-of-human-review/</link>
-      <guid isPermaLink="false">1eb406fa3e1c</guid>
-      <pubDate>Mon, 28 Dec 2026 14:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>In 2025, developers mostly handed coding tasks to agents and reviewed the code the agents generated. In 2026, teams of agents wrote most of the code while developers steered them. (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>AI Met the Physical World: 2026 in Robotics, Cars, and Factories Worldwide</title>
-      <link>https://charonhub.deeplearning.ai/ai-met-the-physical-world-2026-in-robotics-cars-and-factories-worldwide/</link>
-      <guid isPermaLink="false">1352acf9b2c2</guid>
-      <pubDate>Mon, 28 Dec 2026 14:25:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>In 2026, physical AI became software that developers can download or call through an API. Investors bought in, but profits were elusive. (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>Agents Made It Personal: From OpenClaw to Muse, Dots, and Duet</title>
-      <link>https://charonhub.deeplearning.ai/agents-made-it-personal-from-openclaw-to-muse-dots-and-duet/</link>
-      <guid isPermaLink="false">0c449a114c87</guid>
-      <pubDate>Mon, 28 Dec 2026 14:20:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>Agents dedicated to managing individual users’ work and lives made real inroads. These fast-evolving tools gave early adopters not just tasks to do and documents to sort, but things to buy and… (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>Mathematics’ AI Transformation: Navier-Stokes, Riemann Hypothesis, Cryptography and More</title>
-      <link>https://charonhub.deeplearning.ai/mathematics-ai-transformation-navier-stokes-riemann-hypothesis-cryptography-and-more/</link>
-      <guid isPermaLink="false">ab35c0d84b3a</guid>
-      <pubDate>Mon, 28 Dec 2026 14:15:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>Proofs created with AI disrupted the traditional process of mathematical discovery. The academic practices of number theory, cryptography, physics, and other fields rapidly changed. (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>Risk assessments for companies, human review for people: MeitY’s AI paper on obligations and rights</title>
-      <link>https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/</link>
-      <guid isPermaLink="false">0f74a9560d16</guid>
-      <pubDate>Mon, 28 Dec 2026 14:10:52 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>MeitY&#x27;s consultation paper on a regulatory framework for AI, proposes &quot;accessible grievance channels, meaningful review&quot; for people, and &quot;risk assessment, system inventories, procurement due… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Black Box: The Chatbots | Spirals | Episode 1</title>
-      <link>https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1</link>
-      <guid isPermaLink="false">fc3b1dcbb035</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026</link>
-      <guid isPermaLink="false">bdfbee268349</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Decision Models Take Off: Jev and its successors made so-called System One models popular in 2026</title>
-      <link>https://charonhub.deeplearning.ai/decision-models-take-off-jev-and-its-successors-made-so-called-system-one-models-popular-in-2026/</link>
-      <guid isPermaLink="false">1ccd7792fe7b</guid>
-      <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>This year, a new class of model arrived, giving developers near-frontier performance for decisions at a fraction of the cost and time of larger general-purpose LLMs. (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>A Look Back at 2026: A Year of Progress and Problems to Solve</title>
-      <link>https://charonhub.deeplearning.ai/a-look-back-at-2026/</link>
-      <guid isPermaLink="false">3344faf6ee13</guid>
-      <pubDate>Mon, 28 Dec 2026 13:55:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Batch (DeepLearning.AI)</source>
-      <category>Newsletter</category>
-      <description>There is a lot of AI doom in the news. But if you’ve been keeping up with The Batch, you’ll understand the full story and see all the beneficial progress our field is making. (via The Batch (DeepLearning.AI))</description>
-    </item>
-    <item>
-      <title>‘Gold, guns and land’: Why Bernie Sanders’ viral post on Sam Altman is fuelling fresh AI fears—and what’s actually true</title>
-      <link>https://www.livemint.com/ai/artificial-intelligence/gold-guns-and-land-why-bernie-sanders-viral-post-on-sam-altman-is-fuelling-fresh-ai-fears-and-what-s-actually-true-11798461554576.html</link>
-      <guid isPermaLink="false">977964c5661d</guid>
-      <pubDate>Mon, 28 Dec 2026 13:48:39 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Bernie Sanders’ post came after former OpenAI and Anthropic employee Jacob Coxon claimed buying gold, guns and land is “pretty common” among people who “work day to day” on AI. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile</title>
-      <link>https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready</link>
-      <guid isPermaLink="false">46dec0f7a31d</guid>
-      <pubDate>Mon, 28 Dec 2026 13:41:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>2026 was the year that AI changed security forever</title>
-      <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
-      <guid isPermaLink="false">0b197a857e2b</guid>
-      <pubDate>Mon, 28 Dec 2026 13:00:38 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
-      <category>News</category>
-      <description>The good, the bad, and the hype of AI&#x27;s role in today&#x27;s security regimens. (via Ars Technica AI)</description>
-    </item>
-    <item>
-      <title>I’m ready to hand my inbox over to AI</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents</link>
-      <guid isPermaLink="false">2708e4382788</guid>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I&#x27;m signed right back up… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Microsoft’s AI agents build Windows 11 Photos Gallery in 5 weeks: What changes for OneDrive users</title>
-      <link>https://www.livemint.com/ai/microsofts-ai-agents-build-windows-11-photos-gallery-in-5-weeks-what-changes-for-onedrive-users-11798460666956.html</link>
-      <guid isPermaLink="false">ecf6b6401886</guid>
-      <pubDate>Mon, 28 Dec 2026 12:37:08 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Microsoft says AI agents have helped rebuild Windows 11&#x27;s Photos Gallery, producing 1,021 code commits in five weeks. The company is now using human-led AI coding across OneDrive and SharePoint to… (via Mint AI)</description>
-    </item>
-    <item>
-      <title>AI cyberattacks pummel Indian banks; Axis Bank, Saraswat Co-operative report fresh incidents</title>
-      <link>https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/</link>
-      <guid isPermaLink="false">1a923573279d</guid>
-      <pubDate>Mon, 28 Dec 2026 12:30:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>While Axis Bank initiated precautionary remedial measures and disclosed that there was no impact on its operations or business continuity, Saraswat Co-operative Bank temporarily put its mobile and… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>The year AI broke our faith in the written world</title>
-      <link>https://www.theverge.com/tech/1062023/pangram-ai-writing-2026</link>
-      <guid isPermaLink="false">cff41fc835e2</guid>
-      <pubDate>Mon, 28 Dec 2026 12:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you&#x27;ve never heard of, and magazines you have. Publishers are pulling books… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>MeitY seeks views on mandatory pre-release safety and security evaluations for frontier AI models</title>
-      <link>https://www.medianama.com/2026/12/223-meity-frontier-ai-safety-security-evaluations/</link>
-      <guid isPermaLink="false">5bfbd45b194d</guid>
-      <pubDate>Mon, 28 Dec 2026 12:27:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>MeitY seeks views on whether frontier AI models should undergo mandatory safety evaluations before release or deployment in India. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Bakers bemoan impossible cake designs inspired by AI</title>
-      <link>https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai</link>
-      <guid isPermaLink="false">2eed2aa7105e</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:19 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>The AI race to where?</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win</link>
-      <guid isPermaLink="false">783659d3cc19</guid>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>Whatever it is we&#x27;re trying to achieve with AI, it feels like we&#x27;re not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending… (via The Verge AI)</description>
     </item>
   </channel>
 </rss>
