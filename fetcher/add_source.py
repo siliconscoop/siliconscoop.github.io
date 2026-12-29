@@ -182,7 +182,7 @@ def main(argv=None) -> int:
     print(f"\nAdded \"{name}\" ({category}) to sources.yaml.")
     if not args.name:
         print("(To use a different display name, edit the 'name:' line at the end of sources.yaml.)")
-    print("It will appear on the site after the next update (within the hour once online),")
+    print("It will appear on the site after the next update (usually within a few hours once online),")
     print("or run:  python fetcher/fetch_feeds.py")
     return 0
 

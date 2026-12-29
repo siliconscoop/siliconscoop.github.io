@@ -9,7 +9,7 @@
 site_name: "AI News Radar"
 
 # One short line shown under the site name.
-tagline: "The latest AI headlines from across the web, refreshed every hour."
+tagline: "The latest AI headlines from across the web, refreshed through the day."
 
 # The public address of the site (no trailing slash).
 # Used in our RSS feed, sitemap and link previews.

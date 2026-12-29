@@ -1,6 +1,6 @@
 # AI News Radar
 
-A free website that gathers the latest AI headlines from about 30 publishers' RSS feeds and shows them in one searchable list. Every headline links to the original article. A free GitHub job refreshes it every hour. You don't need to run a server.
+A free website that gathers the latest AI headlines from about 30 publishers' RSS feeds and shows them in one searchable list. Every headline links to the original article. A free GitHub job refreshes it through the day. You don't need to run a server.
 
 - **Live address (after setup):** https://siliconscoop.github.io/
 - **Cost:** nothing. It uses free GitHub Pages and free GitHub Actions on a public repository. No payment method is needed anywhere.
@@ -104,7 +104,7 @@ git push -u origin main
 6. In the left list click **Update news** → **Run workflow** (right side) → green **Run workflow** button.
 7. Wait about 1 to 2 minutes until the run shows a green tick. Then open **https://siliconscoop.github.io/** 🎉
 
-From now on it updates by itself every hour (at 17 minutes past, UTC). GitHub sometimes runs scheduled jobs 5 to 30 minutes late. That's normal.
+From now on it updates by itself. It is scheduled every hour (at 17 minutes past, UTC), but GitHub's free scheduler often skips runs, so expect an update every few hours. That's normal. For an immediate update, use **Run workflow** in the Actions tab.
 
 ---
 
