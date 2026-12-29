@@ -3,10 +3,28 @@
   <channel>
     <title>AI News Radar</title>
     <link>https://siliconscoop.github.io/</link>
-    <description>The latest AI headlines from across the web, refreshed every hour.</description>
+    <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:27:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:13:39 GMT</lastBuildDate>
+    <item>
+      <title>Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months</title>
+      <link>https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance</link>
+      <guid isPermaLink="false">a68a5a7aab9f</guid>
+      <pubDate>Tue, 29 Dec 2026 07:13:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>The Chinese AI chipmaker Enflame reported 2.16 billion yuan in sales to a Tencent affiliate over 11 months, representing 86.17% of its comparable sales. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Bandhan Bank Becomes Latest Lender to Flag Cyber Incident</title>
+      <link>https://analyticsindiamag.com/ai-news/bandhan-bank-flags-cybersecurity-incident-days-after-a-string-of-similar-alerts-across-sector</link>
+      <guid isPermaLink="false">0e1619f7f5cd</guid>
+      <pubDate>Tue, 29 Dec 2026 07:02:24 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>Bandhan Bank reported a cybersecurity concern a day after Axis Bank&#x27;s disclosure. The private lender said its digital banking and payment services are (via Analytics India Magazine)</description>
+    </item>
     <item>
       <title>[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</title>
       <link>https://latent.space/p/ainews-declaude/</link>
@@ -438,24 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude&#x27;s desktop (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>The Most Dangerous People on the Internet in 2026</title>
-      <link>https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/</link>
-      <guid isPermaLink="false">c90cce503813</guid>
-      <pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>AI’s wildest year, rewound</title>
-      <link>https://www.therundown.ai/articles/ai-s-wildest-year-rewound</link>
-      <guid isPermaLink="false">726ac356ca05</guid>
-      <pubDate>Mon, 28 Dec 2026 10:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
-      <category>Newsletter</category>
-      <description>PLUS: Find the reply you owe with Copilot in Outlook (via The Rundown AI)</description>
     </item>
   </channel>
 </rss>
