@@ -6,7 +6,70 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:50:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:53:28 GMT</lastBuildDate>
+    <item>
+      <title>Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur</title>
+      <link>https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments</link>
+      <guid isPermaLink="false">50c81639074a</guid>
+      <pubDate>Wed, 30 Dec 2026 19:53:28 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
+      <guid isPermaLink="false">6defddefffc3</guid>
+      <pubDate>Wed, 30 Dec 2026 19:26:23 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Dropbox transforms product launch process with AWS Quick</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</link>
+      <guid isPermaLink="false">2e195e492e88</guid>
+      <pubDate>Wed, 30 Dec 2026 16:32:47 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>From first sign-in to working app: AWS Quick User Group – Bengaluru</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/</link>
+      <guid isPermaLink="false">f60b52a875c6</guid>
+      <pubDate>Wed, 30 Dec 2026 16:30:52 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026</title>
+      <link>https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026</link>
+      <guid isPermaLink="false">012c79d96659</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:26 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Asked to forecast 2026, the British public were almost 100% correct. We demand better in 2027 | Zoe Williams</title>
+      <link>https://www.theguardian.com/commentisfree/2026/dec/30/british-public-predictions-2026-bleakly-predictable</link>
+      <guid isPermaLink="false">70f12daf27ed</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:25 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>People’s answers to 14 questions about everything from the NHS to foreign wars were pessimistic – and mostly spot-on. And tolerance of hard times is waning In December 2025, the pollsters More in… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>How to get the AI pop-ups in your Google Docs to go away</title>
+      <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
+      <guid isPermaLink="false">3754e8a054fe</guid>
+      <pubDate>Wed, 30 Dec 2026 15:27:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Here&#x27;s what you need to do to get those pesky &quot;write with Gemini&quot; pop-ups to go away. (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>Coforge combines NEXA and Nuuron to speed up AI-powered insurance product launches- Here’s how</title>
       <link>https://www.livemint.com/ai/coforge-combines-nexa-and-nuuron-to-speed-up-ai-powered-insurance-product-launches-here-s-how-11798639974069.html</link>
@@ -393,69 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>The company has begun deliveries to employees&#x27; friends and family in the US, with developers next in line as it prepares to expand production. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>After Cybersecurity Gaps, RBI Raises Concerns Over Agentic AI Liability in Finance</title>
-      <link>https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance</link>
-      <guid isPermaLink="false">739b3417b94f</guid>
-      <pubDate>Wed, 30 Dec 2026 07:34:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>In its Report on Trend and Progress of Banking in India 2025-26, the RBI raised questions about who owns the responsibility when an agent acts improperly. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world</title>
-      <link>https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world</link>
-      <guid isPermaLink="false">8a22ebd60e15</guid>
-      <pubDate>Wed, 30 Dec 2026 07:00:14 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>A stylish and thoughtful account of the most widely used information source in history, flaws and all You don’t know what you’ve got until everything around it has gone to hell. When Wikipedia was… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>India’s online safety paper wants feeds to be “transparent, fair and non-addictive”</title>
-      <link>https://www.medianama.com/2026/12/223-online-safety-paper-transparent-fair-non-addictive/</link>
-      <guid isPermaLink="false">2a4d53174950</guid>
-      <pubDate>Wed, 30 Dec 2026 06:45:55 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>MeitY wants online platforms to publish the source code behind their recommendations and let users opt out. Would making the code public reveal how platforms decide what users see? (via MediaNama)</description>
-    </item>
-    <item>
-      <title>AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027</title>
-      <link>https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war</link>
-      <guid isPermaLink="false">9b3a6176fea4</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:13 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>NPCI records 11.30B UPI transactions as Unclassified in October, 44.4% of total volume</title>
-      <link>https://www.medianama.com/2026/12/223-npci-upi-data-transactions-unclassified-october/</link>
-      <guid isPermaLink="false">1073cf7aef8e</guid>
-      <pubDate>Wed, 30 Dec 2026 05:45:48 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Maharashtra led classified states in transaction volume and value, while Uttar Pradesh overtook Karnataka by volume. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction</title>
-      <link>https://arxiv.org/abs/2612.45901</link>
-      <guid isPermaLink="false">ff6c71ca515c</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Motivation: Peptides hold broad promise in drug discovery and materials science, yet predicting their physicochemical properties across vast sequence libraries remains a grand challenge. Viewing all… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>BalLOT: Balanced $k$-means clustering with optimal transport</title>
-      <link>https://arxiv.org/abs/2512.05926</link>
-      <guid isPermaLink="false">ff4d371f1105</guid>
-      <pubDate>Wed, 30 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>We consider the fundamental problem of balanced $k$-means clustering. In particular, we introduce an optimal transport approach to alternating minimization called BalLOT, and we show that it… (via arXiv cs.LG)</description>
     </item>
   </channel>
 </rss>
