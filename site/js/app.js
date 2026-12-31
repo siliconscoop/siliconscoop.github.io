@@ -116,6 +116,42 @@
     }).catch(function () { return null; });
   }
 
+  // ------------------------------------------------------------ visitor count
+  // Abacus keeps one number for us: /hit adds one and returns it, /get only reads it.
+  var COUNTER = "https://abacus.jasoncameron.dev/";
+  var COUNTER_KEY = "/siliconscoop.github.io/visitors";
+  var LIVE_HOST = "siliconscoop.github.io";
+
+  function setupVisitors() {
+    var badge = $("visitors");
+    if (!badge) return;
+    var isNew = false;
+    try { isNew = location.hostname === LIVE_HOST && !localStorage.getItem("counted"); } catch (e) { /* private mode: just read */ }
+    fetch(COUNTER + (isNew ? "hit" : "get") + COUNTER_KEY, { referrerPolicy: "no-referrer" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (typeof d.value !== "number") return;
+      if (isNew) { try { localStorage.setItem("counted", "1"); } catch (e) { /* ignore */ } }
+      $("visitor-label").textContent = d.value === 1 ? "visitor" : "visitors";
+      badge.hidden = false;
+      countUp($("visitor-count"), d.value);
+    }).catch(function () { /* the badge simply stays hidden */ });
+  }
+
+  function countUp(node, total) {
+    var start = null;
+    node.textContent = total.toLocaleString();
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    function step(t) {
+      if (start === null) start = t;
+      var p = Math.min(1, (t - start) / 900);
+      node.textContent = Math.round(total * (1 - Math.pow(1 - p, 3))).toLocaleString();
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
   // ------------------------------------------------------------ news list
   var allItems = [];
   var filtered = [];
@@ -367,6 +403,7 @@
   // ------------------------------------------------------------ start
   setupTheme();
   loadStatus();
+  setupVisitors();
   setInterval(showUpdated, 30000);
   if ($("feed")) initFeed();
 })();
