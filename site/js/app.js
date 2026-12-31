@@ -142,6 +142,7 @@
   function countUp(node, total) {
     var start = null;
     node.textContent = total.toLocaleString();
+    if (total < 20 || document.hidden) return;  // nothing worth animating
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     function step(t) {
       if (start === null) start = t;
