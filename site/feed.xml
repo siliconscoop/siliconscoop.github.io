@@ -6,7 +6,34 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:30:00 GMT</lastBuildDate>
+    <item>
+      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <guid isPermaLink="false">5a6cc0f2e0bd</guid>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations. (via TechCrunch AI)</description>
+    </item>
+    <item>
+      <title>Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters</title>
+      <link>https://www.livemint.com/ai/who-is-mustafa-suleyman-what-the-microsoft-ai-chief-said-about-ai-outsmarting-humans-by-2027-and-why-it-matters-11798739613559.html</link>
+      <guid isPermaLink="false">bfa73fb6419f</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:40 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>Microsoft AI chief Mustafa Suleyman has warned that artificial intelligence could become more capable than humans by the end of 2027. He has also raised concerns about cyberattacks, job losses and… (via Mint AI)</description>
+    </item>
+    <item>
+      <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link>
+      <guid isPermaLink="false">4cb0c82c3a7a</guid>
+      <pubDate>Thu, 31 Dec 2026 17:56:15 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space… (via AWS Machine Learning Blog)</description>
+    </item>
     <item>
       <title>AI-powered approach could unlock more powerful magnets for fusion energy</title>
       <link>https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</link>
@@ -429,33 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
       <category>Research</category>
       <description>Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Physics-guided agentic co-design of materials and structures for microwave absorption</title>
-      <link>https://arxiv.org/abs/2610.01119</link>
-      <guid isPermaLink="false">fb0dc3ae7d23</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Designing broadband, wide-angle microwave absorbers requires joint optimization of tightly coupled material dispersion and structural geometry, a process normally constrained by expert heuristics… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling</title>
-      <link>https://arxiv.org/abs/2612.47415</link>
-      <guid isPermaLink="false">fac76c6442fe</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>In this paper we investigate the asymptotic behaviour of the conditional error probability of Thompson sampling in stochastic multi-armed Bernoulli bandits with independent beta priors and a unique… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence</title>
-      <link>https://arxiv.org/abs/2612.44398</link>
-      <guid isPermaLink="false">faad18e4244a</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across… (via arXiv cs.AI)</description>
     </item>
   </channel>
 </rss>
