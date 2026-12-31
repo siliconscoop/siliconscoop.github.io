@@ -6,7 +6,34 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:53:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>2027 welcomes you to the real world of artificial intelligence</title>
+      <link>https://economictimes.indiatimes.com/ai/ai-insights/2027-welcomes-you-to-the-real-world-of-artificial-intelligence/articleshow/137181327.cms</link>
+      <guid isPermaLink="false">b75ad38e3777</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Economic Times AI</source>
+      <category>India</category>
+      <description>As 2027 nears, this editorial explores AI’s possible influence on work, businesses, cinema, and personal relationships. Contributors imagine AI arranging dates, crafting apologies, and running… (via Economic Times AI)</description>
+    </item>
+    <item>
+      <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</link>
+      <guid isPermaLink="false">dcc498817ca7</guid>
+      <pubDate>Wed, 30 Dec 2026 23:30:18 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
+      <category>Company Blog</category>
+      <description>Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster… (via AWS Machine Learning Blog)</description>
+    </item>
+    <item>
+      <title>How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure</title>
+      <link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link>
+      <guid isPermaLink="false">24527f6383d8</guid>
+      <pubDate>Wed, 30 Dec 2026 22:45:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
+      <category>Newsletter</category>
+      <description>Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own (via Latent Space)</description>
+    </item>
     <item>
       <title>Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur</title>
       <link>https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments</link>
@@ -429,33 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories</title>
-      <link>https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories</link>
-      <guid isPermaLink="false">38d549cb315e</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:16 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nation AI agents could be tasked with running disinformation… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis</link>
-      <guid isPermaLink="false">a147dbb599a7</guid>
-      <pubDate>Wed, 30 Dec 2026 08:00:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>1X Ships First NEO Humanoid Robots to Homes—Without Remote Human Control</title>
-      <link>https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027</link>
-      <guid isPermaLink="false">e471f4e2bb14</guid>
-      <pubDate>Wed, 30 Dec 2026 07:40:31 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The company has begun deliveries to employees&#x27; friends and family in the US, with developers next in line as it prepares to expand production. (via Analytics India Magazine)</description>
     </item>
   </channel>
 </rss>
