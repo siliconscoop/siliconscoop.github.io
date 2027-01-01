@@ -6,7 +6,124 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:56:47 GMT</lastBuildDate>
+    <item>
+      <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="false">d77a9dcd6be4</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:47 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>CT scans on asymptomatic patients are not the best use of resources | Letter</title>
+      <link>https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources</link>
+      <guid isPermaLink="false">57e70ce62654</guid>
+      <pubDate>Fri, 01 Jan 2027 16:13:51 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
+      <link>https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition</link>
+      <guid isPermaLink="false">387c6e6c4995</guid>
+      <pubDate>Fri, 01 Jan 2027 15:00:23 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Inside the lobbying war over the US AI laws</title>
+      <link>https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists</link>
+      <guid isPermaLink="false">af63d9ab9e1f</guid>
+      <pubDate>Fri, 01 Jan 2027 15:00:22 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Martin Rowson on new year 2027 – cartoon</title>
+      <link>https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon</link>
+      <guid isPermaLink="false">11b8bb5a049a</guid>
+      <pubDate>Fri, 01 Jan 2027 14:18:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description> (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>China proposes law to curb runaway AI models, raising hope of US safety pact</title>
+      <link>https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact</link>
+      <guid isPermaLink="false">414b9f48010f</guid>
+      <pubDate>Fri, 01 Jan 2027 14:11:33 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Black Box: The Chatbots | The Line | Episode 5</title>
+      <link>https://www.theguardian.com/technology/video/2027/jan/01/black-box-the-chatbots-the-line-episode-5</link>
+      <guid isPermaLink="false">7bd0afc0b23a</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:22 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Meet the new tech laws of 2027</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="false">dd395ae0b691</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>Physical AI’s big year came with warning signs of a possible slowdown</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <guid isPermaLink="false">ff354b9b3c27</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:59 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Ars Technica AI</source>
+      <category>News</category>
+      <description>Physical AI trends to watch are remaking work, war, and robotics supply chains. (via Ars Technica AI)</description>
+    </item>
+    <item>
+      <title>‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026</title>
+      <link>https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit</link>
+      <guid isPermaLink="false">2f2af350b2bc</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:19 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>US school group that educates children using AI prepares to open London branch</title>
+      <link>https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london</link>
+      <guid isPermaLink="false">130e15a5342b</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:19 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Secondhand electronics marketplaces boomed in 2026 as device prices soared</title>
+      <link>https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics</link>
+      <guid isPermaLink="false">95f01c36a510</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:17 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The Rundown’s 2027 AI predictions</title>
+      <link>https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions</link>
+      <guid isPermaLink="false">b93f8fa0d35e</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
+      <category>Newsletter</category>
+      <description>PLUS: Anthropic’s hidden Claude checks cause backlash (via The Rundown AI)</description>
+    </item>
     <item>
       <title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
       <link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
@@ -339,123 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
       <category>Company Blog</category>
       <description>The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>Black Box: The Chatbots | Life Raft | Episode 4</title>
-      <link>https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4</link>
-      <guid isPermaLink="false">12903e424bf2</guid>
-      <pubDate>Thu, 31 Dec 2026 14:00:53 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Here’s to a Year of Innovating Interestingly</title>
-      <link>https://spectrum.ieee.org/weird-times-in-tech</link>
-      <guid isPermaLink="false">dbe5830bd087</guid>
-      <pubDate>Thu, 31 Dec 2026 14:00:03 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">IEEE Spectrum AI</source>
-      <category>News</category>
-      <description>I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often… (via IEEE Spectrum AI)</description>
-    </item>
-    <item>
-      <title>Parliamentary panel flags Rs 47,000 cr CoinSwitch FEMA probe, seeks clarity on cross-border crypto flows</title>
-      <link>https://www.medianama.com/2026/12/223-parliamentary-panel-coinswitch-fema-probe-cross-border-crypto/</link>
-      <guid isPermaLink="false">506acc0dc713</guid>
-      <pubDate>Thu, 31 Dec 2026 13:02:09 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>While the ED warned that potentially unauthorised cross-border crypto transactions could run into lakhs of crores of rupees, CoinSwitch stated that the Rs 47,000 cr figure represents cumulative… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model</title>
-      <link>https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model</link>
-      <guid isPermaLink="false">71181b24843a</guid>
-      <pubDate>Thu, 31 Dec 2026 13:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Online Safety paper proposes barring e-commerce platforms and directories from listing banned or unlicensed goods</title>
-      <link>https://www.medianama.com/2026/12/223-online-safety-paper-e-commerce-platforms-unlicensed-goods/</link>
-      <guid isPermaLink="false">0b2ba13de4f2</guid>
-      <pubDate>Thu, 31 Dec 2026 12:19:11 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>MeitY’s online safety paper proposes barring e-commerce platforms and online directories from listing or allowing third-party sellers to list regulated goods and services without the required… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>The State of LLMs 2026: What Changed, What Worked, and What’s Next</title>
-      <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
-      <guid isPermaLink="false">071e9c9d43d1</guid>
-      <pubDate>Thu, 31 Dec 2026 12:06:14 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Ahead of AI (Sebastian Raschka)</source>
-      <category>Newsletter</category>
-      <description>A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027 (via Ahead of AI (Sebastian Raschka))</description>
-    </item>
-    <item>
-      <title>She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?</title>
-      <link>https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai</link>
-      <guid isPermaLink="false">ca9093ca94e1</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:50 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation</title>
-      <link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
-      <guid isPermaLink="false">d2a8c282d130</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:49 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>2026’s biggest power play</title>
-      <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
-      <guid isPermaLink="false">9c932e059f46</guid>
-      <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
-      <category>News</category>
-      <description>At the start of the year, Meta&#x27;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy… (via The Verge AI)</description>
-    </item>
-    <item>
-      <title>Special Newsletter: 4 Talking Points—December Edition</title>
-      <link>https://www.medianama.com/2026/12/223-special-newsletter-talking-points-december-edition/</link>
-      <guid isPermaLink="false">99b01f786de4</guid>
-      <pubDate>Thu, 31 Dec 2026 11:37:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Who protects student data when schools use AI or scan faces for attendance? December’s Talking Points also explores India’s proposals to regulate online feeds and keep children safe on social media. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons</title>
-      <link>https://www.wired.com/story/expired-tired-wired-2026-news-quiz/</link>
-      <guid isPermaLink="false">85dbdba71f85</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>The Rundown&#x27;s 2026 year in review</title>
-      <link>https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review</link>
-      <guid isPermaLink="false">4cc6524ca41a</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
-      <category>Newsletter</category>
-      <description>PLUS: Run a whole project with AI (via The Rundown AI)</description>
-    </item>
-    <item>
-      <title>Infosys&#x27; Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow</title>
-      <link>https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow</link>
-      <guid isPermaLink="false">93b8603f75f4</guid>
-      <pubDate>Thu, 31 Dec 2026 10:55:44 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale. (via Analytics India Magazine)</description>
     </item>
   </channel>
 </rss>
