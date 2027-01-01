@@ -6,7 +6,43 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:47:39 GMT</lastBuildDate>
+    <item>
+      <title>unkernel</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="false">2a29cf60f50d</guid>
+      <pubDate>Thu, 31 Dec 2026 23:47:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="false">5d8903b03713</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</title>
+      <link>https://latent.space/p/2026-recap/</link>
+      <guid isPermaLink="false">5f2ab7a97b57</guid>
+      <pubDate>Thu, 31 Dec 2026 21:37:40 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
+      <category>Newsletter</category>
+      <description>I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck?… (via Latent Space)</description>
+    </item>
+    <item>
+      <title>AI is coming up with math that even experts find strange</title>
+      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
+      <guid isPermaLink="false">da8633cdf6d7</guid>
+      <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>AI may be coming up with ideas of its own now, including a strange new kind of math. (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
       <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
@@ -420,42 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
       <category>Research</category>
       <description>Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>When to Check in Batched pass@k</title>
-      <link>https://arxiv.org/abs/2612.48406</link>
-      <guid isPermaLink="false">fc9efd4800b0</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Stopping hides what other batch schedules would cost. For exchangeable grade-cost pairs, we estimate a fixed schedule&#x27;s expected bill with minimum variance among estimators unbiased for every such… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Why Classifiers from Short Keys Work: Predicting Their Error Without Key Search</title>
-      <link>https://arxiv.org/abs/2612.48763</link>
-      <guid isPermaLink="false">fc2ef2cefe9c</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>A 57-character string can hold a digit classifier: each character, raised to ten powers in overflowing 64-bit arithmetic, gives the ten weights of one feature, about 0.65 bits per weight. We view… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Rethinking World Models for Safety-Critical Embodied Systems</title>
-      <link>https://arxiv.org/abs/2609.03774</link>
-      <guid isPermaLink="false">fb4fe8a29649</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>World models have progressed from compact latent dynamics to generative, controllable, and interactive simulators of embodied environments. However, high predictive likelihood and visual fidelity do… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Spacetimer: Space-Time Video Reshooting from Correspondence Alone</title>
-      <link>https://arxiv.org/abs/2612.47338</link>
-      <guid isPermaLink="false">fb1dff016d8e</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time… (via arXiv cs.AI)</description>
     </item>
   </channel>
 </rss>
