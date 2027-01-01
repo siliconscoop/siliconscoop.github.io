@@ -6,7 +6,241 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:47:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:00:11 GMT</lastBuildDate>
+    <item>
+      <title>Risks for economy and environment if datacentre rollout bungled, MP warns</title>
+      <link>https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins</link>
+      <guid isPermaLink="false">fd7a2305c1db</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:11 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The Coming of Age for AI Coding Agents</title>
+      <link>https://analyticsindiamag.com/ai-features/the-coming-of-age-for-ai-coding-agents</link>
+      <guid isPermaLink="false">adb7e5759bd2</guid>
+      <pubDate>Fri, 01 Jan 2027 05:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>In 2025, AI tools struggled to perform complex software tasks reliably and work independently across large codebases. All that changed this year. (via Analytics India Magazine)</description>
+    </item>
+    <item>
+      <title>Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027</title>
+      <link>https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy</link>
+      <guid isPermaLink="false">8d7da326a71c</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:10 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar</title>
+      <link>https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027</link>
+      <guid isPermaLink="false">74d93690fa65</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:09 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>My projections are about more than physical and mental wellbeing – they raise serious questions about the direction the world is heading in It’s that time of year again when, rather than looking… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning</title>
+      <link>https://arxiv.org/abs/2612.51117</link>
+      <guid isPermaLink="false">ffbdd15f33ab</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Claims of emergence in AI should be grounded in information decomposition</title>
+      <link>https://arxiv.org/abs/2610.28479</link>
+      <guid isPermaLink="false">ff0a03967301</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>When a language model develops capabilities not traceable to its individual components, when a multi-agent AI system outperforms each agent on its own, or when a human-AI pair succeeds where either… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula</title>
+      <link>https://arxiv.org/abs/2612.50057</link>
+      <guid isPermaLink="false">fef775f2d24b</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Forecasting Car-Following Dynamics from Naturalistic Driving Logs</title>
+      <link>https://arxiv.org/abs/2612.49710</link>
+      <guid isPermaLink="false">fef57c46e7bc</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>Forecasting car-following dynamics, how a car&#x27;s speed and following distance evolve over the next few seconds, requires capturing multi-rate onboard signals while respecting basic motion physics… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>Pseudo-Label Reliability Is Not Supervision Value: Multi-Source Consistency and Decision-Boundary Effects in Graph Semi-Supervised Learning</title>
+      <link>https://arxiv.org/abs/2612.50765</link>
+      <guid isPermaLink="false">fe53debcdece</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>In graph semi-supervised learning, multi-source consistency filters retain pseudo-labels on which multiple predictors agree, implicitly assuming that higher reliability implies greater supervision… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>Neural Space Programming: Compiling Natural Language into Biological Neural System</title>
+      <link>https://arxiv.org/abs/2612.50985</link>
+      <guid isPermaLink="false">fe05f5295950</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>MLoRA: Spectral Balancing in Task-Adaptive Subspaces for Continual Low-Rank Adaptation</title>
+      <link>https://arxiv.org/abs/2610.02283</link>
+      <guid isPermaLink="false">fe04507036c1</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>Low-rank adaptation (LoRA) provides a parameter-efficient approach to continual learning, but its nominal rank can conceal a loss of effective adaptation capacity. We identify spectral plasticity… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>Signal Distortion, ST-Segment Bias, and Waveform Adaptation in Simultaneous Wearable Smartwatch and 12-Lead Electrocardiograms</title>
+      <link>https://arxiv.org/abs/2612.50537</link>
+      <guid isPermaLink="false">fcbeaf9802dc</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>Consumer wearable smartwatches record single-lead (Lead I) ECGs, whereas reference algorithms rely on diagnostic 12-lead recorders. To quantify the resulting signal gap, this study analyzes 647… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks</title>
+      <link>https://arxiv.org/abs/2612.50180</link>
+      <guid isPermaLink="false">fcb2aba6aa20</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>Spiking neural networks (SNNs) are attractive for efficient and low-latency inference on FPGAs, but their recurrent dynamics pose challenges for both numerical optimization and hardware… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction</title>
+      <link>https://arxiv.org/abs/2610.22543</link>
+      <guid isPermaLink="false">fc87150e97bb</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
+      <category>Research</category>
+      <description>Diffusion language models (DLMs) promise parallel text generation, but in practice face an unresolved speed-quality trade-off. Exact decoding fills in only one masked position per model pass, while… (via arXiv cs.LG)</description>
+    </item>
+    <item>
+      <title>Agent Personas Shift Allocation Decisions About People: A Detail Shared with One Candidate Can Outweigh Merit</title>
+      <link>https://arxiv.org/abs/2605.28114</link>
+      <guid isPermaLink="false">fc49995d4e4e</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>AI agents are increasingly used to make decisions, even about people, such as whom to interview. They are expected to choose on merit. However, an agent also reads text written by its developer… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Hold Onto That Thought: Assessing KV Cache Compression On Reasoning</title>
+      <link>https://arxiv.org/abs/2512.12008</link>
+      <guid isPermaLink="false">fb7188bd7e8a</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Large language models (LLMs) have demonstrated remarkable performance on long-context tasks, but are often bottlenecked by memory constraints. Namely, the KV cache, which is used to significantly… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL</title>
+      <link>https://arxiv.org/abs/2612.32753</link>
+      <guid isPermaLink="false">fb2a6b755853</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Offline reinforcement learning (offline RL) enables agents to learn effective decision-making policies from pre-collected RL datasets without interacting with the environment. As these datasets are… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Mixture of Contexts for Long Video Generation</title>
+      <link>https://arxiv.org/abs/2508.21058</link>
+      <guid isPermaLink="false">f7d9b99d4d9f</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Long video generation is fundamentally a long context memory problem: models must retain and retrieve salient events across a long range without collapsing or drifting. However, scaling diffusion… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Learned Modality Gating for Prostate MRI Lesion Segmentation: Five-Fold Component Contrasts and Gate Behavior in Convolutional and State-Space Networks</title>
+      <link>https://arxiv.org/abs/2604.10702</link>
+      <guid isPermaLink="false">f6fc05d90788</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Whether learned modality gating improves multi-sequence prostate MRI segmentation, and adapts weights to each case, is rarely tested against matched controls. On 1499 PI-CAI biparametric MRI studies… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>Newtonometry: Benchmarking AI Agents on Applied Science</title>
+      <link>https://arxiv.org/abs/2612.49532</link>
+      <guid isPermaLink="false">f57e77b3df09</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children</title>
+      <link>https://arxiv.org/abs/2509.17608</link>
+      <guid isPermaLink="false">f55543546635</guid>
+      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
+      <category>Research</category>
+      <description>Social narratives for autistic children present everyday social situations in explicit and structured forms, making otherwise unwritten social norms more concrete. Social narratives, however, are… (via arXiv cs.AI)</description>
+    </item>
+    <item>
+      <title>SpaceX launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in engineering tests</title>
+      <link>https://www.livemint.com/ai/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-5-6-in-tesla-and-spacex-engineering-tests-11798772790228.html</link>
+      <guid isPermaLink="false">a34ba76ba9a5</guid>
+      <pubDate>Fri, 01 Jan 2027 03:14:55 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>SpaceXSI has launched the Grok 5 beta, claiming its latest AI model outperforms rivals such as Claude Opus 5.6 on Tesla and SpaceX engineering benchmarks. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>MediaNama in December 2026: the top 20 stories</title>
+      <link>https://www.medianama.com/2027/01/223-medianama-in-december-2026-the-top-20-stories/</link>
+      <guid isPermaLink="false">bdf6c739f61a</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:23 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>The 20 most-read MediaNama stories of December 2026. (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Black Box: The Chatbots | The Line | Ep 5 – podcast</title>
+      <link>https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast</link>
+      <guid isPermaLink="false">1d3dc5438461</guid>
+      <pubDate>Fri, 01 Jan 2027 03:00:07 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="false">33639b90eff9</guid>
+      <pubDate>Fri, 01 Jan 2027 02:03:22 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
+      <category>Newsletter</category>
+      <description>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused? (via Latent Space)</description>
+    </item>
+    <item>
+      <title>Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <guid isPermaLink="false">6b70f554c118</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&#x27;d make a real effort to reach… (via Simon Willison)</description>
+    </item>
     <item>
       <title>unkernel</title>
       <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
@@ -222,240 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
       <category>India</category>
       <description>Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>India’s Banks are Losing to Hackers in the Race Against Time</title>
-      <link>https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time</link>
-      <guid isPermaLink="false">6500d67700e6</guid>
-      <pubDate>Thu, 31 Dec 2026 10:49:30 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>As banks adopt agentic AI frameworks, the risks are becoming more complex, particularly when AI systems are authorised to initiate financial transactions. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes</title>
-      <link>https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</link>
-      <guid isPermaLink="false">a964de556445</guid>
-      <pubDate>Thu, 31 Dec 2026 10:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Wired AI</source>
-      <category>News</category>
-      <description>AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient. (via Wired AI)</description>
-    </item>
-    <item>
-      <title>Why Techno Digital is staying out of the GPU-as-a-Service race, for now</title>
-      <link>https://economictimes.indiatimes.com/ai/ai-insights/why-techno-digital-is-staying-out-of-the-gpu-as-a-service-race-for-now/articleshow/137195988.cms</link>
-      <guid isPermaLink="false">884b531a3285</guid>
-      <pubDate>Thu, 31 Dec 2026 10:21:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Economic Times AI</source>
-      <category>India</category>
-      <description>Amit Agrawal, president of the data centre arm of Techno Electric &amp; Engineering, wants to see Indian companies use more of this capacity and build their own intellectual property before committing… (via Economic Times AI)</description>
-    </item>
-    <item>
-      <title>US govt names algorithms to replace for post-quantum cryptography migration</title>
-      <link>https://www.medianama.com/2026/12/223-us-post-quantum-migration-cryptography-replace/</link>
-      <guid isPermaLink="false">e2005ae228a9</guid>
-      <pubDate>Thu, 31 Dec 2026 10:07:50 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Asking businesses to accelerate their post-quantum cryptography migration, five agencies in the US govt listed algorithms that need to be replaced first including Digital Signature Algorithm… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Anthropic ran a hidden device check on some Claude users for nearly two weeks. How many were in India?</title>
-      <link>https://www.medianama.com/2026/12/223-anthropic-device-check-claude-users/</link>
-      <guid isPermaLink="false">8a0e7f61eda4</guid>
-      <pubDate>Thu, 31 Dec 2026 09:05:49 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Anthropic says it is deleting device and VPN data collected during an undisclosed fraud prevention test on Claude Desktop. The company has not disclosed how many Indian users were affected. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Zoho says attackers copied customer records after compromising two employee accounts</title>
-      <link>https://www.medianama.com/2026/12/223-zoho-hackers-customer-records-compromising-employee-accounts/</link>
-      <guid isPermaLink="false">2e4847155e10</guid>
-      <pubDate>Thu, 31 Dec 2026 08:28:37 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>Alterning customers about the breach, Zoho said while their personal information, billing details, contracts &amp; communications with Zoho support teams were exposed, their bank account &amp; card details… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Sponsorships, ads, or subscriptions? How MeitY’s online safety paper blurs paid content disclosures</title>
-      <link>https://www.medianama.com/2026/12/223-ads-subscriptions-meity-online-safety-paid-content-disclosures/</link>
-      <guid isPermaLink="false">05d580b3d73e</guid>
-      <pubDate>Thu, 31 Dec 2026 07:20:05 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>While Section 23 of MeitY&#x27;s online safety paper calls for general awareness of monetised content, a separate provision under Section 21(e) goes further by explicitly requiring platforms or… (via MediaNama)</description>
-    </item>
-    <item>
-      <title>MeitY proposes retention of ‘all information’ by online services, data-sharing duties for VPN and DNS providers</title>
-      <link>https://www.medianama.com/2026/12/223-meity-retention-info-online-services-vpn-dns/</link>
-      <guid isPermaLink="false">abb97982646d</guid>
-      <pubDate>Thu, 31 Dec 2026 07:08:04 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>The consultation paper does not specify what information online service providers must retain, for how long, or who can access it. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>PhysicsWallah to acquire 65.85% stake in SmartSchool, expand K-12 presence</title>
-      <link>https://www.medianama.com/2026/12/223-physicswallah-smartschool-expand-k-12/</link>
-      <guid isPermaLink="false">097dae1964b5</guid>
-      <pubDate>Thu, 31 Dec 2026 07:06:52 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>PhysicsWallah has agreed to buy up to 65.85% of SmartSchool, a deal that could bring its exam prep content and AI tools to over 10 lakh students in 6,000 schools. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Andhra Pradesh Offers Students, Startups NVIDIA H100 GPUs at ₹100 an Hour</title>
-      <link>https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour</link>
-      <guid isPermaLink="false">a376ba1dd61d</guid>
-      <pubDate>Thu, 31 Dec 2026 06:50:43 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The initiative gives smaller developers access to high-performance AI computing infrastructure without the upfront cost of acquiring GPUs. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report</title>
-      <link>https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report</link>
-      <guid isPermaLink="false">43c732c3f3bb</guid>
-      <pubDate>Thu, 31 Dec 2026 06:40:07 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>SpaceX engineers reportedly used Anthropic&#x27;s Claude outputs to train Grok&#x27;s coding model, even as Anthropic has committed up to $120.5 billion to lease (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
-      <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
-      <guid isPermaLink="false">48170ed5203c</guid>
-      <pubDate>Thu, 31 Dec 2026 06:33:49 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS (via Latent Space)</description>
-    </item>
-    <item>
-      <title>The Year AI Broke Out of the Sandbox and Rewrote the Cybersecurity Playbook</title>
-      <link>https://analyticsindiamag.com/ai-features/the-year-ai-broke-out-of-the-sandbox-and-rewrote-the-cybersecurity-playbook</link>
-      <guid isPermaLink="false">94e7665c45af</guid>
-      <pubDate>Thu, 31 Dec 2026 06:05:24 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The year began with a series of ‘almost incidents’, as enterprises and governments began realising vulnerabilities in their systems and rushed to patch them (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman</title>
-      <link>https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology</link>
-      <guid isPermaLink="false">7120359ff082</guid>
-      <pubDate>Thu, 31 Dec 2026 06:00:42 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech, I pay… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Months After Musk&#x27;s Public Spat, Starlink Clears India Licence But Awaits Allocation</title>
-      <link>https://analyticsindiamag.com/ai-news/starlinks-india-entry-moves-ahead-but-spectrum-allocation-remains-pending</link>
-      <guid isPermaLink="false">b2ef74e85e17</guid>
-      <pubDate>Thu, 31 Dec 2026 05:52:42 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>Three companies have received unified licences with satellite service authorisation, but cannot begin commercial operations until spectrum is assigned. (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>Zoho Suffers Data Breach After Social Engineering Attack Tricks Employees</title>
-      <link>https://analyticsindiamag.com/ai-news/zoho-hit-by-data-breach-after-employees-fall-for-social-engineering-attack</link>
-      <guid isPermaLink="false">02ccba418ef0</guid>
-      <pubDate>Thu, 31 Dec 2026 05:23:26 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
-      <category>India</category>
-      <description>The enterprise software maker warned that attackers could use stolen customer information, including invoice and subscription details, to impersonate Zoho (via Analytics India Magazine)</description>
-    </item>
-    <item>
-      <title>‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday</title>
-      <link>https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman</link>
-      <guid isPermaLink="false">1609f6b93155</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:44 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Best of 2026: Michael Pollan on why AI will never be conscious – podcast</title>
-      <link>https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast</link>
-      <guid isPermaLink="false">e7e46ae93f35</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:41 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala</title>
-      <link>https://arxiv.org/abs/2612.48917</link>
-      <guid isPermaLink="false">ffc83e5c04f1</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>The Topology and Geometry of Error Floors in Learning: SCNNs and Other Causal Learners under Noisy Hodge Laplacian Feedback</title>
-      <link>https://arxiv.org/abs/2612.47871</link>
-      <guid isPermaLink="false">ff0b97ddecbb</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>We study strictly causal prediction of a drifting cochain when the learner receives only noisy relative Hodge-Laplacian feedback. Detector-wise invariance characterizes local residual energies; for… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables</title>
-      <link>https://arxiv.org/abs/2612.48031</link>
-      <guid isPermaLink="false">fed3d3cd395c</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>In time series forecasting with exogenous variables (TSF-X), many models encode full covariate histories even when future covariates are known or reliably estimated, although target history may… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>A Paraconsistent Logic of Contexts for Feed-forward Neural Networks: a Kochen-Specker Analogue of Layerwise Representation and Reconciliation</title>
-      <link>https://arxiv.org/abs/2612.47385</link>
-      <guid isPermaLink="false">fe4c140f9b55</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>We show that the internal logic of a sheaf topos can be constituted as a natural, layerwise, general logic for classical feed-forward networks in which early layers evaluate overlapping contexts… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making</title>
-      <link>https://arxiv.org/abs/2612.47203</link>
-      <guid isPermaLink="false">fe1733337e3b</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>Rescue, Don&#x27;t Spoil: Expected Gain Ranking for Single-Check Routing to the Cloud</title>
-      <link>https://arxiv.org/abs/2612.48412</link>
-      <guid isPermaLink="false">fdd8b84c8adc</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Under a limited cloud budget, language model cascades must decide which local answers are worth escalating. Repeated verification provides finer-grained confidence estimates at the cost of… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>Simpler Tiny Recursive Models</title>
-      <link>https://arxiv.org/abs/2611.23677</link>
-      <guid isPermaLink="false">fd7782d96e4c</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Small models that execute deep looped computational graphs have shown great experimental results on puzzle-like problems like Sudoku, finding shortest paths through mazes, etc. The most well-known… (via arXiv cs.LG)</description>
-    </item>
-    <item>
-      <title>What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation</title>
-      <link>https://arxiv.org/abs/2612.47340</link>
-      <guid isPermaLink="false">fd0488593bb2</guid>
-      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.LG</source>
-      <category>Research</category>
-      <description>Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights… (via arXiv cs.LG)</description>
     </item>
   </channel>
 </rss>
