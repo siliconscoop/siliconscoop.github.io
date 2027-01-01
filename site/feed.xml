@@ -6,7 +6,25 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:56:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:08:31 GMT</lastBuildDate>
+    <item>
+      <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="false">4ec0f3e5eba8</guid>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Verge AI</source>
+      <category>News</category>
+      <description>Has someone ever recorded you with a Plaud AI voice recorder? It&#x27;s possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a… (via The Verge AI)</description>
+    </item>
+    <item>
+      <title>How to regain control of your feed if you’re sticking with social media</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="false">b49ff3599a63</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
+      <category>News</category>
+      <description>Quitting social media is easier said than done. But, if you&#x27;re tired of your feeds and aren&#x27;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for… (via TechCrunch AI)</description>
+    </item>
     <item>
       <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
       <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
@@ -438,24 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">af8e1ec9ccbf</guid>
-      <pubDate>Thu, 31 Dec 2026 15:38:20 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>Samsung Account&#x27;s SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">6c9c58d758fe</guid>
-      <pubDate>Thu, 31 Dec 2026 15:38:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations… (via AWS Machine Learning Blog)</description>
     </item>
   </channel>
 </rss>
