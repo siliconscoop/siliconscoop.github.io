@@ -6,7 +6,97 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:08:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:00:43 GMT</lastBuildDate>
+    <item>
+      <title>AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions</title>
+      <link>https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027</link>
+      <guid isPermaLink="false">f8dc1d5fdd78</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:43 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>My AI Predictions for 2027</title>
+      <link>https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756</link>
+      <guid isPermaLink="false">69888e4e9bc1</guid>
+      <pubDate>Sat, 02 Jan 2027 05:12:57 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Ahead of AI (Sebastian Raschka)</source>
+      <category>Newsletter</category>
+      <description>Happy New Year! (via Ahead of AI (Sebastian Raschka))</description>
+    </item>
+    <item>
+      <title>The world is watching to see if Burnham can punch his weight on the global stage in 2027. He can, and here’s how | David Lammy</title>
+      <link>https://www.theguardian.com/commentisfree/2027/jan/02/andy-burnham-world-stage-wars-ai-superpowers-foreign-secretary</link>
+      <guid isPermaLink="false">e6d51ee66b1f</guid>
+      <pubDate>Sat, 02 Jan 2027 05:00:39 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>The PM must contend with wars, threats from AI and very unpredictable superpowers. As a former foreign secretary, this is my advice From the White House through the Foreign Office to the European… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>MediaNama This Week: Top 10 Stories (26 December – 1 January 2027)</title>
+      <link>https://www.medianama.com/2027/01/223-medianama-this-week-top-10-stories-26-december-1-january-2027/</link>
+      <guid isPermaLink="false">5e657b600f24</guid>
+      <pubDate>Sat, 02 Jan 2027 03:30:05 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
+      <category>Policy</category>
+      <description>The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. RBI cancels… (via MediaNama)</description>
+    </item>
+    <item>
+      <title>Black Box: The Chatbots | What I Saw at the Double Six Ranch | Ep 6 – podcast</title>
+      <link>https://www.theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast</link>
+      <guid isPermaLink="false">3a0aaa6f18cb</guid>
+      <pubDate>Sat, 02 Jan 2027 03:00:36 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>From his remote property in rural Texas, the millionaire businessman Michael Samadi is plotting a new kind of civil rights movement – for the welfare and protection of AI systems. Guardian… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>‘No different than giving data to a random guy’: Experts flag risks of letting AI agents access bank accounts</title>
+      <link>https://www.livemint.com/ai/artificial-intelligence/no-different-than-giving-data-to-a-random-guy-experts-flag-risks-of-letting-ai-agents-access-bank-accounts-11798855033546.html</link>
+      <guid isPermaLink="false">5c03d49bee92</guid>
+      <pubDate>Sat, 02 Jan 2027 02:36:50 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>Personal AI agents can automate purchases, payments and other tasks, but access to bank credentials and authentication codes may lead to data theft, unintended transactions and financial losses. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>Humans not invited to the party</title>
+      <link>https://www.livemint.com/ai/ai-agents-artificial-intelligence-ai-to-ai-communication-autonomous-agents-agent-ensembles-openai-anthropic-metr-11798677553845.html</link>
+      <guid isPermaLink="false">d4228e37d916</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>2027 kicks off with what happens when AI and AI get together. Everyone else, stay home. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>AI Tool of the Week: this ChatGPT feature lets you control apps by voice</title>
+      <link>https://www.livemint.com/ai/ai-tool-of-the-week-this-chatgpt-feature-lets-you-control-apps-by-voice-11798684222339.html</link>
+      <guid isPermaLink="false">adca73d7cfa2</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>ChatGPT Skydive turns spoken instructions into desktop actions, helping users update spreadsheets, build slides, draft emails and schedule meetings across apps. (via Mint AI)</description>
+    </item>
+    <item>
+      <title>Anthropic’s privacy lapses put AI data practices under scrutiny</title>
+      <link>https://www.livemint.com/ai/artificial-intelligence/anthropics-privacy-lapses-put-ai-data-practices-under-scrutiny-11798780589207.html</link>
+      <guid isPermaLink="false">876701674d12</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:03 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
+      <category>India</category>
+      <description>The discovery of the undisclosed ‘Umber Finch’ module in Claude’s desktop app that scanned users’ devices, followed by a disclosure that user data was shared with a third-party vendor, has raised… (via Mint AI)</description>
+    </item>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">d18a3458bff3</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software… (via Simon Willison)</description>
+    </item>
     <item>
       <title>Plaud says a hacker may have accessed your private recordings and conversations</title>
       <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
@@ -366,96 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
       <category>Newsletter</category>
       <description>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused? (via Latent Space)</description>
-    </item>
-    <item>
-      <title>Quoting Ben Collins</title>
-      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
-      <guid isPermaLink="false">6b70f554c118</guid>
-      <pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
-      <category>Tools</category>
-      <description>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&#x27;d make a real effort to reach… (via Simon Willison)</description>
-    </item>
-    <item>
-      <title>unkernel</title>
-      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
-      <guid isPermaLink="false">2a29cf60f50d</guid>
-      <pubDate>Thu, 31 Dec 2026 23:47:39 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
-      <category>Tools</category>
-      <description>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3… (via Simon Willison)</description>
-    </item>
-    <item>
-      <title>Grok 5 and River-1-Base</title>
-      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
-      <guid isPermaLink="false">5d8903b03713</guid>
-      <pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
-      <category>Tools</category>
-      <description>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name… (via Simon Willison)</description>
-    </item>
-    <item>
-      <title>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</title>
-      <link>https://latent.space/p/2026-recap/</link>
-      <guid isPermaLink="false">5f2ab7a97b57</guid>
-      <pubDate>Thu, 31 Dec 2026 21:37:40 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck?… (via Latent Space)</description>
-    </item>
-    <item>
-      <title>AI is coming up with math that even experts find strange</title>
-      <link>https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/</link>
-      <guid isPermaLink="false">da8633cdf6d7</guid>
-      <pubDate>Thu, 31 Dec 2026 19:27:58 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
-      <category>News</category>
-      <description>AI may be coming up with ideas of its own now, including a strange new kind of math. (via TechCrunch AI)</description>
-    </item>
-    <item>
-      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-      <guid isPermaLink="false">5a6cc0f2e0bd</guid>
-      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">TechCrunch AI</source>
-      <category>News</category>
-      <description>From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations. (via TechCrunch AI)</description>
-    </item>
-    <item>
-      <title>Who is Mustafa Suleyman? What the Microsoft AI chief said about AI outsmarting humans by 2027, and why it matters</title>
-      <link>https://www.livemint.com/ai/who-is-mustafa-suleyman-what-the-microsoft-ai-chief-said-about-ai-outsmarting-humans-by-2027-and-why-it-matters-11798739613559.html</link>
-      <guid isPermaLink="false">bfa73fb6419f</guid>
-      <pubDate>Thu, 31 Dec 2026 18:10:40 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>Microsoft AI chief Mustafa Suleyman has warned that artificial intelligence could become more capable than humans by the end of 2027. He has also raised concerns about cyberattacks, job losses and… (via Mint AI)</description>
-    </item>
-    <item>
-      <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link>
-      <guid isPermaLink="false">4cb0c82c3a7a</guid>
-      <pubDate>Thu, 31 Dec 2026 17:56:15 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">AWS Machine Learning Blog</source>
-      <category>Company Blog</category>
-      <description>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space… (via AWS Machine Learning Blog)</description>
-    </item>
-    <item>
-      <title>AI-powered approach could unlock more powerful magnets for fusion energy</title>
-      <link>https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231</link>
-      <guid isPermaLink="false">6b7b55297f97</guid>
-      <pubDate>Thu, 31 Dec 2026 16:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MIT News AI</source>
-      <category>Research</category>
-      <description>MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors. (via MIT News AI)</description>
-    </item>
-    <item>
-      <title>FTSE 100 ends the year 10% up despite war and rising interest rates</title>
-      <link>https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates</link>
-      <guid isPermaLink="false">2707b1b5c3c6</guid>
-      <pubDate>Thu, 31 Dec 2026 15:45:21 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by… (via The Guardian AI)</description>
     </item>
   </channel>
 </rss>
