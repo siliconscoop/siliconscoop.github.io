@@ -6,7 +6,43 @@
     <description>The latest AI headlines from across the web, refreshed through the day.</description>
     <atom:link href="https://siliconscoop.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:00:50 GMT</lastBuildDate>
+    <item>
+      <title>Meet Nova, the AI guard dog designed to keep vulnerable people safe</title>
+      <link>https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger</link>
+      <guid isPermaLink="false">d41e478664e9</guid>
+      <pubDate>Sat, 02 Jan 2027 13:00:50 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline Nova is an adorable puppy – and like all good dogs, keeps guard for her… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look</title>
+      <link>https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human</link>
+      <guid isPermaLink="false">eefe032a7703</guid>
+      <pubDate>Sat, 02 Jan 2027 13:00:49 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
+      <category>News</category>
+      <description>Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>No more trivial problems</title>
+      <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+      <guid isPermaLink="false">05a6b90f4ae6</guid>
+      <pubDate>Sat, 02 Jan 2027 09:01:52 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Simon Willison</source>
+      <category>Tools</category>
+      <description>I used to joke that if a programmer said something was &quot;trivial&quot; it meant they knew how to build it, and &quot;non-trivial&quot; meant they did not know how to build it. Sadly that joke doesn&#x27;t work so well… (via Simon Willison)</description>
+    </item>
+    <item>
+      <title>Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP</title>
+      <link>https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp</link>
+      <guid isPermaLink="false">93b1a17861d5</guid>
+      <pubDate>Sat, 02 Jan 2027 08:43:47 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">Analytics India Magazine</source>
+      <category>India</category>
+      <description>From garbage collection to potholes and broken streetlights, some Bengaluru residents are turning to AI assistants to file complaints and contact officials. (via Analytics India Magazine)</description>
+    </item>
     <item>
       <title>AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions</title>
       <link>https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027</link>
@@ -132,6 +168,15 @@
       <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
       <category>News</category>
       <description>Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention News that AI-driven analysis of CT… (via The Guardian AI)</description>
+    </item>
+    <item>
+      <title>The biggest tech breakthroughs to watch in 2027</title>
+      <link>https://www.therundown.ai/articles/the-biggest-tech-breakthroughs-to-watch-in-2027</link>
+      <guid isPermaLink="false">f8dd6b653003</guid>
+      <pubDate>Fri, 01 Jan 2027 15:30:00 GMT</pubDate>
+      <source url="https://siliconscoop.github.io/feed.xml">The Rundown AI</source>
+      <category>Newsletter</category>
+      <description>PLUS: 6 major hardware launches coming this year (via The Rundown AI)</description>
     </item>
     <item>
       <title>How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality</title>
@@ -411,51 +456,6 @@
       <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
       <category>Research</category>
       <description>We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>AutiHero: Engaging Parents in Creating Personalized, Multi-path Social Narratives for Autistic Children</title>
-      <link>https://arxiv.org/abs/2509.17608</link>
-      <guid isPermaLink="false">f55543546635</guid>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">arXiv cs.AI</source>
-      <category>Research</category>
-      <description>Social narratives for autistic children present everyday social situations in explicit and structured forms, making otherwise unwritten social norms more concrete. Social narratives, however, are… (via arXiv cs.AI)</description>
-    </item>
-    <item>
-      <title>SpaceX launches Grok 5 beta: Elon Musk claims AI model beats Claude Opus 5.6 in engineering tests</title>
-      <link>https://www.livemint.com/ai/spacexsi-launches-grok-5-beta-elon-musk-claims-ai-model-beats-claude-opus-5-6-in-tesla-and-spacex-engineering-tests-11798772790228.html</link>
-      <guid isPermaLink="false">a34ba76ba9a5</guid>
-      <pubDate>Fri, 01 Jan 2027 03:14:55 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Mint AI</source>
-      <category>India</category>
-      <description>SpaceXSI has launched the Grok 5 beta, claiming its latest AI model outperforms rivals such as Claude Opus 5.6 on Tesla and SpaceX engineering benchmarks. (via Mint AI)</description>
-    </item>
-    <item>
-      <title>MediaNama in December 2026: the top 20 stories</title>
-      <link>https://www.medianama.com/2027/01/223-medianama-in-december-2026-the-top-20-stories/</link>
-      <guid isPermaLink="false">bdf6c739f61a</guid>
-      <pubDate>Fri, 01 Jan 2027 03:00:23 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">MediaNama</source>
-      <category>Policy</category>
-      <description>The 20 most-read MediaNama stories of December 2026. (via MediaNama)</description>
-    </item>
-    <item>
-      <title>Black Box: The Chatbots | The Line | Ep 5 – podcast</title>
-      <link>https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast</link>
-      <guid isPermaLink="false">1d3dc5438461</guid>
-      <pubDate>Fri, 01 Jan 2027 03:00:07 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">The Guardian AI</source>
-      <category>News</category>
-      <description>Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message… (via The Guardian AI)</description>
-    </item>
-    <item>
-      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
-      <link>https://latent.space/p/ainews-grok-5/</link>
-      <guid isPermaLink="false">33639b90eff9</guid>
-      <pubDate>Fri, 01 Jan 2027 02:03:22 GMT</pubDate>
-      <source url="https://siliconscoop.github.io/feed.xml">Latent Space</source>
-      <category>Newsletter</category>
-      <description>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused? (via Latent Space)</description>
     </item>
   </channel>
 </rss>
